@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-19T05:11:34.500Z",
+  "updatedAt": "2026-12-19T11:56:30.717Z",
   "latestDate": "2026-12-19",
   "digests": [
     {
       "date": "2026-12-19",
-      "generatedAt": "2026-12-19T05:11:34.500Z",
+      "generatedAt": "2026-12-19T11:56:30.717Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 56 条真实社区帖子与 49 个开源项目自动汇总生成。",
+      "notice": "基于 82 条真实社区帖子与 50 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 56,
-        "recent48hCount": 56,
-        "sourcesCount": 7,
+        "totalPostsEvaluated": 82,
+        "recent48hCount": 82,
+        "sourcesCount": 8,
         "projectsCount": 5
       },
       "sections": {
@@ -27,7 +27,7 @@
             "publishedAt": "2026-12-19T04:00:00.000Z",
             "likes": 22,
             "replies": 19,
-            "views": 707,
+            "views": 723,
             "tags": [
               "Codex",
               "GPT",
@@ -65,7 +65,7 @@
             "originalUrl": "https://www.v2ex.com/t/1265810",
             "publishedAt": "2026-12-18T12:24:27.000Z",
             "likes": null,
-            "replies": 68,
+            "replies": 79,
             "views": null,
             "tags": [
               "Claude",
@@ -85,7 +85,7 @@
             "originalUrl": "https://www.v2ex.com/t/1265750",
             "publishedAt": "2026-12-18T08:58:21.000Z",
             "likes": null,
-            "replies": 16,
+            "replies": 20,
             "views": null,
             "tags": [
               "GPT",
@@ -97,46 +97,89 @@
             ]
           },
           {
-            "id": "juejin_7720476973432733736",
-            "title": "用 GPT 6.3 Astra 和 Three.js 做一个 3D 太阳系，带孩子们逛一圈",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "王若风",
-            "summary": "我用 Three.js 做了一趟可以随时停下来的太阳系导览。试着把土星环转成一条细线，听听风声怎么追着加载光点跑，再到小行星带猜一猜，飞船得躲开多少块石头。",
-            "originalUrl": "https://juejin.cn/post/7720476973432733736",
-            "publishedAt": "2026-12-18T15:36:20.000Z",
-            "likes": 0,
-            "replies": 0,
-            "views": 93,
+            "id": "csdn_171668423",
+            "title": "【AI智能体】Codex 基于SDD实现智能问数平台项目实战详解",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "小码农叔叔",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/zhangcongyi420/article/details/171668423",
+            "publishedAt": "2026-12-19T11:00:00.000Z",
+            "likes": 10,
+            "replies": 7,
+            "views": 113,
             "tags": [
-              "GPT",
+              "Codex",
               "AI 编程实战",
-              "AI编程",
-              "AIGC"
+              "AI Agent",
+              "实战",
+              "blog"
             ]
           },
           {
-            "id": "csdn_172570582",
-            "title": "AI Agent操控Blender建模：MCP配置避坑与3D场景实战",
-            "sourceId": "csdn",
-            "sourceName": "CSDN",
-            "author": "艺杯羹",
-            "summary": "",
-            "originalUrl": "https://blog.csdn.net/qq_46987323/article/details/172570582",
-            "publishedAt": "2026-12-19T04:00:00.000Z",
-            "likes": 10,
-            "replies": 5,
-            "views": 454,
+            "id": "juejin_7720607429012095014",
+            "title": "从 Claude、Pi 到 Codex：我们如何在自己的 Agent Runtime 中实现多生态 Hook？",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "hpoenixf",
+            "summary": "同名 Hook 的输入、退出码和效果可能不同，须按生态适配，不支持的组合明确拒绝。把受审 Pi 模块和闭包放进独立进程，可在超时时发起终止并核对结果；停止等待本身不会停止执行。",
+            "originalUrl": "https://juejin.cn/post/7720607429012095014",
+            "publishedAt": "2026-12-19T06:55:43.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 47,
             "tags": [
+              "Codex",
+              "Claude",
+              "AI 编程实战",
               "AI Agent",
-              "MCP",
-              "实战",
-              "避坑",
-              "blog"
+              "Agent"
             ]
           }
         ],
         "toolUpdates": [
+          {
+            "id": "juejin_7720565597180280866",
+            "title": "腾讯版 Claude Code 正式更名 WorkBuddy Code（附实测）",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "苍何",
+            "summary": "我也把自己电脑上的 CodeBuddy 更新到了最新版本，针对这次升级的几个重点能力做了一轮实测，给大家分享一下体验。",
+            "originalUrl": "https://juejin.cn/post/7720565597180280866",
+            "publishedAt": "2026-12-19T11:02:13.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 19,
+            "tags": [
+              "Claude Code",
+              "其他工具",
+              "Claude",
+              "AI 编程实战",
+              "实测",
+              "体验"
+            ]
+          },
+          {
+            "id": "cnblogs_61c35fac762886",
+            "title": "Go (Kratos) + React 单镜像自托管 AI API 网关实战：一套 Docker 统一接管 Claude Code、Cursor 与 OpenAI SDK 的双协议转换、Key 池容灾与额度治理 - 风清扬 No.1",
+            "sourceId": "cnblogs",
+            "sourceName": "博客园",
+            "author": "风清扬 No.1",
+            "summary": "团队里同时用 Claude Code、Cursor、Codex 和 OpenAI SDK 之后，很快会出现几个绕不开的问题： 上游 API Key 被复制到每个人的电脑和配置文件里，谁泄露了都很难追查； 每个工具说的协议不一样，Claude Code 走 Anthropic Messages，Cur",
+            "originalUrl": "https://www.cnblogs.com/fengqingyangNo1/p/24022897",
+            "publishedAt": "2026-12-19T10:17:00.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "GPT",
+              "Claude",
+              "AI 编程实战"
+            ]
+          },
           {
             "id": "v2ex_1265879",
             "title": "做了个零依赖小工具 Replica，给 Claude Code / Codex 加个个人语风库和写后把关 Hook",
@@ -159,64 +202,67 @@
             ]
           },
           {
-            "id": "v2ex_1265710",
-            "title": "求助帖：如果最大化利用 codex 和 antigravity 来提高高中生的成绩？",
+            "id": "v2ex_1265933",
+            "title": "astra6.3 是我见过最有人味的模型",
             "sourceId": "v2ex",
             "sourceName": "V2EX",
-            "author": "apollo007",
-            "summary": "目前孩子高二理科，平时大概 500 分，家里人希望他高考能冲到 600 分以上。现在提分进度有点慢，家里人挺着急的，我就琢磨着现在 AI 这么强大，能不能借助它来提高涨分效率？不知道各位有什么高见？ 目前我已经订阅了 Codex Plus 和 Antigravity 的 Pro 账号，如果有必要也可以进一步升级。但具体怎样才能充分利用好这些工具来提高成绩呢？实际操作的方法是什么？ 之前见过有人学滑雪，录下视频发给 C…",
-            "originalUrl": "https://www.v2ex.com/t/1265710",
-            "publishedAt": "2026-12-18T06:42:30.000Z",
+            "author": "zisen",
+            "summary": "最近看到 anthropic 出了一个新的开源 repo，想让 ai 帮我了解一下，于是我把同一份提示词发给了三个模型，分别是 astra，carbon，opus，提示词是：“看下这个 https://github.com/anthropics/rattle 解释一下这是啥”，大家可以猜一下哪个模型对应哪个回答，答案在末尾，统一用的都是 claude code，通过 magpie 转接到三家模型的 API，商业 AP…",
+            "originalUrl": "https://www.v2ex.com/t/1265933",
+            "publishedAt": "2026-12-19T09:33:40.000Z",
             "likes": null,
-            "replies": 42,
+            "replies": 8,
             "views": null,
             "tags": [
-              "Antigravity",
-              "Codex",
-              "AI 编程实战",
-              "订阅",
-              "问与答"
-            ]
-          },
-          {
-            "id": "v2ex_1265862",
-            "title": "GPT Plus 用户也能免费使用 Skydive",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "eoeapp",
-            "summary": "今天打开 Codex，发现我的 Plus 账户也能用 Skydive 了。太神奇了。 ![图片](https://record-voice.toolsba.top/media/image-de731021ed3d.png)",
-            "originalUrl": "https://www.v2ex.com/t/1265862",
-            "publishedAt": "2026-12-19T02:43:46.000Z",
-            "likes": null,
-            "replies": 4,
-            "views": null,
-            "tags": [
-              "Codex",
+              "Claude Code",
               "GPT",
+              "Claude",
               "AI 编程实战",
-              "免费",
+              "开源项目",
               "OpenAI"
             ]
           },
           {
-            "id": "oschina_4669a6e89313c8",
-            "title": "Termexo 0.25.0 发布，支持跨仓库审查代码和按需读取远程终端历史",
-            "sourceId": "oschina",
-            "sourceName": "开源中国 OSCHINA",
-            "author": null,
-            "summary": "Termexo 是一款采用 MIT 许可证的跨平台 AI 编程终端工作台。开发者可以在同一项目中并排运行 Codex CLI、Claude Code 和普通命令行，跟踪任务状态、恢复会话，也可以从手机接回正在运行的终端。 0.25.0 的 Git 窗口支持独立选择仓库。例如，前端项目的助手还在运行时，可以选择后端目录检查差异，无需改变前端终端的工作...",
-            "originalUrl": "https://www.oschina.net/news/504371",
-            "publishedAt": "2026-12-17T08:20:21.000Z",
+            "id": "juejin_7720607429012095014",
+            "title": "从 Claude、Pi 到 Codex：我们如何在自己的 Agent Runtime 中实现多生态 Hook？",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "hpoenixf",
+            "summary": "同名 Hook 的输入、退出码和效果可能不同，须按生态适配，不支持的组合明确拒绝。把受审 Pi 模块和闭包放进独立进程，可在超时时发起终止并核对结果；停止等待本身不会停止执行。",
+            "originalUrl": "https://juejin.cn/post/7720607429012095014",
+            "publishedAt": "2026-12-19T06:55:43.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 47,
+            "tags": [
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "Agent"
+            ]
+          }
+        ],
+        "modelDiscussions": [
+          {
+            "id": "cnblogs_61c35fac762886",
+            "title": "Go (Kratos) + React 单镜像自托管 AI API 网关实战：一套 Docker 统一接管 Claude Code、Cursor 与 OpenAI SDK 的双协议转换、Key 池容灾与额度治理 - 风清扬 No.1",
+            "sourceId": "cnblogs",
+            "sourceName": "博客园",
+            "author": "风清扬 No.1",
+            "summary": "团队里同时用 Claude Code、Cursor、Codex 和 OpenAI SDK 之后，很快会出现几个绕不开的问题： 上游 API Key 被复制到每个人的电脑和配置文件里，谁泄露了都很难追查； 每个工具说的协议不一样，Claude Code 走 Anthropic Messages，Cur",
+            "originalUrl": "https://www.cnblogs.com/fengqingyangNo1/p/24022897",
+            "publishedAt": "2026-12-19T10:17:00.000Z",
             "likes": null,
             "replies": null,
             "views": null,
             "tags": [
               "Claude Code",
               "Codex",
+              "Cursor",
+              "GPT",
               "Claude",
-              "AI 编程实战",
-              "开源项目",
-              "更新"
+              "AI 编程实战"
             ]
           },
           {
@@ -230,28 +276,7 @@
             "publishedAt": "2026-12-19T04:00:00.000Z",
             "likes": 22,
             "replies": 19,
-            "views": 707,
-            "tags": [
-              "Codex",
-              "GPT",
-              "AI 编程实战",
-              "blog"
-            ]
-          }
-        ],
-        "modelDiscussions": [
-          {
-            "id": "csdn_172609720",
-            "title": "Codex 与 ChatGPT：会话管理、记忆读写与学习环境隔离",
-            "sourceId": "csdn",
-            "sourceName": "CSDN",
-            "author": "Brookty",
-            "summary": "",
-            "originalUrl": "https://blog.csdn.net/2401_86112610/article/details/172609720",
-            "publishedAt": "2026-12-19T04:00:00.000Z",
-            "likes": 22,
-            "replies": 19,
-            "views": 707,
+            "views": 723,
             "tags": [
               "Codex",
               "GPT",
@@ -269,7 +294,7 @@
             "originalUrl": "https://www.v2ex.com/t/1265810",
             "publishedAt": "2026-12-18T12:24:27.000Z",
             "likes": null,
-            "replies": 68,
+            "replies": 79,
             "views": null,
             "tags": [
               "Claude",
@@ -277,25 +302,6 @@
               "AI 编程实战",
               "前端开发",
               "职场话题"
-            ]
-          },
-          {
-            "id": "v2ex_1265693",
-            "title": "野心勃勃的计划，我要做一个全新的移动端操作系统，做华为也没做到的事。",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "Facilis",
-            "summary": "https://github.com/619dev/velox-os 写代码的是 gpt 6.3 astra 欢迎大佬们多提意见",
-            "originalUrl": "https://www.v2ex.com/t/1265693",
-            "publishedAt": "2026-12-18T05:36:15.000Z",
-            "likes": null,
-            "replies": 53,
-            "views": null,
-            "tags": [
-              "GPT",
-              "开源项目",
-              "分享",
-              "分享创造"
             ]
           },
           {
@@ -337,6 +343,48 @@
         ],
         "devPractices": [
           {
+            "id": "juejin_7720565597180280866",
+            "title": "腾讯版 Claude Code 正式更名 WorkBuddy Code（附实测）",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "苍何",
+            "summary": "我也把自己电脑上的 CodeBuddy 更新到了最新版本，针对这次升级的几个重点能力做了一轮实测，给大家分享一下体验。",
+            "originalUrl": "https://juejin.cn/post/7720565597180280866",
+            "publishedAt": "2026-12-19T11:02:13.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 19,
+            "tags": [
+              "Claude Code",
+              "其他工具",
+              "Claude",
+              "AI 编程实战",
+              "实测",
+              "体验"
+            ]
+          },
+          {
+            "id": "cnblogs_61c35fac762886",
+            "title": "Go (Kratos) + React 单镜像自托管 AI API 网关实战：一套 Docker 统一接管 Claude Code、Cursor 与 OpenAI SDK 的双协议转换、Key 池容灾与额度治理 - 风清扬 No.1",
+            "sourceId": "cnblogs",
+            "sourceName": "博客园",
+            "author": "风清扬 No.1",
+            "summary": "团队里同时用 Claude Code、Cursor、Codex 和 OpenAI SDK 之后，很快会出现几个绕不开的问题： 上游 API Key 被复制到每个人的电脑和配置文件里，谁泄露了都很难追查； 每个工具说的协议不一样，Claude Code 走 Anthropic Messages，Cur",
+            "originalUrl": "https://www.cnblogs.com/fengqingyangNo1/p/24022897",
+            "publishedAt": "2026-12-19T10:17:00.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "GPT",
+              "Claude",
+              "AI 编程实战"
+            ]
+          },
+          {
             "id": "v2ex_1265879",
             "title": "做了个零依赖小工具 Replica，给 Claude Code / Codex 加个个人语风库和写后把关 Hook",
             "sourceId": "v2ex",
@@ -358,98 +406,66 @@
             ]
           },
           {
-            "id": "v2ex_1265750",
-            "title": "手头 Claude Ultra / Google Ultra / ChatGPT 周期末尾常有富余额度，免费帮 V 友的开源项目修 Bug / 提 PR",
+            "id": "v2ex_1265933",
+            "title": "astra6.3 是我见过最有人味的模型",
             "sourceId": "v2ex",
             "sourceName": "V2EX",
-            "author": "heyzen",
-            "summary": "开了 Claude Ultra、Google Ultra 和 ChatGPT 几个订阅，平时重度写代码，但到了每个周期最后几天还是经常用不完，过期清零挺可惜的。 与其浪费，不如把这些富余额度回馈给开源社区。如果你正在维护开源项目，有积压的缺陷、缺单元测试、难定位的 Bug 或者希望做一次深度排查 / Code Review，欢迎直接在回复里留下： 1. GitHub 仓库链接 2. 具体诉求（例如：某个 Issue/…",
-            "originalUrl": "https://www.v2ex.com/t/1265750",
-            "publishedAt": "2026-12-18T08:58:21.000Z",
+            "author": "zisen",
+            "summary": "最近看到 anthropic 出了一个新的开源 repo，想让 ai 帮我了解一下，于是我把同一份提示词发给了三个模型，分别是 astra，carbon，opus，提示词是：“看下这个 https://github.com/anthropics/rattle 解释一下这是啥”，大家可以猜一下哪个模型对应哪个回答，答案在末尾，统一用的都是 claude code，通过 magpie 转接到三家模型的 API，商业 AP…",
+            "originalUrl": "https://www.v2ex.com/t/1265933",
+            "publishedAt": "2026-12-19T09:33:40.000Z",
             "likes": null,
-            "replies": 16,
+            "replies": 8,
             "views": null,
             "tags": [
+              "Claude Code",
               "GPT",
               "Claude",
+              "AI 编程实战",
               "开源项目",
-              "免费",
-              "额度",
-              "订阅"
+              "OpenAI"
             ]
           },
           {
-            "id": "v2ex_1265880",
-            "title": "GPT6.3 能力测试，我实测了一下。包括用量，速度，出来的程序效果",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "silverdog",
-            "summary": "### 账号 GPT Pro 100 ``` 实测用量周的55%左右，用量个人觉得可以这个量挺多的（中间也混合着处理一些真题数据），感觉比claude5x 多一些。比gemini的多很多。Gemini 的 99美元的感觉不抗造。虽然里面有opus5.5 然后全程用的是6.3 Astra MAX，没用1.5x倍速 ``` 技术栈：python + react + 小程序原生语法 小程序+管理后台+API+web端（响应…",
-            "originalUrl": "https://www.v2ex.com/t/1265880",
-            "publishedAt": "2026-12-19T04:28:39.000Z",
-            "likes": null,
-            "replies": 1,
-            "views": null,
+            "id": "juejin_7720607429012095014",
+            "title": "从 Claude、Pi 到 Codex：我们如何在自己的 Agent Runtime 中实现多生态 Hook？",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "hpoenixf",
+            "summary": "同名 Hook 的输入、退出码和效果可能不同，须按生态适配，不支持的组合明确拒绝。把受审 Pi 模块和闭包放进独立进程，可在超时时发起终止并核对结果；停止等待本身不会停止执行。",
+            "originalUrl": "https://juejin.cn/post/7720607429012095014",
+            "publishedAt": "2026-12-19T06:55:43.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 47,
             "tags": [
-              "GPT",
+              "Codex",
               "Claude",
-              "Gemini",
-              "网站开发",
-              "微信小程序",
-              "实测"
-            ]
-          },
-          {
-            "id": "juejin_pin_7720529661302571049",
-            "title": "昇腾910A的开源项目：MiniMax-H3 和 Qwen-Image 的踩坑与限制",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "星火infra",
-            "summary": "昇腾910A的开源项目：MiniMax-H3 和 Qwen-Image 的踩坑与限制 手里有批昇腾910A，CANN 9.1，生态基本停摆。最近把两个模型的适配过程整理成了仓库，不是一键部署包，主要是算子补丁、启动脚本、看门狗和实测数据。 在线站试用至 2026.12.31：infra.starblooming.cn 🎬 MiniMax-H3｜视频生成，8卡 TP8 · 走 SGLang diffusion 路径，…",
-            "originalUrl": "https://juejin.cn/pin/7720529661302571049",
-            "publishedAt": "2026-12-19T04:47:13.000Z",
-            "likes": 1,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "Qwen",
-              "MiniMax",
-              "开源项目",
-              "产品部署",
-              "实测",
-              "踩坑"
-            ]
-          },
-          {
-            "id": "juejin_pin_7720539453064151075",
-            "title": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "科技热点",
-            "summary": "#每日快讯# 豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活 AIVA ME7 2026年12月16日，火山引擎上海FORCE原动力大会发布豆包座舱助手双擎版，首次将豆包大模型部署到车载端侧，并与升级后的云端引擎协同工作；AIVA品牌首款车型AIVA ME7成为首搭车型，其“AI 默契座舱”同步首秀。 在新能源汽车竞争白热化、智能化配置加速同质…",
-            "originalUrl": "https://juejin.cn/pin/7720539453064151075",
-            "publishedAt": "2026-12-19T04:10:08.000Z",
-            "likes": 1,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "豆包",
+              "AI 编程实战",
               "AI Agent",
-              "产品部署",
-              "沸点",
-              "大模型生态圈"
+              "Agent"
             ]
           }
         ],
         "openSourceProjects": [
+          {
+            "id": "github_langgenius_dify",
+            "name": "langgenius/dify",
+            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
+            "url": "https://github.com/langgenius/dify",
+            "language": "Python",
+            "stars": 163332,
+            "latestVersion": "1.21.0",
+            "category": "AI 自动化工具"
+          },
           {
             "id": "github_openclaw_openclaw",
             "name": "openclaw/openclaw",
             "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
             "url": "https://github.com/openclaw/openclaw",
             "language": "TypeScript",
-            "stars": 396424,
-            "latestVersion": "v2026.12.15",
+            "stars": 396439,
+            "latestVersion": "v2026.12.16",
             "category": "AI Agent"
           },
           {
@@ -458,7 +474,7 @@
             "description": "The open source coding agent.",
             "url": "https://github.com/anomalyco/opencode",
             "language": "Rust",
-            "stars": 234292,
+            "stars": 234369,
             "latestVersion": "v2.6.4",
             "category": "AI 编程工具"
           },
@@ -468,7 +484,7 @@
             "description": "Coding agent that runs in your terminal",
             "url": "https://github.com/openai/codex",
             "language": "Rust",
-            "stars": 139095,
+            "stars": 139137,
             "latestVersion": "rust-v0.179.0",
             "category": "AI 编程工具"
           },
@@ -478,22 +494,54 @@
             "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows…",
             "url": "https://github.com/anthropics/claude-code",
             "language": "TypeScript",
-            "stars": 159651,
+            "stars": 159695,
             "latestVersion": "v2.1.353",
-            "category": "AI 编程工具"
-          },
-          {
-            "id": "github_google-gemini_gemini-cli",
-            "name": "google-gemini/gemini-cli",
-            "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-            "url": "https://github.com/google-gemini/gemini-cli",
-            "language": "TypeScript",
-            "stars": 110065,
-            "latestVersion": "v0.74.1",
             "category": "AI 编程工具"
           }
         ],
         "worthReading": [
+          {
+            "id": "juejin_7720565597180280866",
+            "title": "腾讯版 Claude Code 正式更名 WorkBuddy Code（附实测）",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "苍何",
+            "summary": "我也把自己电脑上的 CodeBuddy 更新到了最新版本，针对这次升级的几个重点能力做了一轮实测，给大家分享一下体验。",
+            "originalUrl": "https://juejin.cn/post/7720565597180280866",
+            "publishedAt": "2026-12-19T11:02:13.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 19,
+            "tags": [
+              "Claude Code",
+              "其他工具",
+              "Claude",
+              "AI 编程实战",
+              "实测",
+              "体验"
+            ]
+          },
+          {
+            "id": "cnblogs_61c35fac762886",
+            "title": "Go (Kratos) + React 单镜像自托管 AI API 网关实战：一套 Docker 统一接管 Claude Code、Cursor 与 OpenAI SDK 的双协议转换、Key 池容灾与额度治理 - 风清扬 No.1",
+            "sourceId": "cnblogs",
+            "sourceName": "博客园",
+            "author": "风清扬 No.1",
+            "summary": "团队里同时用 Claude Code、Cursor、Codex 和 OpenAI SDK 之后，很快会出现几个绕不开的问题： 上游 API Key 被复制到每个人的电脑和配置文件里，谁泄露了都很难追查； 每个工具说的协议不一样，Claude Code 走 Anthropic Messages，Cur",
+            "originalUrl": "https://www.cnblogs.com/fengqingyangNo1/p/24022897",
+            "publishedAt": "2026-12-19T10:17:00.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "GPT",
+              "Claude",
+              "AI 编程实战"
+            ]
+          },
           {
             "id": "v2ex_1265879",
             "title": "做了个零依赖小工具 Replica，给 Claude Code / Codex 加个个人语风库和写后把关 Hook",
@@ -516,6 +564,27 @@
             ]
           },
           {
+            "id": "v2ex_1265933",
+            "title": "astra6.3 是我见过最有人味的模型",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "zisen",
+            "summary": "最近看到 anthropic 出了一个新的开源 repo，想让 ai 帮我了解一下，于是我把同一份提示词发给了三个模型，分别是 astra，carbon，opus，提示词是：“看下这个 https://github.com/anthropics/rattle 解释一下这是啥”，大家可以猜一下哪个模型对应哪个回答，答案在末尾，统一用的都是 claude code，通过 magpie 转接到三家模型的 API，商业 AP…",
+            "originalUrl": "https://www.v2ex.com/t/1265933",
+            "publishedAt": "2026-12-19T09:33:40.000Z",
+            "likes": null,
+            "replies": 8,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "GPT",
+              "Claude",
+              "AI 编程实战",
+              "开源项目",
+              "OpenAI"
+            ]
+          },
+          {
             "id": "v2ex_1265880",
             "title": "GPT6.3 能力测试，我实测了一下。包括用量，速度，出来的程序效果",
             "sourceId": "v2ex",
@@ -534,67 +603,6 @@
               "网站开发",
               "微信小程序",
               "实测"
-            ]
-          },
-          {
-            "id": "juejin_pin_7720529661302571049",
-            "title": "昇腾910A的开源项目：MiniMax-H3 和 Qwen-Image 的踩坑与限制",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "星火infra",
-            "summary": "昇腾910A的开源项目：MiniMax-H3 和 Qwen-Image 的踩坑与限制 手里有批昇腾910A，CANN 9.1，生态基本停摆。最近把两个模型的适配过程整理成了仓库，不是一键部署包，主要是算子补丁、启动脚本、看门狗和实测数据。 在线站试用至 2026.12.31：infra.starblooming.cn 🎬 MiniMax-H3｜视频生成，8卡 TP8 · 走 SGLang diffusion 路径，…",
-            "originalUrl": "https://juejin.cn/pin/7720529661302571049",
-            "publishedAt": "2026-12-19T04:47:13.000Z",
-            "likes": 1,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "Qwen",
-              "MiniMax",
-              "开源项目",
-              "产品部署",
-              "实测",
-              "踩坑"
-            ]
-          },
-          {
-            "id": "juejin_pin_7720539453064151075",
-            "title": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "科技热点",
-            "summary": "#每日快讯# 豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活 AIVA ME7 2026年12月16日，火山引擎上海FORCE原动力大会发布豆包座舱助手双擎版，首次将豆包大模型部署到车载端侧，并与升级后的云端引擎协同工作；AIVA品牌首款车型AIVA ME7成为首搭车型，其“AI 默契座舱”同步首秀。 在新能源汽车竞争白热化、智能化配置加速同质…",
-            "originalUrl": "https://juejin.cn/pin/7720539453064151075",
-            "publishedAt": "2026-12-19T04:10:08.000Z",
-            "likes": 1,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "豆包",
-              "AI Agent",
-              "产品部署",
-              "沸点",
-              "大模型生态圈"
-            ]
-          },
-          {
-            "id": "v2ex_1265862",
-            "title": "GPT Plus 用户也能免费使用 Skydive",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "eoeapp",
-            "summary": "今天打开 Codex，发现我的 Plus 账户也能用 Skydive 了。太神奇了。 ![图片](https://record-voice.toolsba.top/media/image-de731021ed3d.png)",
-            "originalUrl": "https://www.v2ex.com/t/1265862",
-            "publishedAt": "2026-12-19T02:43:46.000Z",
-            "likes": null,
-            "replies": 4,
-            "views": null,
-            "tags": [
-              "Codex",
-              "GPT",
-              "AI 编程实战",
-              "免费",
-              "OpenAI"
             ]
           }
         ]

@@ -1,101 +1,101 @@
 {
-  "updatedAt": "2026-12-19T05:11:34.501Z",
+  "updatedAt": "2026-12-19T11:56:30.717Z",
   "trending": [
     {
       "keyword": "AI Agent",
+      "count": 31
+    },
+    {
+      "keyword": "GPT",
       "count": 27
     },
     {
       "keyword": "开源项目",
-      "count": 23
+      "count": 26
+    },
+    {
+      "keyword": "AI 编程实战",
+      "count": 25
+    },
+    {
+      "keyword": "Claude",
+      "count": 21
     },
     {
       "keyword": "开源",
       "count": 19
     },
     {
-      "keyword": "GPT",
-      "count": 18
+      "keyword": "问题",
+      "count": 17
     },
     {
-      "keyword": "AI 编程实战",
+      "keyword": "Codex",
       "count": 16
     },
     {
-      "keyword": "Claude",
-      "count": 14
+      "keyword": "Gemini",
+      "count": 15
     },
     {
       "keyword": "更新",
       "count": 13
     },
     {
+      "keyword": "分享",
+      "count": 12
+    },
+    {
       "keyword": "综合新闻",
       "count": 12
     },
     {
-      "keyword": "问题",
-      "count": 11
-    },
-    {
-      "keyword": "Gemini",
+      "keyword": "沸点",
       "count": 10
     },
     {
-      "keyword": "Codex",
+      "keyword": "OpenAI",
       "count": 9
+    },
+    {
+      "keyword": "豆包",
+      "count": 8
+    },
+    {
+      "keyword": "额度",
+      "count": 8
+    },
+    {
+      "keyword": "后端开发",
+      "count": 8
+    },
+    {
+      "keyword": "Claude Code",
+      "count": 8
+    },
+    {
+      "keyword": "大模型生态圈",
+      "count": 8
+    },
+    {
+      "keyword": "分享创造",
+      "count": 8
+    },
+    {
+      "keyword": "DeepSeek",
+      "count": 8
     },
     {
       "keyword": "网站开发",
       "count": 8
     },
     {
-      "keyword": "分享",
-      "count": 7
-    },
-    {
-      "keyword": "豆包",
-      "count": 7
-    },
-    {
-      "keyword": "沸点",
-      "count": 7
-    },
-    {
-      "keyword": "大模型生态圈",
+      "keyword": "blog",
       "count": 7
     },
     {
       "keyword": "软件更新新闻",
       "count": 7
-    },
-    {
-      "keyword": "DeepSeek",
-      "count": 6
-    },
-    {
-      "keyword": "Claude Code",
-      "count": 5
-    },
-    {
-      "keyword": "blog",
-      "count": 5
-    },
-    {
-      "keyword": "后端开发",
-      "count": 5
-    },
-    {
-      "keyword": "程序员",
-      "count": 5
-    },
-    {
-      "keyword": "分享创造",
-      "count": 4
-    },
-    {
-      "keyword": "价格",
-      "count": 4
     }
   ],
   "suggestedKeywords": [
