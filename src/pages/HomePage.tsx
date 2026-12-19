@@ -1,11 +1,12 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { Filter, RefreshCw, SlidersHorizontal, X } from 'lucide-react';
+import { Compass, ExternalLink, Filter, PlusCircle, RefreshCw, SlidersHorizontal, X } from 'lucide-react';
 import { Layout } from '@/components/Layout';
 import { PostItem } from '@/components/PostItem';
+import { ManualSaveModal } from '@/components/ManualSaveModal';
 import { useApp } from '@/stores/AppContext';
 import { useScrollRestore } from '@/hooks/useScrollRestore';
-import type { FeedTab, Post } from '@/types';
+import type { FeedTab, Post, SourceConfig } from '@/types';
 
 interface HomePageProps {
   forcedTab?: FeedTab;
@@ -40,6 +41,15 @@ export const HomePage: React.FC<HomePageProps> = ({ forcedTab }) => {
 
   const [searchParams, setSearchParams] = useSearchParams();
   const [mobileFilterOpen, setMobileFilterOpen] = useState(false);
+  const [activeManualSource, setActiveManualSource] = useState<SourceConfig | null>(null);
+  const [manualSaveSource, setManualSaveSource] = useState<string | null>(null);
+
+  const manualSources = useMemo(() => {
+    const list = (dataset?.sourcesPayload.sources || []).filter(
+      (s) => s.contentType === 'community' && s.tier === 'C'
+    );
+    return [...list].sort((a, b) => (a.id === 'xiaoheihe' ? -1 : b.id === 'xiaoheihe' ? 1 : 0));
+  }, [dataset]);
 
   const urlSource = searchParams.get('source');
   useEffect(() => {
@@ -193,6 +203,84 @@ export const HomePage: React.FC<HomePageProps> = ({ forcedTab }) => {
             </button>
           ))}
         </div>
+
+        {/* Manual C-tier community quick-access row (Xiaoheihe pinned first, honestly marked as manual entry) */}
+        {manualSources.length > 0 && (
+          <div className="border-t border-slate-100 px-3 py-2 dark:border-slate-800">
+            <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+              <Compass className="h-3.5 w-3.5 text-amber-500 shrink-0 mr-0.5" />
+              <span className="whitespace-nowrap text-[11px] font-medium text-slate-400 mr-0.5">
+                手动直达:
+              </span>
+              {manualSources.map((src) => {
+                const selected = activeManualSource?.id === src.id;
+                return (
+                  <button
+                    key={src.id}
+                    type="button"
+                    onClick={() => setActiveManualSource(selected ? null : src)}
+                    className={`inline-flex items-center gap-1 whitespace-nowrap rounded-md border px-2 py-0.5 text-xs font-medium transition-colors ${
+                      selected
+                        ? 'border-amber-400 bg-amber-50 text-amber-800 dark:border-amber-600 dark:bg-amber-950/60 dark:text-amber-200'
+                        : 'border-dashed border-slate-300 bg-white text-slate-600 hover:border-amber-400 hover:text-amber-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300'
+                    }`}
+                  >
+                    <span>{src.id === 'xiaoheihe' ? '小黑盒 AI 专区' : src.shortName}</span>
+                    <span className="text-[10px] text-amber-600 dark:text-amber-400">手动</span>
+                  </button>
+                );
+              })}
+            </div>
+
+            {activeManualSource && (
+              <div className="mt-2.5 rounded-lg border border-amber-200/80 bg-amber-50/50 p-3 text-xs dark:border-amber-900/50 dark:bg-amber-950/30">
+                <div className="mb-1.5 flex items-center justify-between gap-2">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="font-bold text-slate-900 dark:text-white">
+                      {activeManualSource.name}
+                    </span>
+                    <span className="rounded bg-amber-100 px-1.5 py-0.5 text-[10px] font-medium text-amber-800 dark:bg-amber-900/60 dark:text-amber-200">
+                      C 类 · 暂不支持自动同步
+                    </span>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => setActiveManualSource(null)}
+                    aria-label="收起快捷入口"
+                    className="rounded p-0.5 text-slate-400 hover:text-slate-600"
+                  >
+                    <X className="h-3.5 w-3.5" />
+                  </button>
+                </div>
+                <p className="mb-2 text-[11px] text-slate-600 dark:text-slate-400">
+                  {activeManualSource.notes}
+                </p>
+                <div className="flex flex-wrap gap-1.5">
+                  {(activeManualSource.quickLinks || []).map((ql) => (
+                    <a
+                      key={ql.url}
+                      href={ql.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 rounded-md border border-slate-200 bg-white px-2 py-1 text-[11px] font-medium text-slate-700 hover:border-blue-400 hover:text-blue-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+                    >
+                      <span>{ql.label}</span>
+                      <ExternalLink className="h-2.5 w-2.5 opacity-60" />
+                    </a>
+                  ))}
+                  <button
+                    type="button"
+                    onClick={() => setManualSaveSource(activeManualSource.shortName)}
+                    className="inline-flex items-center gap-1 rounded-md bg-blue-600 px-2.5 py-1 text-[11px] font-medium text-white hover:bg-blue-700"
+                  >
+                    <PlusCircle className="h-3 w-3" />
+                    <span>保存该平台帖子链接</span>
+                  </button>
+                </div>
+              </div>
+            )}
+          </div>
+        )}
       </div>
 
       {/* Hot tab honest engagement notice */}
@@ -353,6 +441,12 @@ export const HomePage: React.FC<HomePageProps> = ({ forcedTab }) => {
           </div>
         </div>
       )}
+
+      <ManualSaveModal
+        open={manualSaveSource !== null}
+        defaultSourceName={manualSaveSource || '小黑盒'}
+        onClose={() => setManualSaveSource(null)}
+      />
     </Layout>
   );
 };

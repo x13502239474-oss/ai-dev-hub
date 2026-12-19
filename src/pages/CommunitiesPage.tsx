@@ -32,7 +32,13 @@ export const CommunitiesPage: React.FC = () => {
   const [desc, setDesc] = useState('');
   const [formErr, setFormErr] = useState('');
 
-  const sources = dataset?.sourcesPayload.sources || [];
+  const rawSources = dataset?.sourcesPayload.sources || [];
+  // Pin 小黑盒 AI 专区 at the very top of Communities page per user priority, while honestly keeping C-tier badge
+  const sources = [...rawSources].sort((a, b) => {
+    if (a.id === 'xiaoheihe') return -1;
+    if (b.id === 'xiaoheihe') return 1;
+    return 0;
+  });
   const statusMap = dataset?.sourceStatusPayload.statuses || {};
 
   const handleAddCustom = (e: React.FormEvent) => {

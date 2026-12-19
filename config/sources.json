@@ -199,10 +199,13 @@
       "notes": "已实测：官网为前端 SPA，移动端接口返回签名校验失败。遵守平台规则不绕过鉴权，提供 AI 专区快捷入口、关键词搜索入口与手动收藏帖子功能。",
       "quickLinks": [
         { "label": "小黑盒社区首页", "url": "https://www.xiaoheihe.cn/app/bbs/home" },
-        { "label": "搜索「AI编程」", "url": "https://www.xiaoheihe.cn/app/search?q=AI%E7%BC%96%E7%A8%8B" },
-        { "label": "搜索「Claude Code」", "url": "https://www.xiaoheihe.cn/app/search?q=Claude+Code" },
-        { "label": "搜索「Cursor」", "url": "https://www.xiaoheihe.cn/app/search?q=Cursor" },
-        { "label": "搜索「Antigravity」", "url": "https://www.xiaoheihe.cn/app/search?q=Antigravity" }
+        { "label": "搜「AI编程」", "url": "https://www.xiaoheihe.cn/app/search?q=AI%E7%BC%96%E7%A8%8B" },
+        { "label": "搜「Claude Code」", "url": "https://www.xiaoheihe.cn/app/search?q=Claude+Code" },
+        { "label": "搜「Codex」", "url": "https://www.xiaoheihe.cn/app/search?q=Codex" },
+        { "label": "搜「Cursor」", "url": "https://www.xiaoheihe.cn/app/search?q=Cursor" },
+        { "label": "搜「Antigravity」", "url": "https://www.xiaoheihe.cn/app/search?q=Antigravity" },
+        { "label": "搜「DeepSeek」", "url": "https://www.xiaoheihe.cn/app/search?q=DeepSeek" },
+        { "label": "搜「AI订阅额度」", "url": "https://www.xiaoheihe.cn/app/search?q=AI%E8%AE%A2%E9%98%85" }
       ]
     },
     {

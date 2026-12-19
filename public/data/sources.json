@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:11:34.471Z",
+  "updatedAt": "2026-12-19T06:49:46.190Z",
   "retentionDays": 30,
   "sources": [
     {
@@ -202,20 +202,32 @@
           "url": "https://www.xiaoheihe.cn/app/bbs/home"
         },
         {
-          "label": "搜索「AI编程」",
+          "label": "搜「AI编程」",
           "url": "https://www.xiaoheihe.cn/app/search?q=AI%E7%BC%96%E7%A8%8B"
         },
         {
-          "label": "搜索「Claude Code」",
+          "label": "搜「Claude Code」",
           "url": "https://www.xiaoheihe.cn/app/search?q=Claude+Code"
         },
         {
-          "label": "搜索「Cursor」",
+          "label": "搜「Codex」",
+          "url": "https://www.xiaoheihe.cn/app/search?q=Codex"
+        },
+        {
+          "label": "搜「Cursor」",
           "url": "https://www.xiaoheihe.cn/app/search?q=Cursor"
         },
         {
-          "label": "搜索「Antigravity」",
+          "label": "搜「Antigravity」",
           "url": "https://www.xiaoheihe.cn/app/search?q=Antigravity"
+        },
+        {
+          "label": "搜「DeepSeek」",
+          "url": "https://www.xiaoheihe.cn/app/search?q=DeepSeek"
+        },
+        {
+          "label": "搜「AI订阅额度」",
+          "url": "https://www.xiaoheihe.cn/app/search?q=AI%E8%AE%A2%E9%98%85"
         }
       ]
     },
