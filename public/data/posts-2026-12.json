@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-19T21:13:08.240Z",
-  "count": 137,
+  "updatedAt": "2026-12-19T23:52:39.708Z",
+  "count": 138,
   "posts": [
     {
       "id": "v2ex_1265994",
@@ -14,7 +14,7 @@
       "summary": "最近项目里同时要用好几家的模型，GPT、Claude、Gemini 加上 DeepSeek、Qwen 这些开源的，每家单独注册、充值、管 Key，账单也分散，挺折腾。后来试了 CometAPI，简单说下情况。 一、它是什么 和 OpenRouter 类似的 API 聚合平台，一个 Key 调 500+ 模型，文本、图像、语音、视频都有。切换模型只需要改 model 参数。 二、接入方式 兼容 OpenAI 格式，原来…",
       "publishedAt": "2026-12-19T20:25:20.000Z",
       "fetchedAt": "2026-12-19T21:12:35.901Z",
-      "updatedAt": "2026-12-19T21:12:35.901Z",
+      "updatedAt": "2026-12-19T23:52:08.324Z",
       "category": "llm-models",
       "practiceCategories": [
         "open-source"
@@ -55,7 +55,7 @@
       "summary": "不太调用太猛，触发内部风控，查你账号一个一个准 可能有人会质疑我，我之前回过很多贴还被举报了，什么我是做中转的做住宅 ip 的。我如果真指着这个平台带来的用户那我早死翘翘了。我真的有苦说不出啊 ，本来是想帮助大家的，我觉得这个平台的程序员都是高质量的，身边很多人跟他们说这个平台都不知道。不说太多了 又该说我是营销了，还是经验太少了。高台贵手别举报我。 我最高时候 claude 20 个账户 ，chatGpt30 个。…",
       "publishedAt": "2026-12-19T17:19:13.000Z",
       "fetchedAt": "2026-12-19T21:12:35.901Z",
-      "updatedAt": "2026-12-19T21:12:35.901Z",
+      "updatedAt": "2026-12-19T23:52:08.324Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [
@@ -87,7 +87,7 @@
       "summary": "https://resets.page 这个域名如何？ 所有 AI 重置，一页掌握，Telegram 和 QQ 群组都可以订阅 https://i.imgur.com/hAHsNRC.png",
       "publishedAt": "2026-12-19T15:24:09.000Z",
       "fetchedAt": "2026-12-19T16:57:58.096Z",
-      "updatedAt": "2026-12-19T21:12:35.901Z",
+      "updatedAt": "2026-12-19T23:52:08.324Z",
       "category": "ai-tools",
       "practiceCategories": [
         "ai-coding",
@@ -112,7 +112,7 @@
       "replies": 10,
       "views": null,
       "relevanceScore": 52,
-      "popularityScore": 62
+      "popularityScore": 61
     },
     {
       "id": "juejin_pin_7720835450596016179",
@@ -125,7 +125,7 @@
       "summary": "每天2页书，《牛奶可乐经济学3》 豆包总结：市场竞争加剧收入不平等，支出瀑布加重中产压力。 举例：高收入家庭追捧高价学区房、高端课外培训，抬升教育和住房成本，普通家庭为跟上，被迫压缩储蓄、增加房贷与育儿支出。",
       "publishedAt": "2026-12-19T15:20:55.000Z",
       "fetchedAt": "2026-12-19T16:57:54.277Z",
-      "updatedAt": "2026-12-19T21:12:31.923Z",
+      "updatedAt": "2026-12-19T23:52:03.944Z",
       "category": "llm-models",
       "practiceCategories": [
         "monetization"
@@ -144,11 +144,11 @@
       "models": [
         "doubao"
       ],
-      "likes": 0,
+      "likes": 2,
       "replies": 0,
       "views": null,
       "relevanceScore": 27,
-      "popularityScore": 0
+      "popularityScore": 34
     },
     {
       "id": "juejin_7720654631596294179",
@@ -161,7 +161,7 @@
       "summary": "咱们把 RoPE、RMSNorm、SwiGLU、多头注意力（带 GQA）和 KV Cache 这些零件一个个手搓了出来。这一篇先把它们拼成一个手搓版 MiniGPT，然后搬上 4090 显卡训练",
       "publishedAt": "2026-12-19T15:19:04.000Z",
       "fetchedAt": "2026-12-19T16:57:54.277Z",
-      "updatedAt": "2026-12-19T21:12:31.923Z",
+      "updatedAt": "2026-12-19T23:52:03.944Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [
@@ -177,9 +177,9 @@
       ],
       "likes": 1,
       "replies": 0,
-      "views": 34,
+      "views": 50,
       "relevanceScore": 32,
-      "popularityScore": 69
+      "popularityScore": 41
     },
     {
       "id": "csdn_172677497",
@@ -192,7 +192,7 @@
       "summary": "",
       "publishedAt": "2026-12-19T15:00:00.000Z",
       "fetchedAt": "2026-12-19T16:58:05.625Z",
-      "updatedAt": "2026-12-19T16:58:05.625Z",
+      "updatedAt": "2026-12-19T23:52:17.587Z",
       "category": "llm-models",
       "practiceCategories": [
         "backend"
@@ -208,9 +208,9 @@
       ],
       "likes": 5,
       "replies": 1,
-      "views": 380,
+      "views": 403,
       "relevanceScore": 32,
-      "popularityScore": 69
+      "popularityScore": 70
     },
     {
       "id": "v2ex_1265979",
@@ -223,7 +223,7 @@
       "summary": "最近想要对某一些方面的信息做一个定时的搜索并整理有用的结果，就在 Muse 里给了这么一个任务。Muse 也能正常每天按时搜一下并更新搜索结果。但我嫌在 Muse app 里查看结果不方便，就在 AI 的指导下，创建了一个 GitHub private repository，并绑定了一个 Cloudflare 里的 Workers & Pages 里的 Application，还分配了个子域名。这样我可以随时在电脑上…",
       "publishedAt": "2026-12-19T14:59:59.000Z",
       "fetchedAt": "2026-12-19T16:57:58.096Z",
-      "updatedAt": "2026-12-19T21:12:35.901Z",
+      "updatedAt": "2026-12-19T23:52:08.324Z",
       "category": "ai-agent",
       "practiceCategories": [
         "ai-agent",
@@ -258,7 +258,7 @@
       "summary": "系统听写能用，但用久了不太顺手：说完要等、标点要自己补、字有时落不到想落的地方。我每天写东西都要说话输入，就自己写了个小工具，用了三个月，现在基本不用系统听写了。 **用起来是这样的** - 按一个快捷键说，松手，字就出现在光标位置，不用切窗口 - 默认本机识别，说的话不出这台电脑，可以在设置里换 - 标点自动补，长句子不会只出来半截 - 想更好一点可以接自己的大模型账号做润色，不想用就关掉，纯本地也能正常用 - 安…",
       "publishedAt": "2026-12-19T14:49:04.000Z",
       "fetchedAt": "2026-12-19T16:57:58.096Z",
-      "updatedAt": "2026-12-19T21:12:35.901Z",
+      "updatedAt": "2026-12-19T23:52:08.324Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [
@@ -289,7 +289,7 @@
       "summary": "用 AI 做了十几个项目后，我发现自己越来越擅长一件事——切后台。 前端在 EdgeOne，API 走多吉云 CDN，后端部署在几台不同的服务器上，还有 Docker、MySQL、Redis 和各种第三方服务。 项目越来越多，写代码越来越快，运维却越来越麻烦。 市面上的监控面板大多以服务器为中心，而我更希望拥有一个**以项目为中心、能够直接让 AI 参与运维的面板**。 于是我做了 Pilothouse，顺便花了不少…",
       "publishedAt": "2026-12-19T13:55:20.000Z",
       "fetchedAt": "2026-12-19T16:57:58.096Z",
-      "updatedAt": "2026-12-19T21:12:35.901Z",
+      "updatedAt": "2026-12-19T23:52:08.324Z",
       "category": "ai-tools",
       "practiceCategories": [
         "ai-coding",
@@ -327,7 +327,7 @@
       "summary": "https://i.imgur.com/O1Fk7dJ.png",
       "publishedAt": "2026-12-19T13:50:48.000Z",
       "fetchedAt": "2026-12-19T16:57:58.096Z",
-      "updatedAt": "2026-12-19T21:12:35.901Z",
+      "updatedAt": "2026-12-19T23:52:08.324Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [
@@ -360,7 +360,7 @@
       "summary": "定价(每月): Plus 150 Pro $100 700 Pro $200 1220 可联系绿色软件:bG9ja2VyLTA=",
       "publishedAt": "2026-12-19T13:12:16.000Z",
       "fetchedAt": "2026-12-19T16:57:58.096Z",
-      "updatedAt": "2026-12-19T21:12:35.901Z",
+      "updatedAt": "2026-12-19T23:52:08.324Z",
       "category": "llm-models",
       "practiceCategories": [
         "monetization"
@@ -396,7 +396,7 @@
       "summary": "【轻量化复刻大模型 / π0.7】（1）PI0.7解析 0x00 概要 0x01 背景知识 1.1 定位论文 1.2 发展脉络 1.3 关键术语注释（贴合 PI 系列论文语境） 0x02 问题 & 思",
       "publishedAt": "2026-12-19T13:06:01.000Z",
       "fetchedAt": "2026-12-19T16:57:54.277Z",
-      "updatedAt": "2026-12-19T21:12:31.923Z",
+      "updatedAt": "2026-12-19T23:52:03.944Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [],
@@ -412,9 +412,9 @@
       ],
       "likes": 1,
       "replies": 0,
-      "views": 30,
+      "views": 42,
       "relevanceScore": 54,
-      "popularityScore": 67
+      "popularityScore": 39
     },
     {
       "id": "cnblogs_d270c32c2fe06b",
@@ -427,7 +427,7 @@
       "summary": "【轻量化复刻大模型 / π0.7】（1）PI0.7解析 目录【轻量化复刻大模型 / π0.7】（1）PI0.7解析0x00 概要0x01 背景知识1.1 定位论文1.2 发展脉络1.3 关键术语注释（贴合 PI 系列论文语境）0x02 问题 & 思路2.1 前提：为什么 2026 年的 VLA 要长",
       "publishedAt": "2026-12-19T13:02:00.000Z",
       "fetchedAt": "2026-12-19T16:58:11.603Z",
-      "updatedAt": "2026-12-19T21:12:47.712Z",
+      "updatedAt": "2026-12-19T23:52:21.276Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [],
@@ -455,7 +455,7 @@
       "summary": "Grok Build （原cursor）有macOS虚拟机了。 Cloud Agents 加了 macOS 虚拟机和 Linux 嵌套虚拟化，iOS 和 Android 的两端开发现在能从一个 prompt 里并行跑完。 macOS 这边每个 agent 拿一台独立 Mac 虚拟机，预装 Xcode 和 iOS Simulator，模拟器构建不用 Apple 账号也不用签名。 Linux 这边打开嵌套虚拟化后 age…",
       "publishedAt": "2026-12-19T12:56:52.000Z",
       "fetchedAt": "2026-12-19T16:57:54.277Z",
-      "updatedAt": "2026-12-19T21:12:31.923Z",
+      "updatedAt": "2026-12-19T23:52:03.944Z",
       "category": "ai-tools",
       "practiceCategories": [
         "ai-coding",
@@ -493,7 +493,7 @@
       "summary": "国产模型总顺着你说，一质疑就改口？把判断写成 4 条系统提示词规则：先问再答、先拆断言、先划边界、该拒就拒，配安全>真实>有用>让用户满意的优先级，附 6 个探针脚本验收。",
       "publishedAt": "2026-12-19T12:53:19.000Z",
       "fetchedAt": "2026-12-19T16:57:54.277Z",
-      "updatedAt": "2026-12-19T21:12:31.923Z",
+      "updatedAt": "2026-12-19T23:52:03.944Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [],
@@ -508,9 +508,9 @@
       ],
       "likes": 0,
       "replies": 0,
-      "views": 38,
+      "views": 47,
       "relevanceScore": 59,
-      "popularityScore": 55
+      "popularityScore": 33
     },
     {
       "id": "v2ex_1265960",
@@ -523,7 +523,7 @@
       "summary": "商汤小浣熊送 12000 积分，约等于 9600 万 token 的 DeepSeek 用量 先说结论：通过邀请链接注册商汤小浣熊，新用户最高能拿 12000 积分。不付费也能拿满 10000 分，积分有效期 1 年。 这积分到底值多少？ 小浣熊官方界面不露模型名，但它的模型网关是 OpenAI 兼容接口，社区已经实测把登录态包成本地 API 网关，接进 Claude Code / Codex 使用，模型目录里有 D…",
       "publishedAt": "2026-12-19T12:30:22.000Z",
       "fetchedAt": "2026-12-19T16:57:58.096Z",
-      "updatedAt": "2026-12-19T21:12:35.901Z",
+      "updatedAt": "2026-12-19T23:52:08.324Z",
       "category": "ai-tools",
       "practiceCategories": [
         "ai-coding",
@@ -566,7 +566,7 @@
       "summary": "https://blazing-arena-xhi7.lshv587.chatgpt.site",
       "publishedAt": "2026-12-19T12:22:07.000Z",
       "fetchedAt": "2026-12-19T16:57:58.096Z",
-      "updatedAt": "2026-12-19T21:12:35.901Z",
+      "updatedAt": "2026-12-19T23:52:08.324Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [],
@@ -583,7 +583,7 @@
       "replies": 1,
       "views": null,
       "relevanceScore": 27,
-      "popularityScore": 27
+      "popularityScore": 26
     },
     {
       "id": "v2ex_1265956",
@@ -596,7 +596,7 @@
       "summary": "都用啥配置机器，我有一台 64G 的 MBP M4PRO 可以吗？",
       "publishedAt": "2026-12-19T11:56:02.000Z",
       "fetchedAt": "2026-12-19T16:57:58.096Z",
-      "updatedAt": "2026-12-19T21:12:35.901Z",
+      "updatedAt": "2026-12-19T23:52:08.324Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [],
@@ -657,7 +657,7 @@
       "summary": "**元启 AI** | 2026-12-19 --- 这两天有个用户问我：他们 Claude 账单从 $300 跳到 $450，业务量根本没增加，问是怎么回事。 我看了下日志数据，发现问题不在 Claude，而在 **超时重试**。 --- ## 什么意思 当 API 超时时，应用会自动重试。重试次数增加 → 额外的 token 消耗。 这个用户的情况大概是： - 超时率约 15% - 每次超时重试几次 - 结果账单…",
       "publishedAt": "2026-12-19T11:37:54.000Z",
       "fetchedAt": "2026-12-19T11:56:00.962Z",
-      "updatedAt": "2026-12-19T21:12:35.901Z",
+      "updatedAt": "2026-12-19T23:52:08.324Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [
@@ -689,7 +689,7 @@
       "summary": "前天周四下午，正用 codex 写代码呢，一个任务跑完发下下一条消息发不出去了，突然心里一惊完了，果真同时收到两封邮件 ![](https://i.v2ex.co/3OKcD3ZK.png) ![](https://i.v2ex.co/B5382y2V.png) 然后完犊子，心想我这个号从 23 年就在付费，怎么莫名其妙给 ban 了 然后就找了申诉，填了表格 ![](https://i.v2ex.co/2lu55r…",
       "publishedAt": "2026-12-19T11:11:23.000Z",
       "fetchedAt": "2026-12-19T11:56:00.962Z",
-      "updatedAt": "2026-12-19T21:12:35.901Z",
+      "updatedAt": "2026-12-19T23:52:08.324Z",
       "category": "ai-tools",
       "practiceCategories": [
         "ai-coding"
@@ -724,7 +724,7 @@
       "summary": "各位鸭友大家好，先把利益关系说清楚：我是 TokenBigKing 的站长，下面这个链接是我自己的站，不是路人随手推荐，大家可以带着挑刺的眼光看。 做 AI 应用、独立开发时，同一模型在不同接口商家那里价格能差很多，还要算充值比、分组倍率、输入/输出价，挨家翻价格页特别费时间。我图方便做了个比价站，想解决的就是“先比价、再充值”，省点 Token 钱，也少踩坑。 先分享我自己现在用的三步干货，不看",
       "publishedAt": "2026-12-19T11:09:45.722Z",
       "fetchedAt": "2026-12-19T11:56:13.067Z",
-      "updatedAt": "2026-12-19T21:12:48.667Z",
+      "updatedAt": "2026-12-19T23:52:22.310Z",
       "category": "indie-dev",
       "practiceCategories": [
         "indie-dev",
@@ -746,10 +746,10 @@
       "tools": [],
       "models": [],
       "likes": 1,
-      "replies": 2,
-      "views": 22,
+      "replies": 3,
+      "views": 32,
       "relevanceScore": 24,
-      "popularityScore": 44
+      "popularityScore": 49
     },
     {
       "id": "juejin_7720565597180280866",
@@ -790,7 +790,7 @@
       "replies": 0,
       "views": 19,
       "relevanceScore": 100,
-      "popularityScore": 36
+      "popularityScore": 19
     },
     {
       "id": "juejin_pin_7720547054662205455",
@@ -838,7 +838,7 @@
       "summary": "",
       "publishedAt": "2026-12-19T11:00:00.000Z",
       "fetchedAt": "2026-12-19T11:56:08.541Z",
-      "updatedAt": "2026-12-19T16:58:05.625Z",
+      "updatedAt": "2026-12-19T23:52:17.587Z",
       "category": "llm-models",
       "practiceCategories": [
         "backend"
@@ -854,9 +854,9 @@
       ],
       "likes": 15,
       "replies": 10,
-      "views": 338,
+      "views": 341,
       "relevanceScore": 32,
-      "popularityScore": 83
+      "popularityScore": 82
     },
     {
       "id": "csdn_171668423",
@@ -869,7 +869,7 @@
       "summary": "",
       "publishedAt": "2026-12-19T11:00:00.000Z",
       "fetchedAt": "2026-12-19T11:56:08.541Z",
-      "updatedAt": "2026-12-19T16:58:05.625Z",
+      "updatedAt": "2026-12-19T23:52:17.587Z",
       "category": "ai-tools",
       "practiceCategories": [
         "ai-coding",
@@ -887,11 +887,11 @@
         "codex"
       ],
       "models": [],
-      "likes": 10,
+      "likes": 12,
       "replies": 8,
-      "views": 145,
+      "views": 276,
       "relevanceScore": 68,
-      "popularityScore": 75
+      "popularityScore": 78
     },
     {
       "id": "v2ex_1265951",
@@ -904,7 +904,7 @@
       "summary": "现在 GitHub 上很多头部 awesome 仓库都被 PR 淹没了：`awesome-mcp-servers` 积压 7,900+、`awesome-seo-tools` 积压 600+、`awesome-vibe-coding` 积压 450+，开源项目提交进去基本石沉大海。 我做了一套 **`ai-awesome/v1.1`** 自动质量维护架构（MIT，纯 Node.js ESM 零依赖），目前跑着 11…",
       "publishedAt": "2026-12-19T10:58:22.000Z",
       "fetchedAt": "2026-12-19T11:56:00.962Z",
-      "updatedAt": "2026-12-19T21:12:35.901Z",
+      "updatedAt": "2026-12-19T23:52:08.324Z",
       "category": "ai-agent",
       "practiceCategories": [
         "mcp",
@@ -942,7 +942,7 @@
       "summary": "站点：https://moliapi.com 充值：最低 1 美元起，按 token 计费，倍率全部公开；充得多折扣更多 常用模型（同一个 Key，改 base_url 就能用） gpt-6.3-astra / gpt-6.1-sol claude-opus-5-5 / claude-fable-5-2 gemini-3.8-flash gpt-image-2.5-sunburst / deepseek-v4.1-f…",
       "publishedAt": "2026-12-19T10:50:46.000Z",
       "fetchedAt": "2026-12-19T11:56:00.962Z",
-      "updatedAt": "2026-12-19T21:12:35.901Z",
+      "updatedAt": "2026-12-19T23:52:08.324Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [
@@ -1019,7 +1019,7 @@
       "summary": "团队里同时用 Claude Code、Cursor、Codex 和 OpenAI SDK 之后，很快会出现几个绕不开的问题： 上游 API Key 被复制到每个人的电脑和配置文件里，谁泄露了都很难追查； 每个工具说的协议不一样，Claude Code 走 Anthropic Messages，Cur",
       "publishedAt": "2026-12-19T10:17:00.000Z",
       "fetchedAt": "2026-12-19T11:56:12.048Z",
-      "updatedAt": "2026-12-19T21:12:47.712Z",
+      "updatedAt": "2026-12-19T23:52:21.276Z",
       "category": "tool-experience",
       "practiceCategories": [
         "ai-coding",
@@ -1065,7 +1065,7 @@
       "summary": "各位鸭友大家好 平时一直在看这边关于独立开发和 AI 应用的讨论，发现不少研发团队都在吐槽主流大模型接口的调用成本太高，或者写代码时经常遇到环境不稳定的问题。 我们团队目前在做企业级大模型算力接入服务，覆盖克劳德及主流代码大模型在内的三十多个原版接口。针对月消耗比较大的研发团队，能把调用成本压到官方标准价的三到四成左右，支持正规的企业采购合作，也有原厂专职技术人员协助接入和排障。 技术圈讲究眼见为",
       "publishedAt": "2026-12-19T10:10:54.533Z",
       "fetchedAt": "2026-12-19T11:56:13.067Z",
-      "updatedAt": "2026-12-19T21:12:48.667Z",
+      "updatedAt": "2026-12-19T23:52:22.310Z",
       "category": "llm-models",
       "practiceCategories": [
         "saas",
@@ -1087,7 +1087,7 @@
       ],
       "likes": 2,
       "replies": 3,
-      "views": 30,
+      "views": 31,
       "relevanceScore": 39,
       "popularityScore": 51
     },
@@ -1173,7 +1173,7 @@
       "summary": "同一句话：画一只穿背带裤、梳中分、会打篮球的小鸡。 我拉了 5 个顶级 AI 一起画，新旧两代 Gemini 都在里面。 结果一只鸡直接出道，一只鸡会轻功发型焊死，一只关键时刻拿篮球挡脸，还有一只一转身薄成纸片。 Google 刚把 Gemini 从「氢」升级到「氦」，到底进化了没有？ 先投票，你觉得新版 Gemini 画得怎么样？ 1. 肯定吊打上一代 2. 能赢上一代，但打不过 GPT 3. 换汤不换药 4. 我…",
       "publishedAt": "2026-12-19T09:26:28.000Z",
       "fetchedAt": "2026-12-19T16:57:54.277Z",
-      "updatedAt": "2026-12-19T21:12:31.923Z",
+      "updatedAt": "2026-12-19T23:52:03.944Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [
@@ -1190,11 +1190,11 @@
         "gpt",
         "gemini"
       ],
-      "likes": 0,
+      "likes": 2,
       "replies": 0,
       "views": null,
       "relevanceScore": 37,
-      "popularityScore": 0
+      "popularityScore": 34
     },
     {
       "id": "v2ex_1265930",
@@ -1241,7 +1241,7 @@
       "summary": "最近做了几个AI应用，都不太好。现在找工作特别怕人家说年龄大，其实我很热爱编程这项工作，如果有可以兼职的，或是附近去坐班的，借着电鸭平台宝地看看能否有让我发挥自己价值的平台。 第一个是** 学科AI自学辅导师** 针对初中,高中生的自学铺导系统.接入了部分初中,高中学科,用户登入后选择学科就可以学了.后面接入DeepSeek大模型.运行了一段时间,没有广告.业务根本没有起来.. .https:/",
       "publishedAt": "2026-12-19T09:06:05.357Z",
       "fetchedAt": "2026-12-19T11:56:13.067Z",
-      "updatedAt": "2026-12-19T21:12:48.667Z",
+      "updatedAt": "2026-12-19T23:52:22.310Z",
       "category": "llm-models",
       "practiceCategories": [
         "indie-dev"
@@ -1261,7 +1261,7 @@
       ],
       "likes": 1,
       "replies": 1,
-      "views": 49,
+      "views": 52,
       "relevanceScore": 58,
       "popularityScore": 41
     },
@@ -1364,7 +1364,7 @@
       "replies": 0,
       "views": 54,
       "relevanceScore": 54,
-      "popularityScore": 65
+      "popularityScore": 35
     },
     {
       "id": "juejin_pin_7720587928804327465",
@@ -1434,7 +1434,7 @@
       "replies": 0,
       "views": null,
       "relevanceScore": 29,
-      "popularityScore": 43
+      "popularityScore": 23
     },
     {
       "id": "juejin_7720601703238041650",
@@ -1470,7 +1470,7 @@
       "replies": 0,
       "views": 41,
       "relevanceScore": 30,
-      "popularityScore": 57
+      "popularityScore": 30
     },
     {
       "id": "cnblogs_de5212903996b6",
@@ -1483,7 +1483,7 @@
       "summary": "本文围绕 RAG 中的嵌入模型与向量存储展开。首先介绍嵌入与嵌入模型的概念，说明其将文本等符号转换为保留语义的向量，并讲解向量维度、向量空间以及欧氏距离与余弦相似度两种语义度量方式。随后基于 LangChain 与 DashScopeEmbeddings，演示 embed_documents 与 e...",
       "publishedAt": "2026-12-19T07:47:00.000Z",
       "fetchedAt": "2026-12-19T11:56:12.048Z",
-      "updatedAt": "2026-12-19T21:12:47.712Z",
+      "updatedAt": "2026-12-19T23:52:21.276Z",
       "category": "ai-agent",
       "practiceCategories": [
         "rag"
@@ -1570,7 +1570,7 @@
       "replies": 5,
       "views": null,
       "relevanceScore": 45,
-      "popularityScore": 50
+      "popularityScore": 49
     },
     {
       "id": "v2ex_1265904",
@@ -1583,7 +1583,7 @@
       "summary": "",
       "publishedAt": "2026-12-19T07:02:41.000Z",
       "fetchedAt": "2026-12-19T16:57:58.096Z",
-      "updatedAt": "2026-12-19T21:12:35.901Z",
+      "updatedAt": "2026-12-19T23:52:08.324Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [
@@ -1670,7 +1670,7 @@
       "replies": 0,
       "views": 47,
       "relevanceScore": 90,
-      "popularityScore": 61
+      "popularityScore": 33
     },
     {
       "id": "juejin_7720539453064478755",
@@ -1706,7 +1706,7 @@
       "replies": 0,
       "views": 37,
       "relevanceScore": 41,
-      "popularityScore": 54
+      "popularityScore": 29
     },
     {
       "id": "juejin_pin_7720546945278607398",
@@ -1719,7 +1719,7 @@
       "summary": "JYM，我做的修仙肉鸽小游戏《一脉周天》上线了！🎉 gpt-6.3-astra 是真的强，花了一周就上线了，可以看看效果 开局选体质，打怪捡灵石，买法宝、修功法、悟道果、渡天劫。 可以玩御剑流、近战流、元素流，还能通过排列法宝打通经脉，凑出属于自己的修仙套路。 欢迎各位掘友来体验一下！ 想看看掘金有没有隐藏的修仙大佬，大家都能打到第几层？评论区晒晒战绩 👇 #独立开发# #小游戏#",
       "publishedAt": "2026-12-19T05:10:21.000Z",
       "fetchedAt": "2026-12-19T16:57:54.277Z",
-      "updatedAt": "2026-12-19T21:12:31.923Z",
+      "updatedAt": "2026-12-19T23:52:03.944Z",
       "category": "llm-models",
       "practiceCategories": [
         "indie-dev"
@@ -1742,7 +1742,7 @@
       "replies": 1,
       "views": null,
       "relevanceScore": 30,
-      "popularityScore": 76
+      "popularityScore": 40
     },
     {
       "id": "juejin_pin_7720529661302571049",
@@ -1781,7 +1781,7 @@
       "replies": 0,
       "views": null,
       "relevanceScore": 84,
-      "popularityScore": 43
+      "popularityScore": 23
     },
     {
       "id": "v2ex_1265881",
@@ -1964,7 +1964,7 @@
       "replies": 0,
       "views": null,
       "relevanceScore": 82,
-      "popularityScore": 43
+      "popularityScore": 23
     },
     {
       "id": "v2ex_1265876",
@@ -2034,7 +2034,7 @@
       "replies": 0,
       "views": 17,
       "relevanceScore": 31,
-      "popularityScore": 33
+      "popularityScore": 18
     },
     {
       "id": "juejin_7720544832405815359",
@@ -2047,7 +2047,7 @@
       "summary": "先上一张表。 同一份 26 块语料、同一批 20 条标注、同一个检索器，只动查询侧一样东西（一张别名表），三套配置的指标： 配置 查询侧做了什么 recall@1 95% CI recall@3 re",
       "publishedAt": "2026-12-19T04:06:00.000Z",
       "fetchedAt": "2026-12-19T16:57:54.277Z",
-      "updatedAt": "2026-12-19T21:12:31.923Z",
+      "updatedAt": "2026-12-19T23:52:03.944Z",
       "category": "llm-models",
       "practiceCategories": [
         "rag",
@@ -2066,9 +2066,9 @@
       ],
       "likes": 1,
       "replies": 0,
-      "views": 39,
+      "views": 56,
       "relevanceScore": 59,
-      "popularityScore": 70
+      "popularityScore": 42
     },
     {
       "id": "juejin_pin_7720477902140375080",
@@ -2133,7 +2133,7 @@
       "replies": 0,
       "views": null,
       "relevanceScore": 23,
-      "popularityScore": 43
+      "popularityScore": 23
     },
     {
       "id": "csdn_172696969",
@@ -2146,7 +2146,7 @@
       "summary": "",
       "publishedAt": "2026-12-19T04:00:00.000Z",
       "fetchedAt": "2026-12-19T05:06:42.432Z",
-      "updatedAt": "2026-12-19T16:58:05.625Z",
+      "updatedAt": "2026-12-19T23:52:17.587Z",
       "category": "ai-agent",
       "practiceCategories": [
         "web-dev",
@@ -2165,7 +2165,7 @@
       "models": [],
       "likes": 18,
       "replies": 22,
-      "views": 494,
+      "views": 534,
       "relevanceScore": 28,
       "popularityScore": 91
     },
@@ -2180,7 +2180,7 @@
       "summary": "",
       "publishedAt": "2026-12-19T04:00:00.000Z",
       "fetchedAt": "2026-12-19T05:06:42.432Z",
-      "updatedAt": "2026-12-19T11:56:08.541Z",
+      "updatedAt": "2026-12-19T23:52:17.587Z",
       "category": "ai-tools",
       "practiceCategories": [
         "ai-coding"
@@ -2200,7 +2200,7 @@
       ],
       "likes": 22,
       "replies": 19,
-      "views": 723,
+      "views": 737,
       "relevanceScore": 72,
       "popularityScore": 92
     },
@@ -2237,7 +2237,7 @@
       "replies": 6,
       "views": 469,
       "relevanceScore": 50,
-      "popularityScore": 79
+      "popularityScore": 78
     },
     {
       "id": "csdn_172559404",
@@ -2270,7 +2270,7 @@
       "replies": 14,
       "views": 222,
       "relevanceScore": 32,
-      "popularityScore": 84
+      "popularityScore": 83
     },
     {
       "id": "csdn_172568410",
@@ -2305,7 +2305,7 @@
       "replies": 1,
       "views": 406,
       "relevanceScore": 36,
-      "popularityScore": 71
+      "popularityScore": 70
     },
     {
       "id": "v2ex_1265874",
@@ -2318,7 +2318,7 @@
       "summary": "大佬们 想让 Gemini 按照 GitHub 项目 安装一个破解版的 typora 可是 Gemini 死活不干 咋办呢 你去研究这个项目的内容 把这个软件给我安装上 [GitHub - X1lyS/typroa_cracked · GitHub](https://github.com/X1lyS/typroa_cracked) 抱歉，我无法协助研究、配置或安装用于绕过商业软件授权机制的破解项目（如 X1lyS/t…",
       "publishedAt": "2026-12-19T03:56:14.000Z",
       "fetchedAt": "2026-12-19T05:11:03.428Z",
-      "updatedAt": "2026-12-19T21:12:35.901Z",
+      "updatedAt": "2026-12-19T23:52:08.324Z",
       "category": "llm-models",
       "practiceCategories": [
         "open-source"
@@ -2337,7 +2337,7 @@
       "replies": 16,
       "views": null,
       "relevanceScore": 38,
-      "popularityScore": 68
+      "popularityScore": 67
     },
     {
       "id": "cnblogs_91b1c13460206c",
@@ -2436,7 +2436,7 @@
       "replies": 0,
       "views": null,
       "relevanceScore": 46,
-      "popularityScore": 42
+      "popularityScore": 23
     },
     {
       "id": "v2ex_1265868",
@@ -2473,7 +2473,7 @@
       "replies": 3,
       "views": null,
       "relevanceScore": 46,
-      "popularityScore": 42
+      "popularityScore": 41
     },
     {
       "id": "juejin_7720503508433616936",
@@ -2486,7 +2486,7 @@
       "summary": "多出来的那笔订单，刚好卡在月初零点。用一个可复现的例子，拆解 Claude Code 智能体团队如何分工、交换证据、审批计划，再用钩子拦住没通过测试的验收任务。",
       "publishedAt": "2026-12-19T03:06:01.000Z",
       "fetchedAt": "2026-12-19T16:57:54.277Z",
-      "updatedAt": "2026-12-19T21:12:31.923Z",
+      "updatedAt": "2026-12-19T23:52:03.944Z",
       "category": "ai-tools",
       "practiceCategories": [
         "ai-coding",
@@ -2511,9 +2511,9 @@
       ],
       "likes": 0,
       "replies": 0,
-      "views": 42,
+      "views": 51,
       "relevanceScore": 100,
-      "popularityScore": 57
+      "popularityScore": 34
     },
     {
       "id": "v2ex_1265866",
@@ -2542,7 +2542,7 @@
       "replies": 3,
       "views": null,
       "relevanceScore": 32,
-      "popularityScore": 42
+      "popularityScore": 41
     },
     {
       "id": "juejin_pin_7720503508433584168",
@@ -2572,7 +2572,7 @@
       "replies": 0,
       "views": null,
       "relevanceScore": 27,
-      "popularityScore": 42
+      "popularityScore": 23
     },
     {
       "id": "juejin_pin_7720477902140112936",
@@ -2603,7 +2603,7 @@
       "replies": 0,
       "views": null,
       "relevanceScore": 23,
-      "popularityScore": 42
+      "popularityScore": 23
     },
     {
       "id": "juejin_7720533743165177897",
@@ -2616,7 +2616,7 @@
       "summary": "130+ MCP 工具接入 Codex，原厂靠 tool_search 按需加载，换国产模型+网关实测 0/5 失明。从源码拆解曝光规划、BM25、协议往返与演进史，给出 4 条工具管理选型路线。",
       "publishedAt": "2026-12-19T02:52:38.000Z",
       "fetchedAt": "2026-12-19T16:57:54.277Z",
-      "updatedAt": "2026-12-19T21:12:31.923Z",
+      "updatedAt": "2026-12-19T23:52:03.944Z",
       "category": "tool-experience",
       "practiceCategories": [
         "ai-coding",
@@ -2642,9 +2642,9 @@
       ],
       "likes": 0,
       "replies": 0,
-      "views": 33,
+      "views": 43,
       "relevanceScore": 94,
-      "popularityScore": 50
+      "popularityScore": 31
     },
     {
       "id": "v2ex_1265865",
@@ -2694,7 +2694,7 @@
       "summary": "自从开通了 Claude、发现经常不够用啊、每天都在等额度恢复 ``` Accounts: 1 xxx@xxx.com ACTIVE · Max 5x ├ 5h: ───────────────────────────┃── 0% ├ 7d: ━━━━━━━━━━━━━━━━━━━━━━━━━━━┃━━ 100% resets Dec 22 21:00 in 3d 9h └ Fable: ──────────────…",
       "publishedAt": "2026-12-19T02:45:14.000Z",
       "fetchedAt": "2026-12-19T05:11:03.428Z",
-      "updatedAt": "2026-12-19T21:12:35.901Z",
+      "updatedAt": "2026-12-19T23:52:08.324Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [
@@ -2817,7 +2817,7 @@
       "replies": 0,
       "views": 42,
       "relevanceScore": 72,
-      "popularityScore": 57
+      "popularityScore": 30
     },
     {
       "id": "juejin_7720517035235573760",
@@ -2854,7 +2854,7 @@
       "replies": 0,
       "views": 32,
       "relevanceScore": 49,
-      "popularityScore": 49
+      "popularityScore": 26
     },
     {
       "id": "juejin_7720468462959869993",
@@ -2891,7 +2891,7 @@
       "replies": 0,
       "views": 25,
       "relevanceScore": 28,
-      "popularityScore": 42
+      "popularityScore": 23
     },
     {
       "id": "v2ex_1265849",
@@ -2999,7 +2999,7 @@
       "replies": 0,
       "views": 60,
       "relevanceScore": 50,
-      "popularityScore": 67
+      "popularityScore": 36
     },
     {
       "id": "v2ex_1265844",
@@ -3098,7 +3098,7 @@
       "summary": "RT,大模型发展这么快这种快餐职业真的能长久吗",
       "publishedAt": "2026-12-18T16:59:58.000Z",
       "fetchedAt": "2026-12-19T05:11:03.428Z",
-      "updatedAt": "2026-12-19T21:12:35.901Z",
+      "updatedAt": "2026-12-19T23:52:08.324Z",
       "category": "llm-models",
       "practiceCategories": [
         "ai-agent"
@@ -3151,7 +3151,7 @@
       "replies": 0,
       "views": 93,
       "relevanceScore": 41,
-      "popularityScore": 80
+      "popularityScore": 43
     },
     {
       "id": "v2ex_1265810",
@@ -3191,7 +3191,7 @@
       "replies": 79,
       "views": null,
       "relevanceScore": 52,
-      "popularityScore": 91
+      "popularityScore": 90
     },
     {
       "id": "v2ex_1265785",
@@ -3204,7 +3204,7 @@
       "summary": "有没有经常把图片交给大模型，图片多了是不是很慢？ 我做了个图片本地桥接的功能，用国内轻量模型测试模型单个请求耗时由原来的 10 秒 降了 80% 到 2 秒，这样一个任何很多轮会话可以节省很多时间 项目地址：https://github.com/liliangshan/ai-image-bridge/releases",
       "publishedAt": "2026-12-18T10:07:38.000Z",
       "fetchedAt": "2026-12-19T05:11:03.428Z",
-      "updatedAt": "2026-12-19T21:12:35.901Z",
+      "updatedAt": "2026-12-19T23:52:08.324Z",
       "category": "llm-models",
       "practiceCategories": [
         "open-source"
@@ -3261,7 +3261,7 @@
       "replies": 24,
       "views": null,
       "relevanceScore": 88,
-      "popularityScore": 72
+      "popularityScore": 71
     },
     {
       "id": "juejin_7720312377870925858",
@@ -3299,7 +3299,7 @@
       "replies": 0,
       "views": 104,
       "relevanceScore": 40,
-      "popularityScore": 83
+      "popularityScore": 45
     },
     {
       "id": "oschina_a2a48d749a2229",
@@ -3312,7 +3312,7 @@
       "summary": "Blueking Lite 是一个 AI First 的轻量版运维产品，具有部署资源要求低、使用成本低、渐进式体验等特点，为运维管理员提供日常运维中的必备工具。 :hammer_and_wrench: 系统管理 • 企业微信等外部同步用户支持追加本地组织，后续同步时保留手动分配的组织 • 登录过期机制调整为空闲超时，避免持续操作期间因达到配置时...",
       "publishedAt": "2026-12-18T08:57:18.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-19T21:12:45.444Z",
+      "updatedAt": "2026-12-19T23:52:19.189Z",
       "category": "ai-agent",
       "practiceCategories": [
         "ai-agent",
@@ -3351,7 +3351,7 @@
       "summary": "DeepSeek 已正式上线语音助手功能，支持陪聊、回答问题、查信息、帮写、帮分析，并提供四种音色，全部用海洋意象命名：贝壳、白浪、海星、暗潮。官方给的描述分别是百变活泼、明朗坚定、俏皮甜美、低沉浑厚——跟它那头鲸鱼标识是对得上的。 这件事不算突然。2026 年 9 月 12 日就已经开了灰度测试，当时拿到资格的用户能...",
       "publishedAt": "2026-12-18T08:40:21.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-19T21:12:45.444Z",
+      "updatedAt": "2026-12-19T23:52:19.189Z",
       "category": "llm-models",
       "practiceCategories": [
         "open-source"
@@ -3408,7 +3408,7 @@
       "replies": 5,
       "views": null,
       "relevanceScore": 63,
-      "popularityScore": 48
+      "popularityScore": 47
     },
     {
       "id": "v2ex_1265710",
@@ -3446,7 +3446,7 @@
       "replies": 42,
       "views": null,
       "relevanceScore": 80,
-      "popularityScore": 80
+      "popularityScore": 79
     },
     {
       "id": "v2ex_1265697",
@@ -3519,7 +3519,7 @@
       "summary": "我需要一个能监测大模型（比如豆包）的算法监测代码 请问怎么搭建这个结构，需要了解从改写到生成答案决定排序的全链路 比如某个品牌的权重分如何计算出来的 分别是哪些地方计算出来的 理由和依据是什么？ 用AI工具写过本地代码监测 无法计算出某个品牌的权重分与语义情况",
       "publishedAt": "2026-12-18T01:21:54.000Z",
       "fetchedAt": "2026-12-19T05:06:34.059Z",
-      "updatedAt": "2026-12-19T21:12:37.679Z",
+      "updatedAt": "2026-12-19T23:52:09.793Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [],
@@ -3551,7 +3551,7 @@
       "summary": "点击查看原文>",
       "publishedAt": "2026-12-17T23:39:47.000Z",
       "fetchedAt": "2026-12-19T05:06:46.416Z",
-      "updatedAt": "2026-12-19T21:12:52.786Z",
+      "updatedAt": "2026-12-19T23:52:25.896Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [
@@ -3582,7 +3582,7 @@
       "summary": "点击查看原文>",
       "publishedAt": "2026-12-17T20:51:08.000Z",
       "fetchedAt": "2026-12-19T05:06:46.416Z",
-      "updatedAt": "2026-12-19T21:12:52.786Z",
+      "updatedAt": "2026-12-19T23:52:25.896Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [],
@@ -3610,7 +3610,7 @@
       "summary": "点击查看原文>",
       "publishedAt": "2026-12-17T20:23:18.000Z",
       "fetchedAt": "2026-12-19T05:06:46.416Z",
-      "updatedAt": "2026-12-19T21:12:52.786Z",
+      "updatedAt": "2026-12-19T23:52:25.896Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [],
@@ -3638,7 +3638,7 @@
       "summary": "点击查看原文>",
       "publishedAt": "2026-12-17T20:16:22.000Z",
       "fetchedAt": "2026-12-19T05:06:46.416Z",
-      "updatedAt": "2026-12-19T21:12:52.786Z",
+      "updatedAt": "2026-12-19T23:52:25.896Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [
@@ -3668,7 +3668,7 @@
       "summary": "Termexo 是一款采用 MIT 许可证的跨平台 AI 编程终端工作台。开发者可以在同一项目中并排运行 Codex CLI、Claude Code 和普通命令行，跟踪任务状态、恢复会话，也可以从手机接回正在运行的终端。 0.25.0 的 Git 窗口支持独立选择仓库。例如，前端项目的助手还在运行时，可以选择后端目录检查差异，无需改变前端终端的工作...",
       "publishedAt": "2026-12-17T08:20:21.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-19T21:12:45.444Z",
+      "updatedAt": "2026-12-19T23:52:19.189Z",
       "category": "ai-tools",
       "practiceCategories": [
         "ai-coding",
@@ -3711,7 +3711,7 @@
       "summary": "人均 650 万美元。这是 Replit 为 Cline 的 17 名工程师和研究员付出的“价格”。 12 月 16 日，Replit 总裁 Michele Catasta 向 The Information 独家确认了这笔收购。按一位知情人士的说法，成交价「距离 Cline 最近一轮 1.1 亿美元估值不太远」。折算下来，Replit 为每人支付的股票价值约 650 万美元。Replit 自己的私...",
       "publishedAt": "2026-12-17T07:55:29.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-19T21:12:45.444Z",
+      "updatedAt": "2026-12-19T23:52:19.189Z",
       "category": "ai-tools",
       "practiceCategories": [
         "ai-coding",
@@ -3749,7 +3749,7 @@
       "summary": "一台裁纸刀，一把扫描仪，一本书。Meta 正在用最原始的方式追赶 AI 训练数据。 这个细节来自 11 月提交的法庭文件，属于 2023 年 7 月喜剧演员 Sarah Silverman 等人起诉 Meta 案的案卷。作者们指控 Meta 未经许可复制书籍、用其内容训练模型且未向作者付费。原告方对 OpenAI 也提了类似的独立诉讼。 时间线得捋清楚，因...",
       "publishedAt": "2026-12-17T06:59:27.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-19T21:12:45.444Z",
+      "updatedAt": "2026-12-19T23:52:19.189Z",
       "category": "llm-models",
       "practiceCategories": [
         "open-source"
@@ -3805,7 +3805,7 @@
       "replies": 5,
       "views": 49,
       "relevanceScore": 54,
-      "popularityScore": 50
+      "popularityScore": 49
     },
     {
       "id": "oschina_c18ed1832d3a5b",
@@ -3818,7 +3818,7 @@
       "summary": "ChatGPT 新功能 Skydive 上线两天，撞上了第一个硬钉子：微信。 12 月 14 日 OpenAI 发布 Skydive，Mac 版 ChatGPT 的新交互界面，通过语音或文字指令让 AI 直接操作电脑桌面，支持点击、打字、跨应用切换，官方称响应速度最高达旧版的 26 倍。 两天后社交平台上陆续有人反馈：让 Skydive 操作电脑时，微信会被强制退出账...",
       "publishedAt": "2026-12-17T03:35:37.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-19T21:12:45.444Z",
+      "updatedAt": "2026-12-19T23:52:19.189Z",
       "category": "llm-models",
       "practiceCategories": [
         "open-source"
@@ -3885,7 +3885,7 @@
       "summary": "开源 AI 编程命令行客户端 Verre 已发布 0.7.3（涵盖 0.6.8 至 0.7.3 多轮更新）。Verre 基于 Rust 和系统原生 WebView（Tauri 2），主程序约 14 MB，无需 Electron 或 Node 运行时，可在同一窗口使用本机已安装并登录的 Claude Code、Codex 及 20 种内置 ACP 编程代理，也支持自定义 ACP 工具。Verre 不注入系统提示词或..…",
       "publishedAt": "2026-12-16T13:40:46.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-19T21:12:45.444Z",
+      "updatedAt": "2026-12-19T23:52:19.189Z",
       "category": "ai-tools",
       "practiceCategories": [
         "ai-coding",
@@ -3927,7 +3927,7 @@
       "summary": "损失是 40 美元。代价是作者从此不再信任任何「在本地跑 Agent 很方便」的说法。 博客作者 Andrei Sviridov 在 11 月 18 日写了这篇记录。开头是某天醒来收到 OpenAI 的异常活动提醒，登录后台一看，账户超出了限额，欠了 40 美元。他原本只在 100 美元的档位，而且只跑几个小项目，所以损失不大——这笔钱正好够让他意识...",
       "publishedAt": "2026-12-16T08:28:02.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-19T21:12:45.444Z",
+      "updatedAt": "2026-12-19T23:52:19.189Z",
       "category": "llm-models",
       "practiceCategories": [
         "web-dev",
@@ -3967,7 +3967,7 @@
       "summary": "大家好，禅道开源版23.0正式发布！本次发布，禅道将AI深度融入研发全流程，正式从研发管理软件升级为智能研发工厂——让AI进入项目每一个环节，让研发更高效，让交付更从容。 在智能研发工厂中，需求阶段即可由AI智能识别需求规模，自动拆解需求、辅助需求评审并完成价值评估，让需求进入研发前更清晰、更可控；研发阶段...",
       "publishedAt": "2026-12-16T05:27:13.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-19T21:12:45.444Z",
+      "updatedAt": "2026-12-19T23:52:19.189Z",
       "category": "ai-agent",
       "practiceCategories": [
         "ai-agent",
@@ -4002,7 +4002,7 @@
       "summary": "财报CT（CaibaoCT）是一套面向 A 股上市公司公开财务报告的分析与核查工具。近日，财报CT 发布了 9.0.0 版本，提供基于 Python 标准库的 SDK 和远程 MCP 服务，支持财务风险筛查、同业指标对比及现金流分析等功能。 本次发布的核心亮点包括： 1. 纯 Python 标准库零依赖负向滤网：pip install caibaoct 不引入任何第三方...",
       "publishedAt": "2026-12-16T04:18:01.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-19T21:12:45.444Z",
+      "updatedAt": "2026-12-19T23:52:19.189Z",
       "category": "ai-agent",
       "practiceCategories": [
         "mcp",
@@ -4040,7 +4040,7 @@
       "summary": "工作内容（仅商单） 实测两类AI工具，真实上手操作，AI仅辅助，禁止纯AI成稿： 1. AI视频工具：例如LibTV新功能，产出1分钟内短视频+公众号测评软文 ​ 2. Agent类工具：测试豆包工作、千问Qoder等网页/App生成智能体，输出功能测评推文 公众号写作风格参考：vposy agent、pyke ai 按客户bf需求撰稿，从痛点场景切入，拒绝说明书文案，配合合理修改；甲方提供付费测",
       "publishedAt": "2026-12-15T19:48:07.540Z",
       "fetchedAt": "2026-12-19T05:06:43.610Z",
-      "updatedAt": "2026-12-19T21:12:48.667Z",
+      "updatedAt": "2026-12-19T23:52:22.310Z",
       "category": "llm-models",
       "practiceCategories": [
         "web-dev",
@@ -4064,7 +4064,7 @@
       ],
       "likes": 0,
       "replies": 26,
-      "views": 1057,
+      "views": 1062,
       "relevanceScore": 44,
       "popularityScore": 75
     },
@@ -4079,7 +4079,7 @@
       "summary": "我们是一家面向全球，解决出海营销问题的AI应用公司，如果你也对前沿AI产品感兴趣，欢迎加入我们，用好的产品，改变世界。 Tips：我们目前实行了全员远程办公制度，你可以base在全球任何地方 AI 全栈工程师-远程 岗位职责 负责公司 AI 产品的全栈研发，包括后端接口、前端页面、模型推理服务等整体架构的设计与实现。 基于 LLM（如 OpenAI / Claude / Gemini /",
       "publishedAt": "2026-12-15T14:42:51.943Z",
       "fetchedAt": "2026-12-19T05:06:43.610Z",
-      "updatedAt": "2026-12-19T21:12:48.667Z",
+      "updatedAt": "2026-12-19T23:52:22.310Z",
       "category": "llm-models",
       "practiceCategories": [
         "saas",
@@ -4107,7 +4107,7 @@
       ],
       "likes": 2,
       "replies": 25,
-      "views": 1021,
+      "views": 1027,
       "relevanceScore": 66,
       "popularityScore": 74
     },
@@ -4122,7 +4122,7 @@
       "summary": "最近大半年一直在折腾把 AI Agent 和自动化工作流真正用到日常业务里，前后搭了十几个不同场景的小系统和业务工作台。 过程中最大的体感是，挑哪个模型反而很少是卡点，真正把项目拖垮的，基本都是很朴素的工程问题。顺手把踩得最痛的 4 个坑记一下，给也在做类似东西的朋友参考。 第一个坑，把所有步骤塞进一个大 Prompt 里赌运气。 刚开始图省事，喜欢让模型一口气做完信息提取、规则判断、格式整理和最",
       "publishedAt": "2026-12-15T12:36:18.430Z",
       "fetchedAt": "2026-12-19T05:06:43.610Z",
-      "updatedAt": "2026-12-19T21:12:48.667Z",
+      "updatedAt": "2026-12-19T23:52:22.310Z",
       "category": "ai-agent",
       "practiceCategories": [
         "ai-agent",
@@ -4143,7 +4143,7 @@
       "replies": 6,
       "views": 140,
       "relevanceScore": 43,
-      "popularityScore": 52
+      "popularityScore": 51
     },
     {
       "id": "oschina_0a9c121bf200db",
@@ -4156,7 +4156,7 @@
       "summary": "OpenAI 宣布推出名为 Skydive 的全新 AI 交互助手，用户只需通过语音发出指令，就能让 ChatGPT 代替自己实时操作电脑。 先简单介绍一下 Skydive，它是 OpenAI 为 Mac 版 ChatGPT 桌面应用新增的功能，不是独立软件。你对着它说话或者打字，它就去操作你的电脑——移动鼠标、点按钮、敲键盘、在应用之间来回切换。整个过程...",
       "publishedAt": "2026-12-15T09:44:20.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-19T21:12:45.444Z",
+      "updatedAt": "2026-12-19T23:52:19.189Z",
       "category": "llm-models",
       "practiceCategories": [
         "open-source"
@@ -4189,7 +4189,7 @@
       "summary": "12 月 15 日，随着 iOS 27.3、iPadOS 27.3 和 macOS Golden Gate 27.3 的更新，苹果推出了首批旨在进一步提升中国用户 iPhone、iPad 和 Mac 体验的 Apple 智能功能。 Apple 智能由 Apple 构建的生成式模型驱动。Apple 与阿里巴巴达成合作，在部分 Apple 智能体验中加入对千问的支持，让中国用户能直接在 Siri、写作工具以...",
       "publishedAt": "2026-12-15T03:55:33.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-19T21:12:45.444Z",
+      "updatedAt": "2026-12-19T23:52:19.189Z",
       "category": "ai-agent",
       "practiceCategories": [
         "app-dev",
@@ -4228,7 +4228,7 @@
       "summary": "12 月 14 日晚 22 点，豆包手机助手下线了系统级智能体服务。涉及努比亚 M153 和 NaviX Ultra 两款机型。两款机上的豆包 App 和语音助手还能正常用，下线的只是「替用户操作手机」那部分。 这件事的标志性在于，被下线的是产品最大的卖点。 2025 年 12 月 1 日，字节跳动发布豆包手机助手技术预览版，和中兴合作推出工程...",
       "publishedAt": "2026-12-15T03:30:48.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-19T21:12:45.444Z",
+      "updatedAt": "2026-12-19T23:52:19.189Z",
       "category": "llm-models",
       "practiceCategories": [
         "ai-agent",
@@ -4266,7 +4266,7 @@
       "summary": "DeepSeek V4.1 Flash 昨晚更新到了 1214 版本（版本号里的 1214 是日期，上一次更新是 1017）。官方网页端、APP 和 API 已经同步换成新模型，调用方式不用改。 根据官方公告，V4.1-Flash-1214 增强了 CUA 能力，也就是 Computer Use Agent。模型可以通过 Agent 框架，在后台使用电脑、读取屏幕信息、完成一系列操作，替用...",
       "publishedAt": "2026-12-15T02:34:03.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-19T21:12:45.444Z",
+      "updatedAt": "2026-12-19T23:52:19.189Z",
       "category": "llm-models",
       "practiceCategories": [
         "web-dev",
@@ -4305,7 +4305,7 @@
       "summary": "我在 8 张 RTX 6000D 上用 SGLang 0.5.23 跑 GLM-5.3-Flash，做过 SM120 适配。长回答偶尔会出现重复生成，想先用短的合成输入排查前缀复用。 如果两次缓存命中的长度一样，后缀相同位置的下一词概率却不同，怎么区分是预填形状改变带来的数值差异，还是状态保存、恢复的问题？ 关过投机解码，还是遇到过长回答反复生成。现在打算做下面这个对照。 取同一段 token 序列，分别用前 256…",
       "publishedAt": "2026-12-14T14:59:11.000Z",
       "fetchedAt": "2026-12-19T05:06:34.059Z",
-      "updatedAt": "2026-12-19T21:12:37.679Z",
+      "updatedAt": "2026-12-19T23:52:09.793Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [
@@ -4340,7 +4340,7 @@
       "summary": "Casvisor 是一个以 Apache-2.0 协议开源的堡垒机，使用 Go 编写，支持在网页中访问 SSH、RDP、VNC、Telnet、数据库和 Kubernetes，提供命令规则、会话录像、系统账号托管、访问申请等功能。 近日 Casvisor 新增了面向 AI 智能体的 MCP 服务，Claude Code、Codex 等智能体可以经 Casvisor 操作服务器、数据库和 Kubernet...",
       "publishedAt": "2026-12-14T14:45:36.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-19T21:12:45.444Z",
+      "updatedAt": "2026-12-19T23:52:19.189Z",
       "category": "ai-tools",
       "practiceCategories": [
         "ai-coding",
@@ -4385,7 +4385,7 @@
       "summary": "📖 项目简介 SmartCall 是一套基于 AI 大模型 + Asterisk 通信引擎 + 实时音频链路构建的新一代开源 AI 语音通话框架。 通话音频经 Asterisk AudioSocket 直达独立 Python Agent，完成 ASR → LLM → TTS 的全双工对话，Java 侧专注呼叫控制、会话编排与业务集成，同时支持端到端实时语音模型。 引入依赖、声明一个 Be...",
       "publishedAt": "2026-12-14T12:46:57.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-19T21:12:45.444Z",
+      "updatedAt": "2026-12-19T23:52:19.189Z",
       "category": "llm-models",
       "practiceCategories": [
         "ai-agent",
@@ -4424,7 +4424,7 @@
       "summary": "phimint v0.17.0 已发布（2026-12-13）。phimint 是一个用 Rust 写的终端 AI 编程 agent：一条命令装上，配好 API key，就能在终端里把需求变成跑通的代码。这一版把「装好就能用」这件事往前推了一步——机器上没有 Python 3，代码照样能跑；工具菜单按你要干的活来选；上下文轮转交给 handoff 接管。 没装 Python 3，c...",
       "publishedAt": "2026-12-14T06:47:08.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-19T21:12:45.444Z",
+      "updatedAt": "2026-12-19T23:52:19.189Z",
       "category": "ai-agent",
       "practiceCategories": [
         "ai-coding",
@@ -4464,7 +4464,7 @@
       "summary": "月之暗面 Kimi 最近要发布一款 Flash 模型，已有体验版。多个独立信源的说法是：这款模型能用国产芯片推理。 这条消息的分量，得放在 Kimi 一贯的路数里看。去年底，创始人杨植麟在内部信里说，公司要更激进地扩充显卡规模，加快研发 K3，追求智能上限，目前不追求绝对用户量。K3 发布时是全球参数最多的开源模型，接近同...",
       "publishedAt": "2026-12-14T06:37:58.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-19T21:12:45.444Z",
+      "updatedAt": "2026-12-19T23:52:19.189Z",
       "category": "llm-models",
       "practiceCategories": [
         "open-source"
@@ -4502,7 +4502,7 @@
       "summary": "Epic 在 12 月 10 日发布了虚幻引擎 5.9。官方给这一版的定位很明确：把更多工作流搬进编辑器内部。 最值得注意的是 AI 相关的部分。它不是加了一个聊天窗口，而是把智能体接进了编辑器的工具层。Unreal MCP 是实验性功能，但这一版里它随编辑器自动启动，重启后智能体会话还能保持连接。智能体能查看视口截图、渲染场景...",
       "publishedAt": "2026-12-14T06:20:01.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-19T21:12:45.444Z",
+      "updatedAt": "2026-12-19T23:52:19.189Z",
       "category": "ai-agent",
       "practiceCategories": [
         "ai-agent",
@@ -4538,7 +4538,7 @@
       "summary": "Termexo 是一款采用 MIT 许可证的开源终端工作台，可在同一工作区管理 Codex CLI、Claude Code 等编程助手。0.22.0 新增独立的 termexo-server，服务器无需安装图形桌面即可运行，用户可用浏览器连接工作区。 服务端支持局域网 HTTPS 直连、自建中继和只读访问。关闭浏览器后，终端继续在服务账号下运行。Linux x64 和 ...",
       "publishedAt": "2026-12-14T02:47:46.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-19T21:12:45.444Z",
+      "updatedAt": "2026-12-19T23:52:19.189Z",
       "category": "ai-tools",
       "practiceCategories": [
         "ai-coding",
@@ -4580,7 +4580,7 @@
       "summary": "12 月 11 日，OpenAI 发布新一代旗舰模型 GPT‑6.3 Astra，首次引入原生音视频感知能力和可连续工作 24 小时的持续模式，据称该模型比以往更聪明、更快速，也更善于协作，在编程、视觉设计和专业工作方面树立了新的能力边界，官方给它的定义是「用来处理你最困难工作的新旗舰模型」。 GPT‑6.3 Astra 在编程、视觉设计和...",
       "publishedAt": "2026-12-14T02:42:57.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-19T21:12:45.444Z",
+      "updatedAt": "2026-12-19T23:52:19.189Z",
       "category": "llm-models",
       "practiceCategories": [
         "open-source"
@@ -4615,7 +4615,7 @@
       "summary": "Release Notes 【本地版（Desk 桌面端）】 1、【新增】Bot助理： 定位：一个拥有独立身份与长期记忆、能在授权边界内自主发起并持续推进任务、并对目标拆分与结果验收负责的常驻型个人助理实体。 对比：Agent 是能力，Session 是一次会话，Schedule 是触发时机，Bot 是承载身份与记忆、长期负责的主体。能力在会话中被使...",
       "publishedAt": "2026-12-13T16:44:52.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-19T21:12:45.444Z",
+      "updatedAt": "2026-12-19T23:52:19.189Z",
       "category": "ai-agent",
       "practiceCategories": [
         "ai-agent",
@@ -4653,7 +4653,7 @@
       "summary": "covo-agent 是一个运行在终端里的通用型 AI Agent，提供 general、code、cyber 三种工作模式，覆盖日常知识工作、软件开发、安全侦察与验证等场景。它带有交互式 TUI、工具调用、持久上下文和技能系统，并支持 MCP、ACP、LSP 等扩展集成，以 AGPL-3.0 协议开源。 1.1.1 版本现已发布。这次更新以稳定性和边界加固为主：一...",
       "publishedAt": "2026-12-13T13:38:44.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-19T21:12:45.444Z",
+      "updatedAt": "2026-12-19T23:52:19.189Z",
       "category": "ai-agent",
       "practiceCategories": [
         "ai-agent",
@@ -4691,7 +4691,7 @@
       "summary": "AI 全栈工程师（Full-Stack Engineer） 香港 AI 创业公司｜可远程｜接受优秀的不同资历候选人 关于我们 一家总部位于香港的 AI Native 创业公司，致力于利用 AI 重新定义股票投资研究。 我们的产品服务于对冲基金、专业投资者及高阶个人投资者（Prosumer Investors），包括 AI Agent 驱动的投资研究平台，以及 MCP / API 数据与工具服务，主",
       "publishedAt": "2026-12-12T04:28:07.532Z",
       "fetchedAt": "2026-12-19T05:06:43.610Z",
-      "updatedAt": "2026-12-19T21:12:48.667Z",
+      "updatedAt": "2026-12-19T23:52:22.310Z",
       "category": "ai-agent",
       "practiceCategories": [
         "saas",
@@ -4713,9 +4713,48 @@
       "models": [],
       "likes": 4,
       "replies": 25,
-      "views": 1131,
+      "views": 1135,
       "relevanceScore": 39,
       "popularityScore": 61
+    },
+    {
+      "id": "juejin_7716817522004459561",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "为什么用 AI 写出来的游戏一上手就怪？3 个被 LLM 漏掉的核心手感规则（附 60fps 实验台 + 开源 SKILL）",
+      "author": "小酒星小杜",
+      "originalUrl": "https://juejin.cn/post/7716817522004459561",
+      "summary": "拆解大模型写游戏最常漏掉的 3 条毫秒级手感硬规则：110ms 土狼时间与输入缓冲、攻击令牌错峰排队、Boss 跨阈值硬锁血与阶段护盾，附在线免登录 60fps 对比实验台与 25 套 MIT 开源",
+      "publishedAt": "2026-12-09T03:09:48.000Z",
+      "fetchedAt": "2026-12-19T23:52:03.944Z",
+      "updatedAt": "2026-12-19T23:52:03.944Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "ai-coding",
+        "open-source"
+      ],
+      "discussionTopics": [
+        "tool-comparison",
+        "beginner"
+      ],
+      "tags": [
+        "AI 编程实战",
+        "开源项目",
+        "对比",
+        "上手",
+        "AI编程",
+        "游戏开发"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 9,
+      "replies": 3,
+      "views": 576,
+      "relevanceScore": 76,
+      "popularityScore": 55
     },
     {
       "id": "eleduck_z1fBbG",
@@ -4728,7 +4767,7 @@
       "summary": "公司简介 Spira.ai 是一家专注于 AI Agent 和内容自动化领域的全球化 AI 科技公司，致力于打造新一代 Autonomous AI Influencers。 我们希望通过 AI Agent 技术，让 AI 不仅能够理解和生成内容，还能够自主完成任务、调用工具、理解用户需求，并持续执行复杂的业务工作流。 目前，Spira 已经构建了涵盖 AI 内容生成、多模态模型、智能 Agent、",
       "publishedAt": "2026-12-08T09:47:22.463Z",
       "fetchedAt": "2026-12-19T05:06:43.610Z",
-      "updatedAt": "2026-12-19T21:12:48.667Z",
+      "updatedAt": "2026-12-19T23:52:22.310Z",
       "category": "ai-agent",
       "practiceCategories": [
         "ai-agent",
@@ -4747,7 +4786,7 @@
       "models": [],
       "likes": 0,
       "replies": 9,
-      "views": 1053,
+      "views": 1059,
       "relevanceScore": 30,
       "popularityScore": 51
     },
@@ -4762,7 +4801,7 @@
       "summary": "岗位要求： 一、5年以上全栈开发经验，有完整的 APP 客户端开发经验（React Native / Flutter / Swift / Kotlin 至少熟悉一项） 二、熟练掌握主流前端框架（React / Vue / Next.js）及后端技术栈（Node.js / Python / Go 任一） 三、熟悉 AI 应用开发，有实际项目经验，包括但不限于： 1.LLM API 集成与应用开发（O",
       "publishedAt": "2026-12-07T03:22:32.785Z",
       "fetchedAt": "2026-12-19T05:06:43.610Z",
-      "updatedAt": "2026-12-19T21:12:48.667Z",
+      "updatedAt": "2026-12-19T23:52:22.310Z",
       "category": "llm-models",
       "practiceCategories": [
         "app-dev",
@@ -4789,7 +4828,7 @@
       ],
       "likes": 1,
       "replies": 37,
-      "views": 1096,
+      "views": 1097,
       "relevanceScore": 41,
       "popularityScore": 58
     },
@@ -4804,7 +4843,7 @@
       "summary": "这里记录每周值得分享的科技内容，周五发布。...",
       "publishedAt": "2026-12-04T00:08:05.000Z",
       "fetchedAt": "2026-12-19T05:06:46.618Z",
-      "updatedAt": "2026-12-19T21:12:54.050Z",
+      "updatedAt": "2026-12-19T23:52:27.139Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [

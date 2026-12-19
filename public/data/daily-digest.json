@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-19T21:13:08.610Z",
+  "updatedAt": "2026-12-19T23:52:39.769Z",
   "latestDate": "2026-12-20",
   "digests": [
     {
       "date": "2026-12-20",
-      "generatedAt": "2026-12-19T21:13:08.609Z",
+      "generatedAt": "2026-12-19T23:52:39.769Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 103 条真实社区帖子与 50 个开源项目自动汇总生成。",
+      "notice": "基于 102 条真实社区帖子与 50 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 103,
-        "recent48hCount": 103,
-        "sourcesCount": 8,
+        "totalPostsEvaluated": 102,
+        "recent48hCount": 102,
+        "sourcesCount": 7,
         "projectsCount": 5
       },
       "sections": {
@@ -27,7 +27,7 @@
             "publishedAt": "2026-12-19T04:00:00.000Z",
             "likes": 22,
             "replies": 19,
-            "views": 723,
+            "views": 737,
             "tags": [
               "Codex",
               "GPT",
@@ -105,9 +105,9 @@
             "summary": "",
             "originalUrl": "https://blog.csdn.net/zhangcongyi420/article/details/171668423",
             "publishedAt": "2026-12-19T11:00:00.000Z",
-            "likes": 10,
+            "likes": 12,
             "replies": 8,
-            "views": 145,
+            "views": 276,
             "tags": [
               "Codex",
               "AI 编程实战",
@@ -127,7 +127,7 @@
             "publishedAt": "2026-12-19T04:00:00.000Z",
             "likes": 18,
             "replies": 22,
-            "views": 494,
+            "views": 534,
             "tags": [
               "网站开发",
               "AI Agent",
@@ -232,7 +232,7 @@
             "publishedAt": "2026-12-19T03:06:01.000Z",
             "likes": 0,
             "replies": 0,
-            "views": 42,
+            "views": 51,
             "tags": [
               "Claude Code",
               "Claude",
@@ -276,7 +276,7 @@
             "publishedAt": "2026-12-19T04:00:00.000Z",
             "likes": 22,
             "replies": 19,
-            "views": 723,
+            "views": 737,
             "tags": [
               "Codex",
               "GPT",
@@ -322,20 +322,22 @@
             ]
           },
           {
-            "id": "csdn_172664475",
-            "title": "从0实现基于LLM的微服务智能数据处理平台（七）：数据库设计——MySQL业务数据建模与Redis缓存设计",
-            "sourceId": "csdn",
-            "sourceName": "CSDN",
-            "author": "星恒随风",
-            "summary": "",
-            "originalUrl": "https://blog.csdn.net/Face_FeaR/article/details/172664475",
-            "publishedAt": "2026-12-19T11:00:00.000Z",
-            "likes": 15,
-            "replies": 10,
-            "views": 338,
+            "id": "v2ex_1265693",
+            "title": "野心勃勃的计划，我要做一个全新的移动端操作系统，做华为也没做到的事。",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "Facilis",
+            "summary": "https://github.com/619dev/velox-os 写代码的是 gpt 6.3 astra 欢迎大佬们多提意见",
+            "originalUrl": "https://www.v2ex.com/t/1265693",
+            "publishedAt": "2026-12-18T05:36:15.000Z",
+            "likes": null,
+            "replies": 53,
+            "views": null,
             "tags": [
-              "后端开发",
-              "blog"
+              "GPT",
+              "开源项目",
+              "分享",
+              "分享创造"
             ]
           }
         ],
@@ -435,7 +437,7 @@
             "publishedAt": "2026-12-19T03:06:01.000Z",
             "likes": 0,
             "replies": 0,
-            "views": 42,
+            "views": 51,
             "tags": [
               "Claude Code",
               "Claude",
@@ -453,9 +455,19 @@
             "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
             "url": "https://github.com/openclaw/openclaw",
             "language": "TypeScript",
-            "stars": 396467,
+            "stars": 396473,
             "latestVersion": "v2026.12.16",
             "category": "AI Agent"
+          },
+          {
+            "id": "github_langgenius_dify",
+            "name": "langgenius/dify",
+            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
+            "url": "https://github.com/langgenius/dify",
+            "language": "Python",
+            "stars": 163354,
+            "latestVersion": "1.21.0",
+            "category": "AI 自动化工具"
           },
           {
             "id": "github_anomalyco_opencode",
@@ -463,8 +475,18 @@
             "description": "The open source coding agent.",
             "url": "https://github.com/anomalyco/opencode",
             "language": "Rust",
-            "stars": 234502,
-            "latestVersion": "v2.6.4",
+            "stars": 234532,
+            "latestVersion": "v2.6.5",
+            "category": "AI 编程工具"
+          },
+          {
+            "id": "github_anthropics_claude-code",
+            "name": "anthropics/claude-code",
+            "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows…",
+            "url": "https://github.com/anthropics/claude-code",
+            "language": "TypeScript",
+            "stars": 159771,
+            "latestVersion": "v2.1.353",
             "category": "AI 编程工具"
           },
           {
@@ -473,28 +495,8 @@
             "description": "Coding agent that runs in your terminal",
             "url": "https://github.com/openai/codex",
             "language": "Rust",
-            "stars": 139191,
+            "stars": 139203,
             "latestVersion": "rust-v0.179.0",
-            "category": "AI 编程工具"
-          },
-          {
-            "id": "github_langgenius_dify",
-            "name": "langgenius/dify",
-            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
-            "url": "https://github.com/langgenius/dify",
-            "language": "Python",
-            "stars": 163349,
-            "latestVersion": "1.21.0",
-            "category": "AI 自动化工具"
-          },
-          {
-            "id": "github_continuedev_continue",
-            "name": "continuedev/continue",
-            "description": "open-source coding agent",
-            "url": "https://github.com/continuedev/continue",
-            "language": "TypeScript",
-            "stars": 36698,
-            "latestVersion": "v2.0.0-vscode",
             "category": "AI 编程工具"
           }
         ],
@@ -594,7 +596,7 @@
             "publishedAt": "2026-12-19T03:06:01.000Z",
             "likes": 0,
             "replies": 0,
-            "views": 42,
+            "views": 51,
             "tags": [
               "Claude Code",
               "Claude",

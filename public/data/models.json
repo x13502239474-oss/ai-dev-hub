@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:13:08.240Z",
+  "updatedAt": "2026-12-19T23:52:39.708Z",
   "models": [
     {
       "id": "gpt",
@@ -167,7 +167,7 @@
         "本地部署",
         "vllm"
       ],
-      "postCount": 35
+      "postCount": 36
     }
   ]
 }
