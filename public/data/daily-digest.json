@@ -1,0 +1,560 @@
+{
+  "updatedAt": "2026-12-19T05:06:58.873Z",
+  "latestDate": "2026-12-19",
+  "digests": [
+    {
+      "date": "2026-12-19",
+      "generatedAt": "2026-12-19T05:06:58.873Z",
+      "windowLabel": "最近 48 小时",
+      "insufficientData": false,
+      "notice": "基于 31 条真实社区帖子与 49 个开源项目自动汇总生成。",
+      "stats": {
+        "totalPostsEvaluated": 31,
+        "recent48hCount": 31,
+        "sourcesCount": 6,
+        "projectsCount": 5
+      },
+      "sections": {
+        "hotDiscussions": [
+          {
+            "id": "csdn_172609720",
+            "title": "Codex 与 ChatGPT：会话管理、记忆读写与学习环境隔离",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "Brookty",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/2401_86112610/article/details/172609720",
+            "publishedAt": "2026-12-19T04:00:00.000Z",
+            "likes": 22,
+            "replies": 19,
+            "views": 707,
+            "tags": [
+              "Codex",
+              "GPT",
+              "AI 编程实战",
+              "blog"
+            ]
+          },
+          {
+            "id": "juejin_7720476973432733736",
+            "title": "用 GPT 6.3 Astra 和 Three.js 做一个 3D 太阳系，带孩子们逛一圈",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "王若风",
+            "summary": "我用 Three.js 做了一趟可以随时停下来的太阳系导览。试着把土星环转成一条细线，听听风声怎么追着加载光点跑，再到小行星带猜一猜，飞船得躲开多少块石头。",
+            "originalUrl": "https://juejin.cn/post/7720476973432733736",
+            "publishedAt": "2026-12-18T15:36:20.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 92,
+            "tags": [
+              "GPT",
+              "AI 编程实战",
+              "AI编程",
+              "AIGC"
+            ]
+          },
+          {
+            "id": "csdn_172570582",
+            "title": "AI Agent操控Blender建模：MCP配置避坑与3D场景实战",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "艺杯羹",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/qq_46987323/article/details/172570582",
+            "publishedAt": "2026-12-19T04:00:00.000Z",
+            "likes": 10,
+            "replies": 5,
+            "views": 454,
+            "tags": [
+              "AI Agent",
+              "MCP",
+              "实战",
+              "避坑",
+              "blog"
+            ]
+          },
+          {
+            "id": "csdn_172559404",
+            "title": "C++项目 从0实现基于LLM的微服务智能数据处理平台（五）：项目整体设计——微服务划分、系统架构与技术选型",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "星恒随风",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/Face_FeaR/article/details/172559404",
+            "publishedAt": "2026-12-19T04:00:00.000Z",
+            "likes": 18,
+            "replies": 14,
+            "views": 222,
+            "tags": [
+              "后端开发",
+              "blog"
+            ]
+          },
+          {
+            "id": "juejin_7720312377870925858",
+            "title": "事业低谷到重启：Spring AI 工具调用（Tool Calling）：让大模型真正\"动手\"",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "小小程序猿_肥牛",
+            "summary": "只用文本生成的大模型，本质上是个聊天机器人；能查信息、能执行动作、能为了一个目标反复循环的模型，才叫 Agent。而把这两者区分开的，就是工具调用（Tool Calling） 。 它解决两类问题： 信",
+            "originalUrl": "https://juejin.cn/post/7720312377870925858",
+            "publishedAt": "2026-12-18T08:57:37.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 83,
+            "tags": [
+              "AI Agent",
+              "后端开发",
+              "问题",
+              "解决",
+              "后端",
+              "程序员"
+            ]
+          },
+          {
+            "id": "juejin_7720517035234951168",
+            "title": "你的智能体真的需要强化学习吗？",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "掘金安东尼",
+            "summary": "Beaker 在 Qwen3.5-9B 上比较优化运行框架与强化学习：前者拿到后者大部分通过率增益，成本可低至约七分之一；两者能否叠加取决于基准，运行框架的收益有时能带到别的模型，强化学习适配器则不能",
+            "originalUrl": "https://juejin.cn/post/7720517035234951168",
+            "publishedAt": "2026-12-18T22:39:36.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 58,
+            "tags": [
+              "Qwen",
+              "AI Agent",
+              "强化学习",
+              "AIGC"
+            ]
+          }
+        ],
+        "toolUpdates": [
+          {
+            "id": "oschina_4669a6e89313c8",
+            "title": "Termexo 0.25.0 发布，支持跨仓库审查代码和按需读取远程终端历史",
+            "sourceId": "oschina",
+            "sourceName": "开源中国 OSCHINA",
+            "author": null,
+            "summary": "Termexo 是一款采用 MIT 许可证的跨平台 AI 编程终端工作台。开发者可以在同一项目中并排运行 Codex CLI、Claude Code 和普通命令行，跟踪任务状态、恢复会话，也可以从手机接回正在运行的终端。 0.25.0 的 Git 窗口支持独立选择仓库。例如，前端项目的助手还在运行时，可以选择后端目录检查差异，无需改变前端终端的工作...",
+            "originalUrl": "https://www.oschina.net/news/504371",
+            "publishedAt": "2026-12-17T08:20:21.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "开源项目",
+              "更新"
+            ]
+          },
+          {
+            "id": "csdn_172609720",
+            "title": "Codex 与 ChatGPT：会话管理、记忆读写与学习环境隔离",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "Brookty",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/2401_86112610/article/details/172609720",
+            "publishedAt": "2026-12-19T04:00:00.000Z",
+            "likes": 22,
+            "replies": 19,
+            "views": 707,
+            "tags": [
+              "Codex",
+              "GPT",
+              "AI 编程实战",
+              "blog"
+            ]
+          },
+          {
+            "id": "oschina_628ee45dcbaec1",
+            "title": "Replit 收购开源 AI 编程工具 Cline，斥资近亿美元买下 17 人团队",
+            "sourceId": "oschina",
+            "sourceName": "开源中国 OSCHINA",
+            "author": null,
+            "summary": "人均 650 万美元。这是 Replit 为 Cline 的 17 名工程师和研究员付出的“价格”。 12 月 16 日，Replit 总裁 Michele Catasta 向 The Information 独家确认了这笔收购。按一位知情人士的说法，成交价「距离 Cline 最近一轮 1.1 亿美元估值不太远」。折算下来，Replit 为每人支付的股票价值约 650 万美元。Replit 自己的私...",
+            "originalUrl": "https://www.oschina.net/news/504370/cline-joining-replit",
+            "publishedAt": "2026-12-17T07:55:29.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Cline",
+              "AI 编程实战",
+              "开源项目",
+              "价格",
+              "开源",
+              "综合新闻"
+            ]
+          }
+        ],
+        "modelDiscussions": [
+          {
+            "id": "csdn_172609720",
+            "title": "Codex 与 ChatGPT：会话管理、记忆读写与学习环境隔离",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "Brookty",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/2401_86112610/article/details/172609720",
+            "publishedAt": "2026-12-19T04:00:00.000Z",
+            "likes": 22,
+            "replies": 19,
+            "views": 707,
+            "tags": [
+              "Codex",
+              "GPT",
+              "AI 编程实战",
+              "blog"
+            ]
+          },
+          {
+            "id": "juejin_7720476973432733736",
+            "title": "用 GPT 6.3 Astra 和 Three.js 做一个 3D 太阳系，带孩子们逛一圈",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "王若风",
+            "summary": "我用 Three.js 做了一趟可以随时停下来的太阳系导览。试着把土星环转成一条细线，听听风声怎么追着加载光点跑，再到小行星带猜一猜，飞船得躲开多少块石头。",
+            "originalUrl": "https://juejin.cn/post/7720476973432733736",
+            "publishedAt": "2026-12-18T15:36:20.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 92,
+            "tags": [
+              "GPT",
+              "AI 编程实战",
+              "AI编程",
+              "AIGC"
+            ]
+          },
+          {
+            "id": "csdn_172559404",
+            "title": "C++项目 从0实现基于LLM的微服务智能数据处理平台（五）：项目整体设计——微服务划分、系统架构与技术选型",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "星恒随风",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/Face_FeaR/article/details/172559404",
+            "publishedAt": "2026-12-19T04:00:00.000Z",
+            "likes": 18,
+            "replies": 14,
+            "views": 222,
+            "tags": [
+              "后端开发",
+              "blog"
+            ]
+          },
+          {
+            "id": "juejin_7720312377870925858",
+            "title": "事业低谷到重启：Spring AI 工具调用（Tool Calling）：让大模型真正\"动手\"",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "小小程序猿_肥牛",
+            "summary": "只用文本生成的大模型，本质上是个聊天机器人；能查信息、能执行动作、能为了一个目标反复循环的模型，才叫 Agent。而把这两者区分开的，就是工具调用（Tool Calling） 。 它解决两类问题： 信",
+            "originalUrl": "https://juejin.cn/post/7720312377870925858",
+            "publishedAt": "2026-12-18T08:57:37.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 83,
+            "tags": [
+              "AI Agent",
+              "后端开发",
+              "问题",
+              "解决",
+              "后端",
+              "程序员"
+            ]
+          },
+          {
+            "id": "oschina_4669a6e89313c8",
+            "title": "Termexo 0.25.0 发布，支持跨仓库审查代码和按需读取远程终端历史",
+            "sourceId": "oschina",
+            "sourceName": "开源中国 OSCHINA",
+            "author": null,
+            "summary": "Termexo 是一款采用 MIT 许可证的跨平台 AI 编程终端工作台。开发者可以在同一项目中并排运行 Codex CLI、Claude Code 和普通命令行，跟踪任务状态、恢复会话，也可以从手机接回正在运行的终端。 0.25.0 的 Git 窗口支持独立选择仓库。例如，前端项目的助手还在运行时，可以选择后端目录检查差异，无需改变前端终端的工作...",
+            "originalUrl": "https://www.oschina.net/news/504371",
+            "publishedAt": "2026-12-17T08:20:21.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "开源项目",
+              "更新"
+            ]
+          }
+        ],
+        "devPractices": [
+          {
+            "id": "juejin_pin_7720529661302571049",
+            "title": "昇腾910A的开源项目：MiniMax-H3 和 Qwen-Image 的踩坑与限制",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "星火infra",
+            "summary": "昇腾910A的开源项目：MiniMax-H3 和 Qwen-Image 的踩坑与限制 手里有批昇腾910A，CANN 9.1，生态基本停摆。最近把两个模型的适配过程整理成了仓库，不是一键部署包，主要是算子补丁、启动脚本、看门狗和实测数据。 在线站试用至 2026.12.31：infra.starblooming.cn 🎬 MiniMax-H3｜视频生成，8卡 TP8 · 走 SGLang diffusion 路径，…",
+            "originalUrl": "https://juejin.cn/pin/7720529661302571049",
+            "publishedAt": "2026-12-19T04:47:13.000Z",
+            "likes": 1,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Qwen",
+              "MiniMax",
+              "开源项目",
+              "产品部署",
+              "实测",
+              "踩坑"
+            ]
+          },
+          {
+            "id": "juejin_pin_7720539453064151075",
+            "title": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "科技热点",
+            "summary": "#每日快讯# 豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活 AIVA ME7 2026年12月16日，火山引擎上海FORCE原动力大会发布豆包座舱助手双擎版，首次将豆包大模型部署到车载端侧，并与升级后的云端引擎协同工作；AIVA品牌首款车型AIVA ME7成为首搭车型，其“AI 默契座舱”同步首秀。 在新能源汽车竞争白热化、智能化配置加速同质…",
+            "originalUrl": "https://juejin.cn/pin/7720539453064151075",
+            "publishedAt": "2026-12-19T04:10:08.000Z",
+            "likes": 1,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "豆包",
+              "AI Agent",
+              "产品部署",
+              "沸点",
+              "大模型生态圈"
+            ]
+          },
+          {
+            "id": "oschina_4669a6e89313c8",
+            "title": "Termexo 0.25.0 发布，支持跨仓库审查代码和按需读取远程终端历史",
+            "sourceId": "oschina",
+            "sourceName": "开源中国 OSCHINA",
+            "author": null,
+            "summary": "Termexo 是一款采用 MIT 许可证的跨平台 AI 编程终端工作台。开发者可以在同一项目中并排运行 Codex CLI、Claude Code 和普通命令行，跟踪任务状态、恢复会话，也可以从手机接回正在运行的终端。 0.25.0 的 Git 窗口支持独立选择仓库。例如，前端项目的助手还在运行时，可以选择后端目录检查差异，无需改变前端终端的工作...",
+            "originalUrl": "https://www.oschina.net/news/504371",
+            "publishedAt": "2026-12-17T08:20:21.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "开源项目",
+              "更新"
+            ]
+          },
+          {
+            "id": "csdn_172609720",
+            "title": "Codex 与 ChatGPT：会话管理、记忆读写与学习环境隔离",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "Brookty",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/2401_86112610/article/details/172609720",
+            "publishedAt": "2026-12-19T04:00:00.000Z",
+            "likes": 22,
+            "replies": 19,
+            "views": 707,
+            "tags": [
+              "Codex",
+              "GPT",
+              "AI 编程实战",
+              "blog"
+            ]
+          },
+          {
+            "id": "juejin_7720539858326650890",
+            "title": "ChatGPT 变笨了吗？社区 6 种「降智」检测法，我整理成了一张表（附糖果题答案）",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "afumu",
+            "summary": "ChatGPT 变笨了吗？社区里 6 种降智检测法，糖果题答案 21，有一半的「变笨」其实是额度用完的回落。",
+            "originalUrl": "https://juejin.cn/post/7720539858326650890",
+            "publishedAt": "2026-12-19T01:55:21.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 41,
+            "tags": [
+              "GPT",
+              "AI 编程实战",
+              "额度",
+              "AI编程",
+              "OpenAI",
+              "AIGC"
+            ]
+          }
+        ],
+        "openSourceProjects": [
+          {
+            "id": "github_openclaw_openclaw",
+            "name": "openclaw/openclaw",
+            "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+            "url": "https://github.com/openclaw/openclaw",
+            "language": "TypeScript",
+            "stars": 396423,
+            "latestVersion": null,
+            "category": "AI Agent"
+          },
+          {
+            "id": "github_anomalyco_opencode",
+            "name": "anomalyco/opencode",
+            "description": "The open source coding agent.",
+            "url": "https://github.com/anomalyco/opencode",
+            "language": "Rust",
+            "stars": 234292,
+            "latestVersion": "v2.6.4",
+            "category": "AI 编程工具"
+          },
+          {
+            "id": "github_openai_codex",
+            "name": "openai/codex",
+            "description": "Coding agent that runs in your terminal",
+            "url": "https://github.com/openai/codex",
+            "language": "Rust",
+            "stars": 139096,
+            "latestVersion": "rust-v0.179.0",
+            "category": "AI 编程工具"
+          },
+          {
+            "id": "github_anthropics_claude-code",
+            "name": "anthropics/claude-code",
+            "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows…",
+            "url": "https://github.com/anthropics/claude-code",
+            "language": "TypeScript",
+            "stars": 159651,
+            "latestVersion": "v2.1.353",
+            "category": "AI 编程工具"
+          },
+          {
+            "id": "github_google-gemini_gemini-cli",
+            "name": "google-gemini/gemini-cli",
+            "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+            "url": "https://github.com/google-gemini/gemini-cli",
+            "language": "TypeScript",
+            "stars": 110065,
+            "latestVersion": "v0.74.1",
+            "category": "AI 编程工具"
+          }
+        ],
+        "worthReading": [
+          {
+            "id": "juejin_pin_7720529661302571049",
+            "title": "昇腾910A的开源项目：MiniMax-H3 和 Qwen-Image 的踩坑与限制",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "星火infra",
+            "summary": "昇腾910A的开源项目：MiniMax-H3 和 Qwen-Image 的踩坑与限制 手里有批昇腾910A，CANN 9.1，生态基本停摆。最近把两个模型的适配过程整理成了仓库，不是一键部署包，主要是算子补丁、启动脚本、看门狗和实测数据。 在线站试用至 2026.12.31：infra.starblooming.cn 🎬 MiniMax-H3｜视频生成，8卡 TP8 · 走 SGLang diffusion 路径，…",
+            "originalUrl": "https://juejin.cn/pin/7720529661302571049",
+            "publishedAt": "2026-12-19T04:47:13.000Z",
+            "likes": 1,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Qwen",
+              "MiniMax",
+              "开源项目",
+              "产品部署",
+              "实测",
+              "踩坑"
+            ]
+          },
+          {
+            "id": "juejin_pin_7720539453064151075",
+            "title": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "科技热点",
+            "summary": "#每日快讯# 豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活 AIVA ME7 2026年12月16日，火山引擎上海FORCE原动力大会发布豆包座舱助手双擎版，首次将豆包大模型部署到车载端侧，并与升级后的云端引擎协同工作；AIVA品牌首款车型AIVA ME7成为首搭车型，其“AI 默契座舱”同步首秀。 在新能源汽车竞争白热化、智能化配置加速同质…",
+            "originalUrl": "https://juejin.cn/pin/7720539453064151075",
+            "publishedAt": "2026-12-19T04:10:08.000Z",
+            "likes": 1,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "豆包",
+              "AI Agent",
+              "产品部署",
+              "沸点",
+              "大模型生态圈"
+            ]
+          },
+          {
+            "id": "oschina_4669a6e89313c8",
+            "title": "Termexo 0.25.0 发布，支持跨仓库审查代码和按需读取远程终端历史",
+            "sourceId": "oschina",
+            "sourceName": "开源中国 OSCHINA",
+            "author": null,
+            "summary": "Termexo 是一款采用 MIT 许可证的跨平台 AI 编程终端工作台。开发者可以在同一项目中并排运行 Codex CLI、Claude Code 和普通命令行，跟踪任务状态、恢复会话，也可以从手机接回正在运行的终端。 0.25.0 的 Git 窗口支持独立选择仓库。例如，前端项目的助手还在运行时，可以选择后端目录检查差异，无需改变前端终端的工作...",
+            "originalUrl": "https://www.oschina.net/news/504371",
+            "publishedAt": "2026-12-17T08:20:21.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "开源项目",
+              "更新"
+            ]
+          },
+          {
+            "id": "juejin_7720539858326650890",
+            "title": "ChatGPT 变笨了吗？社区 6 种「降智」检测法，我整理成了一张表（附糖果题答案）",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "afumu",
+            "summary": "ChatGPT 变笨了吗？社区里 6 种降智检测法，糖果题答案 21，有一半的「变笨」其实是额度用完的回落。",
+            "originalUrl": "https://juejin.cn/post/7720539858326650890",
+            "publishedAt": "2026-12-19T01:55:21.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 41,
+            "tags": [
+              "GPT",
+              "AI 编程实战",
+              "额度",
+              "AI编程",
+              "OpenAI",
+              "AIGC"
+            ]
+          },
+          {
+            "id": "segmentfault_dffe63cc448729",
+            "title": "怎么搭建一个可以有效识别大模型生成答案的全链路监测工具？",
+            "sourceId": "segmentfault",
+            "sourceName": "思否 SegmentFault",
+            "author": "重庆联石讯科技",
+            "summary": "我需要一个能监测大模型（比如豆包）的算法监测代码 请问怎么搭建这个结构，需要了解从改写到生成答案决定排序的全链路 比如某个品牌的权重分如何计算出来的 分别是哪些地方计算出来的 理由和依据是什么？ 用AI工具写过本地代码监测 无法计算出某个品牌的权重分与语义情况",
+            "originalUrl": "https://segmentfault.com/q/1010000048470120",
+            "publishedAt": "2026-12-18T01:21:54.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "豆包",
+              "问答",
+              "大模型",
+              "算法"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

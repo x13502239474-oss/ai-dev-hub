@@ -1,0 +1,201 @@
+{
+  "updatedAt": "2026-12-19T05:06:58.874Z",
+  "trending": [
+    {
+      "keyword": "AI Agent",
+      "count": 26
+    },
+    {
+      "keyword": "开源",
+      "count": 19
+    },
+    {
+      "keyword": "开源项目",
+      "count": 17
+    },
+    {
+      "keyword": "更新",
+      "count": 13
+    },
+    {
+      "keyword": "综合新闻",
+      "count": 12
+    },
+    {
+      "keyword": "AI 编程实战",
+      "count": 10
+    },
+    {
+      "keyword": "GPT",
+      "count": 9
+    },
+    {
+      "keyword": "问题",
+      "count": 9
+    },
+    {
+      "keyword": "豆包",
+      "count": 7
+    },
+    {
+      "keyword": "沸点",
+      "count": 7
+    },
+    {
+      "keyword": "大模型生态圈",
+      "count": 7
+    },
+    {
+      "keyword": "软件更新新闻",
+      "count": 7
+    },
+    {
+      "keyword": "网站开发",
+      "count": 6
+    },
+    {
+      "keyword": "Claude",
+      "count": 6
+    },
+    {
+      "keyword": "blog",
+      "count": 5
+    },
+    {
+      "keyword": "Codex",
+      "count": 5
+    },
+    {
+      "keyword": "后端开发",
+      "count": 5
+    },
+    {
+      "keyword": "DeepSeek",
+      "count": 5
+    },
+    {
+      "keyword": "AIGC",
+      "count": 4
+    },
+    {
+      "keyword": "MCP",
+      "count": 4
+    },
+    {
+      "keyword": "Gemini",
+      "count": 4
+    },
+    {
+      "keyword": "体验",
+      "count": 4
+    },
+    {
+      "keyword": "Claude Code",
+      "count": 4
+    },
+    {
+      "keyword": "AI编程",
+      "count": 3
+    }
+  ],
+  "suggestedKeywords": [
+    "Antigravity",
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "DeepSeek",
+    "MCP",
+    "AI Agent",
+    "Vibe Coding",
+    "PWA",
+    "独立开发",
+    "踩坑",
+    "免费额度"
+  ],
+  "devKeywords": [
+    "AI编程",
+    "AI 编程",
+    "AI程序员",
+    "Vibe Coding",
+    "vibe coding",
+    "PWA",
+    "AI Agent",
+    "Agent",
+    "智能体",
+    "MCP",
+    "Skills",
+    "Skill",
+    "RAG",
+    "Prompt",
+    "提示词",
+    "LLM",
+    "大模型",
+    "API",
+    "Python",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Vue",
+    "Next.js",
+    "SaaS",
+    "全栈",
+    "前端",
+    "后端",
+    "小程序",
+    "微信小程序",
+    "自动化",
+    "工作流",
+    "独立开发",
+    "独立开发者",
+    "开源",
+    "开源项目",
+    "GitHub",
+    "Docker",
+    "部署",
+    "变现",
+    "出海",
+    "副业",
+    "编程",
+    "代码",
+    "IDE",
+    "CLI",
+    "SDK",
+    "微调",
+    "推理",
+    "量化",
+    "Ollama",
+    "LangChain",
+    "Dify",
+    "n8n"
+  ],
+  "experienceKeywords": [
+    "测评",
+    "评测",
+    "对比",
+    "实测",
+    "体验",
+    "好用",
+    "推荐",
+    "踩坑",
+    "问题",
+    "报错",
+    "解决",
+    "教程",
+    "实战",
+    "分享",
+    "免费",
+    "额度",
+    "订阅",
+    "价格",
+    "充值",
+    "限额",
+    "性价比",
+    "收入",
+    "变现",
+    "复盘",
+    "避坑",
+    "上手",
+    "新手",
+    "更新"
+  ]
+}

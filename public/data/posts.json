@@ -1,0 +1,2168 @@
+{
+  "updatedAt": "2026-12-19T05:06:58.849Z",
+  "lastSuccessfulSyncAt": "2026-12-19T05:06:58.849Z",
+  "retentionDays": 30,
+  "totalCount": 60,
+  "posts": [
+    {
+      "id": "juejin_pin_7720529661302571049",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "昇腾910A的开源项目：MiniMax-H3 和 Qwen-Image 的踩坑与限制",
+      "author": "星火infra",
+      "originalUrl": "https://juejin.cn/pin/7720529661302571049",
+      "summary": "昇腾910A的开源项目：MiniMax-H3 和 Qwen-Image 的踩坑与限制 手里有批昇腾910A，CANN 9.1，生态基本停摆。最近把两个模型的适配过程整理成了仓库，不是一键部署包，主要是算子补丁、启动脚本、看门狗和实测数据。 在线站试用至 2026.12.31：infra.starblooming.cn 🎬 MiniMax-H3｜视频生成，8卡 TP8 · 走 SGLang diffusion 路径，…",
+      "publishedAt": "2026-12-19T04:47:13.000Z",
+      "fetchedAt": "2026-12-19T05:06:19.881Z",
+      "updatedAt": "2026-12-19T05:06:19.881Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "open-source",
+        "deployment"
+      ],
+      "discussionTopics": [
+        "pitfalls"
+      ],
+      "tags": [
+        "Qwen",
+        "MiniMax",
+        "开源项目",
+        "产品部署",
+        "实测",
+        "踩坑"
+      ],
+      "tools": [],
+      "models": [
+        "qwen",
+        "minimax"
+      ],
+      "likes": 1,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 84,
+      "popularityScore": 46
+    },
+    {
+      "id": "juejin_pin_7720539453064151075",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
+      "author": "科技热点",
+      "originalUrl": "https://juejin.cn/pin/7720539453064151075",
+      "summary": "#每日快讯# 豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活 AIVA ME7 2026年12月16日，火山引擎上海FORCE原动力大会发布豆包座舱助手双擎版，首次将豆包大模型部署到车载端侧，并与升级后的云端引擎协同工作；AIVA品牌首款车型AIVA ME7成为首搭车型，其“AI 默契座舱”同步首秀。 在新能源汽车竞争白热化、智能化配置加速同质…",
+      "publishedAt": "2026-12-19T04:10:08.000Z",
+      "fetchedAt": "2026-12-19T05:06:19.881Z",
+      "updatedAt": "2026-12-19T05:06:19.881Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "ai-agent",
+        "deployment"
+      ],
+      "discussionTopics": [
+        "updates"
+      ],
+      "tags": [
+        "豆包",
+        "AI Agent",
+        "产品部署",
+        "沸点",
+        "大模型生态圈"
+      ],
+      "tools": [],
+      "models": [
+        "doubao",
+        "other-models"
+      ],
+      "likes": 1,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 82,
+      "popularityScore": 46
+    },
+    {
+      "id": "juejin_7720541188005462066",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "小豆 68 元一个月值不值？我把灵光、千问 Go、小微摆在一起，价格和能干的活都列了",
+      "author": "afumu",
+      "originalUrl": "https://juejin.cn/post/7720541188005462066",
+      "summary": "小豆 68 元一个月值不值？灵光、千问 Go、小微摆一起，比价格、比生态、比现在真能干成的三件事，再泼四盆冷水。",
+      "publishedAt": "2026-12-19T04:08:02.000Z",
+      "fetchedAt": "2026-12-19T05:06:19.881Z",
+      "updatedAt": "2026-12-19T05:06:19.881Z",
+      "category": "ai-agent",
+      "practiceCategories": [
+        "ai-coding",
+        "ai-agent",
+        "backend"
+      ],
+      "discussionTopics": [
+        "pricing-quota"
+      ],
+      "tags": [
+        "AI 编程实战",
+        "AI Agent",
+        "价格",
+        "AIGC",
+        "Agent",
+        "AI编程"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": 0,
+      "replies": 0,
+      "views": 14,
+      "relevanceScore": 31,
+      "popularityScore": 32
+    },
+    {
+      "id": "juejin_pin_7720477902140375080",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
+      "author": "科技热点",
+      "originalUrl": "https://juejin.cn/pin/7720477902140375080",
+      "summary": "#每日快讯# 移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用 多年以来，每天打开你应用 40 次的用户就算是你最好的用户。加入一个按使用量计费的 AI 功能后，他们可能会变成你成本最高的用户。大多数团队要晚好几个季度才意识到这件事——此时架构早已定型。 造成这种感知滞后的原因很简单：上线之初，重度用户很少，模型服务商的响应速度通常很快，…",
+      "publishedAt": "2026-12-19T04:00:08.000Z",
+      "fetchedAt": "2026-12-19T05:06:19.881Z",
+      "updatedAt": "2026-12-19T05:06:19.881Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [
+        "indie-revenue"
+      ],
+      "tags": [
+        "沸点",
+        "大模型生态圈"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 0,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 29,
+      "popularityScore": 0
+    },
+    {
+      "id": "juejin_pin_7720539453064101923",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "AI音乐SOTA模型开源，ACE Music v1技术秘密大公开",
+      "author": "最新鲜的大厂新闻",
+      "originalUrl": "https://juejin.cn/pin/7720539453064101923",
+      "summary": "#每日快讯# AI音乐SOTA模型开源，ACE Music v1技术秘密大公开 一个能在笔记本上运行的模型，究竟能写出什么样的音乐？ 机器之心发布 刚刚登顶 Artificial Analysis 音乐榜单的 SOTA 模型 ACE Music v1，宣布开源。 其背后的团队 ACE Studio 在 9 月刚成为 AI 音乐赛道融资额最高的华人团队，1…",
+      "publishedAt": "2026-12-19T04:00:05.000Z",
+      "fetchedAt": "2026-12-19T05:06:19.881Z",
+      "updatedAt": "2026-12-19T05:06:19.881Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "open-source"
+      ],
+      "discussionTopics": [
+        "updates"
+      ],
+      "tags": [
+        "开源项目",
+        "沸点",
+        "大模型生态圈"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 1,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 23,
+      "popularityScore": 46
+    },
+    {
+      "id": "csdn_172696969",
+      "sourceId": "csdn",
+      "sourceName": "CSDN",
+      "sourceType": "community",
+      "title": "AI Agent 远程开发实战：SSH 断线任务不丢，用 tmux + 端口转发跑通 CLI 与网页调试",
+      "author": "MSTcheng",
+      "originalUrl": "https://blog.csdn.net/2403_86779341/article/details/172696969",
+      "summary": "",
+      "publishedAt": "2026-12-19T04:00:00.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.432Z",
+      "updatedAt": "2026-12-19T05:06:42.432Z",
+      "category": "ai-agent",
+      "practiceCategories": [
+        "web-dev",
+        "ai-agent"
+      ],
+      "discussionTopics": [
+        "tool-comparison"
+      ],
+      "tags": [
+        "网站开发",
+        "AI Agent",
+        "实战",
+        "blog"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": 9,
+      "replies": 6,
+      "views": 329,
+      "relevanceScore": 28,
+      "popularityScore": 78
+    },
+    {
+      "id": "csdn_172609720",
+      "sourceId": "csdn",
+      "sourceName": "CSDN",
+      "sourceType": "community",
+      "title": "Codex 与 ChatGPT：会话管理、记忆读写与学习环境隔离",
+      "author": "Brookty",
+      "originalUrl": "https://blog.csdn.net/2401_86112610/article/details/172609720",
+      "summary": "",
+      "publishedAt": "2026-12-19T04:00:00.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.432Z",
+      "updatedAt": "2026-12-19T05:06:42.432Z",
+      "category": "ai-tools",
+      "practiceCategories": [
+        "ai-coding"
+      ],
+      "discussionTopics": [],
+      "tags": [
+        "Codex",
+        "GPT",
+        "AI 编程实战",
+        "blog"
+      ],
+      "tools": [
+        "codex"
+      ],
+      "models": [
+        "gpt"
+      ],
+      "likes": 22,
+      "replies": 19,
+      "views": 707,
+      "relevanceScore": 72,
+      "popularityScore": 95
+    },
+    {
+      "id": "csdn_172570582",
+      "sourceId": "csdn",
+      "sourceName": "CSDN",
+      "sourceType": "community",
+      "title": "AI Agent操控Blender建模：MCP配置避坑与3D场景实战",
+      "author": "艺杯羹",
+      "originalUrl": "https://blog.csdn.net/qq_46987323/article/details/172570582",
+      "summary": "",
+      "publishedAt": "2026-12-19T04:00:00.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.432Z",
+      "updatedAt": "2026-12-19T05:06:42.432Z",
+      "category": "ai-agent",
+      "practiceCategories": [
+        "ai-agent",
+        "mcp"
+      ],
+      "discussionTopics": [
+        "pitfalls"
+      ],
+      "tags": [
+        "AI Agent",
+        "MCP",
+        "实战",
+        "避坑",
+        "blog"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": 10,
+      "replies": 5,
+      "views": 454,
+      "relevanceScore": 50,
+      "popularityScore": 80
+    },
+    {
+      "id": "csdn_172559404",
+      "sourceId": "csdn",
+      "sourceName": "CSDN",
+      "sourceType": "community",
+      "title": "C++项目 从0实现基于LLM的微服务智能数据处理平台（五）：项目整体设计——微服务划分、系统架构与技术选型",
+      "author": "星恒随风",
+      "originalUrl": "https://blog.csdn.net/Face_FeaR/article/details/172559404",
+      "summary": "",
+      "publishedAt": "2026-12-19T04:00:00.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.432Z",
+      "updatedAt": "2026-12-19T05:06:42.432Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "backend"
+      ],
+      "discussionTopics": [
+        "tool-comparison"
+      ],
+      "tags": [
+        "后端开发",
+        "blog"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 18,
+      "replies": 14,
+      "views": 222,
+      "relevanceScore": 32,
+      "popularityScore": 86
+    },
+    {
+      "id": "csdn_172568410",
+      "sourceId": "csdn",
+      "sourceName": "CSDN",
+      "sourceType": "community",
+      "title": "DeepSeek-V4.1-Flash-1214 评测与原理全解：CED 架构、890 字节 KV 缓存与后训练 Agent 跃迁",
+      "author": "智算菩萨",
+      "originalUrl": "https://blog.csdn.net/nmdbbzcl/article/details/172568410",
+      "summary": "",
+      "publishedAt": "2026-12-19T04:00:00.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.432Z",
+      "updatedAt": "2026-12-19T05:06:42.432Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "ai-agent"
+      ],
+      "discussionTopics": [
+        "tool-comparison"
+      ],
+      "tags": [
+        "DeepSeek",
+        "AI Agent",
+        "评测",
+        "blog"
+      ],
+      "tools": [],
+      "models": [
+        "deepseek"
+      ],
+      "likes": 8,
+      "replies": 1,
+      "views": 406,
+      "relevanceScore": 36,
+      "popularityScore": 73
+    },
+    {
+      "id": "cnblogs_91b1c13460206c",
+      "sourceId": "cnblogs",
+      "sourceName": "博客园",
+      "sourceType": "community",
+      "title": "OpenSkills 总索引：97 个 AI 工程 skill 的分类、链接与阅读路线 - 杨元超",
+      "author": "杨元超",
+      "originalUrl": "https://www.cnblogs.com/chaogex/p/24021126",
+      "summary": "从真实项目里沉淀、去敏改写后公开的 97 个 AI 工程 skill，分 10 类，MIT 许可；每个 skill 都是一份「何时用 → 怎么用 → 判据 → 常见坑」的 SKILL.md，可直接拷进支持 skills 目录的编码智能体。本文是这一系列的总索引",
+      "publishedAt": "2026-12-19T03:32:00.000Z",
+      "fetchedAt": "2026-12-19T05:06:43.310Z",
+      "updatedAt": "2026-12-19T05:06:43.310Z",
+      "category": "ai-agent",
+      "practiceCategories": [
+        "ai-agent",
+        "ai-skills"
+      ],
+      "discussionTopics": [
+        "pitfalls"
+      ],
+      "tags": [
+        "AI Agent",
+        "AI Skills"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 27,
+      "popularityScore": null
+    },
+    {
+      "id": "juejin_pin_7720503508433633320",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "比肩ElevenLabs！清华系语音大模型LingX-TTS 2.0冲上全球第四",
+      "author": "最新鲜的大厂新闻",
+      "originalUrl": "https://juejin.cn/pin/7720503508433633320",
+      "summary": "#每日快讯# 比肩ElevenLabs！清华系语音大模型LingX-TTS 2.0冲上全球第四 让 AI 像人一样自然交互 编辑｜ooc、山辉 电影《Her》里，AI 助手萨曼莎从未露面，却仅凭一声轻笑、片刻停顿或一声叹息，就让观众感受到了她细腻的情感。 十多年前，赋予这个 AI 角色生命力的，是斯嘉丽·约翰逊的表演。十多年后，AI 能否自己演好这个角色…",
+      "publishedAt": "2026-12-19T03:10:06.000Z",
+      "fetchedAt": "2026-12-19T05:06:19.881Z",
+      "updatedAt": "2026-12-19T05:06:19.881Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [
+        "beginner"
+      ],
+      "tags": [
+        "沸点",
+        "大模型生态圈"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 0,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 32,
+      "popularityScore": 0
+    },
+    {
+      "id": "juejin_pin_7720517035236491264",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "谷歌新模型，快到让人怀疑它没动脑子",
+      "author": "科技热点",
+      "originalUrl": "https://juejin.cn/pin/7720517035236491264",
+      "summary": "#每日快讯# 谷歌新模型，快到让人怀疑它没动脑子 文 | 字母AI 谷歌又发新模型，这次快得有点离谱。 北京时间12月19日凌晨，谷歌发布了新一代轻量级模型Gemini Helium（氦），距离上一代Gemini Hydrogen（氢）的发布仅过去了36天。 早在谷歌官宣之前，就有部分用户在网页端用上了Helium。一位Reddit网友发帖称，Heliu…",
+      "publishedAt": "2026-12-19T03:10:05.000Z",
+      "fetchedAt": "2026-12-19T05:06:19.881Z",
+      "updatedAt": "2026-12-19T05:06:19.881Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "web-dev"
+      ],
+      "discussionTopics": [
+        "updates"
+      ],
+      "tags": [
+        "Gemini",
+        "网站开发",
+        "沸点",
+        "大模型生态圈"
+      ],
+      "tools": [],
+      "models": [
+        "gemini",
+        "other-models"
+      ],
+      "likes": 1,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 46,
+      "popularityScore": 46
+    },
+    {
+      "id": "juejin_pin_7720503508433584168",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+      "author": "最新鲜的大厂新闻",
+      "originalUrl": "https://juejin.cn/pin/7720503508433584168",
+      "summary": "#每日快讯# 谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权 还是算力的问题 听雨 发自 凹非寺 量子位|公众号QbitAI 刚刚，《金融时报》揭开了谷歌首席科学家Jeff Dean离职的真正内幕。 把这位顶级技术大神挤走的幕后推手，正是谷歌联合创始人谢尔盖·布林（Sergey Brin）。 效力谷歌整整27年，从初代搜索引擎一路搞到分布式系统…",
+      "publishedAt": "2026-12-19T03:00:05.000Z",
+      "fetchedAt": "2026-12-19T05:06:19.881Z",
+      "updatedAt": "2026-12-19T05:06:19.881Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [],
+      "tags": [
+        "问题",
+        "沸点",
+        "大模型生态圈"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 1,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 27,
+      "popularityScore": 46
+    },
+    {
+      "id": "juejin_pin_7720477902140112936",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "利用智能手机传感器构建可靠的远程信息处理管道",
+      "author": "科技热点",
+      "originalUrl": "https://juejin.cn/pin/7720477902140112936",
+      "summary": "#每日快讯# 利用智能手机传感器构建可靠的远程信息处理管道 为什么这很重要：手机又不是车辆 智能手机能够提供大量关于行程的信息，多到令人惊讶，包括 GPS 估算的位置和速度、加速度计测量的沿设备轴向的运动、陀螺仪捕捉的旋转数据等。联网车辆可能会提供额外的信号，例如车速、发动机状态或诊断信息。 这些数据源的整合为车队监控、按使用情况计费的保险、驾驶行为分析…",
+      "publishedAt": "2026-12-19T03:00:05.000Z",
+      "fetchedAt": "2026-12-19T05:06:19.881Z",
+      "updatedAt": "2026-12-19T05:06:19.881Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [
+        "tool-comparison"
+      ],
+      "tags": [
+        "沸点",
+        "大模型生态圈"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 1,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 23,
+      "popularityScore": 46
+    },
+    {
+      "id": "juejin_7720539858326650890",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "ChatGPT 变笨了吗？社区 6 种「降智」检测法，我整理成了一张表（附糖果题答案）",
+      "author": "afumu",
+      "originalUrl": "https://juejin.cn/post/7720539858326650890",
+      "summary": "ChatGPT 变笨了吗？社区里 6 种降智检测法，糖果题答案 21，有一半的「变笨」其实是额度用完的回落。",
+      "publishedAt": "2026-12-19T01:55:21.000Z",
+      "fetchedAt": "2026-12-19T05:06:19.881Z",
+      "updatedAt": "2026-12-19T05:06:19.881Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "ai-coding"
+      ],
+      "discussionTopics": [
+        "pricing-quota",
+        "updates"
+      ],
+      "tags": [
+        "GPT",
+        "AI 编程实战",
+        "额度",
+        "AI编程",
+        "OpenAI",
+        "AIGC"
+      ],
+      "tools": [],
+      "models": [
+        "gpt"
+      ],
+      "likes": 0,
+      "replies": 0,
+      "views": 41,
+      "relevanceScore": 72,
+      "popularityScore": 61
+    },
+    {
+      "id": "juejin_7720517035235573760",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "从一个 AI 助理到一套组织能力：火山引擎五步路径拆解如何从个人提效到组织提效",
+      "author": "大模型真好玩",
+      "originalUrl": "https://juejin.cn/post/7720517035235573760",
+      "summary": "个人用Agent提效显著，组织提效却面临困境。火山引擎五步路径拆解：从AI助理、AI同事到知识沉淀、Agent基建与FDE驻场，都在解决如何把个人提效变成组织能力的重要问题。",
+      "publishedAt": "2026-12-19T01:31:23.000Z",
+      "fetchedAt": "2026-12-19T05:06:19.881Z",
+      "updatedAt": "2026-12-19T05:06:19.881Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "ai-agent"
+      ],
+      "discussionTopics": [
+        "pitfalls"
+      ],
+      "tags": [
+        "DeepSeek",
+        "AI Agent",
+        "问题",
+        "解决",
+        "人工智能",
+        "Agent"
+      ],
+      "tools": [],
+      "models": [
+        "deepseek"
+      ],
+      "likes": 0,
+      "replies": 0,
+      "views": 31,
+      "relevanceScore": 49,
+      "popularityScore": 52
+    },
+    {
+      "id": "juejin_7720468462959869993",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "Agent超时重试，工单建了两次：用Langfuse给发布流程加一道回归测试",
+      "author": "ColinLin",
+      "originalUrl": "https://juejin.cn/post/7720468462959869993",
+      "summary": "6道合成报修题，Agent通过率从50%升到83.3%，却把同一次报修建成了两张工单。用Langfuse追踪工具调用，再查数据库验证实际结果。附可复现的Python实验、评测集和发布拦截规则。",
+      "publishedAt": "2026-12-19T01:07:16.000Z",
+      "fetchedAt": "2026-12-19T05:06:19.881Z",
+      "updatedAt": "2026-12-19T05:06:19.881Z",
+      "category": "ai-agent",
+      "practiceCategories": [
+        "ai-agent",
+        "backend",
+        "python"
+      ],
+      "discussionTopics": [
+        "tool-comparison",
+        "updates"
+      ],
+      "tags": [
+        "AI Agent",
+        "后端开发",
+        "评测",
+        "Python",
+        "人工智能"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": 0,
+      "replies": 0,
+      "views": 24,
+      "relevanceScore": 28,
+      "popularityScore": 45
+    },
+    {
+      "id": "juejin_7720517035234951168",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "你的智能体真的需要强化学习吗？",
+      "author": "掘金安东尼",
+      "originalUrl": "https://juejin.cn/post/7720517035234951168",
+      "summary": "Beaker 在 Qwen3.5-9B 上比较优化运行框架与强化学习：前者拿到后者大部分通过率增益，成本可低至约七分之一；两者能否叠加取决于基准，运行框架的收益有时能带到别的模型，强化学习适配器则不能",
+      "publishedAt": "2026-12-18T22:39:36.000Z",
+      "fetchedAt": "2026-12-19T05:06:19.881Z",
+      "updatedAt": "2026-12-19T05:06:19.881Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "ai-agent"
+      ],
+      "discussionTopics": [],
+      "tags": [
+        "Qwen",
+        "AI Agent",
+        "强化学习",
+        "AIGC"
+      ],
+      "tools": [],
+      "models": [
+        "qwen"
+      ],
+      "likes": 0,
+      "replies": 0,
+      "views": 58,
+      "relevanceScore": 50,
+      "popularityScore": 72
+    },
+    {
+      "id": "juejin_7720476973432733736",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "用 GPT 6.3 Astra 和 Three.js 做一个 3D 太阳系，带孩子们逛一圈",
+      "author": "王若风",
+      "originalUrl": "https://juejin.cn/post/7720476973432733736",
+      "summary": "我用 Three.js 做了一趟可以随时停下来的太阳系导览。试着把土星环转成一条细线，听听风声怎么追着加载光点跑，再到小行星带猜一猜，飞船得躲开多少块石头。",
+      "publishedAt": "2026-12-18T15:36:20.000Z",
+      "fetchedAt": "2026-12-19T05:06:19.881Z",
+      "updatedAt": "2026-12-19T05:06:19.881Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "ai-coding"
+      ],
+      "discussionTopics": [
+        "tool-comparison"
+      ],
+      "tags": [
+        "GPT",
+        "AI 编程实战",
+        "AI编程",
+        "AIGC"
+      ],
+      "tools": [],
+      "models": [
+        "gpt"
+      ],
+      "likes": 0,
+      "replies": 0,
+      "views": 92,
+      "relevanceScore": 41,
+      "popularityScore": 87
+    },
+    {
+      "id": "juejin_7720312377870925858",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "事业低谷到重启：Spring AI 工具调用（Tool Calling）：让大模型真正\"动手\"",
+      "author": "小小程序猿_肥牛",
+      "originalUrl": "https://juejin.cn/post/7720312377870925858",
+      "summary": "只用文本生成的大模型，本质上是个聊天机器人；能查信息、能执行动作、能为了一个目标反复循环的模型，才叫 Agent。而把这两者区分开的，就是工具调用（Tool Calling） 。 它解决两类问题： 信",
+      "publishedAt": "2026-12-18T08:57:37.000Z",
+      "fetchedAt": "2026-12-19T05:06:19.881Z",
+      "updatedAt": "2026-12-19T05:06:19.881Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "ai-agent",
+        "backend"
+      ],
+      "discussionTopics": [
+        "pitfalls"
+      ],
+      "tags": [
+        "AI Agent",
+        "后端开发",
+        "问题",
+        "解决",
+        "后端",
+        "程序员"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 0,
+      "replies": 0,
+      "views": 83,
+      "relevanceScore": 40,
+      "popularityScore": 82
+    },
+    {
+      "id": "oschina_a2a48d749a2229",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "【AI 智能运维平台】本周更新：AI 智能体支持通过自然语言管理监控策略",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504394",
+      "summary": "Blueking Lite 是一个 AI First 的轻量版运维产品，具有部署资源要求低、使用成本低、渐进式体验等特点，为运维管理员提供日常运维中的必备工具。 :hammer_and_wrench: 系统管理 • 企业微信等外部同步用户支持追加本地组织，后续同步时保留手动分配的组织 • 登录过期机制调整为空闲超时，避免持续操作期间因达到配置时...",
+      "publishedAt": "2026-12-18T08:57:18.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.736Z",
+      "updatedAt": "2026-12-19T05:06:42.736Z",
+      "category": "ai-agent",
+      "practiceCategories": [
+        "ai-agent",
+        "open-source",
+        "deployment"
+      ],
+      "discussionTopics": [
+        "indie-revenue",
+        "beginner",
+        "updates"
+      ],
+      "tags": [
+        "AI Agent",
+        "开源项目",
+        "体验",
+        "更新",
+        "开源",
+        "软件更新新闻"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 26,
+      "popularityScore": null
+    },
+    {
+      "id": "oschina_0b322801eb34d9",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "DeepSeek 上线“语音助手”，支持四种音色切换",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504393",
+      "summary": "DeepSeek 已正式上线语音助手功能，支持陪聊、回答问题、查信息、帮写、帮分析，并提供四种音色，全部用海洋意象命名：贝壳、白浪、海星、暗潮。官方给的描述分别是百变活泼、明朗坚定、俏皮甜美、低沉浑厚——跟它那头鲸鱼标识是对得上的。 这件事不算突然。2026 年 9 月 12 日就已经开了灰度测试，当时拿到资格的用户能...",
+      "publishedAt": "2026-12-18T08:40:21.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.736Z",
+      "updatedAt": "2026-12-19T05:06:42.736Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "open-source"
+      ],
+      "discussionTopics": [
+        "indie-revenue"
+      ],
+      "tags": [
+        "DeepSeek",
+        "开源项目",
+        "问题",
+        "开源",
+        "综合新闻"
+      ],
+      "tools": [],
+      "models": [
+        "deepseek"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 42,
+      "popularityScore": null
+    },
+    {
+      "id": "segmentfault_dffe63cc448729",
+      "sourceId": "segmentfault",
+      "sourceName": "思否 SegmentFault",
+      "sourceType": "community",
+      "title": "怎么搭建一个可以有效识别大模型生成答案的全链路监测工具？",
+      "author": "重庆联石讯科技",
+      "originalUrl": "https://segmentfault.com/q/1010000048470120",
+      "summary": "我需要一个能监测大模型（比如豆包）的算法监测代码 请问怎么搭建这个结构，需要了解从改写到生成答案决定排序的全链路 比如某个品牌的权重分如何计算出来的 分别是哪些地方计算出来的 理由和依据是什么？ 用AI工具写过本地代码监测 无法计算出某个品牌的权重分与语义情况",
+      "publishedAt": "2026-12-18T01:21:54.000Z",
+      "fetchedAt": "2026-12-19T05:06:34.059Z",
+      "updatedAt": "2026-12-19T05:06:34.059Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [],
+      "tags": [
+        "豆包",
+        "问答",
+        "大模型",
+        "算法"
+      ],
+      "tools": [],
+      "models": [
+        "doubao",
+        "other-models"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 64,
+      "popularityScore": null
+    },
+    {
+      "id": "infoq_2e9b761a77e67d",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "community",
+      "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+      "author": "李冬梅",
+      "originalUrl": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4",
+      "summary": "点击查看原文>",
+      "publishedAt": "2026-12-17T23:39:47.000Z",
+      "fetchedAt": "2026-12-19T05:06:46.416Z",
+      "updatedAt": "2026-12-19T05:06:46.416Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [
+        "updates"
+      ],
+      "tags": [
+        "Gemini"
+      ],
+      "tools": [],
+      "models": [
+        "gemini",
+        "other-models"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 64,
+      "popularityScore": null
+    },
+    {
+      "id": "infoq_9b7c23501af9d8",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "community",
+      "title": "1200 万日活背后，豆包工作是怎么走进制面车间、门店和牧场的？",
+      "author": "茹月",
+      "originalUrl": "https://www.infoq.cn/article/4soYkKwRXz5vOjCYZQ5m",
+      "summary": "点击查看原文>",
+      "publishedAt": "2026-12-17T20:51:08.000Z",
+      "fetchedAt": "2026-12-19T05:06:46.416Z",
+      "updatedAt": "2026-12-19T05:06:46.416Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [],
+      "tags": [
+        "豆包"
+      ],
+      "tools": [],
+      "models": [
+        "doubao"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 32,
+      "popularityScore": null
+    },
+    {
+      "id": "infoq_899cbf379980d5",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "community",
+      "title": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
+      "author": "青和",
+      "originalUrl": "https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf",
+      "summary": "点击查看原文>",
+      "publishedAt": "2026-12-17T20:23:18.000Z",
+      "fetchedAt": "2026-12-19T05:06:46.416Z",
+      "updatedAt": "2026-12-19T05:06:46.416Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [],
+      "tags": [
+        "豆包"
+      ],
+      "tools": [],
+      "models": [
+        "doubao"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 32,
+      "popularityScore": null
+    },
+    {
+      "id": "infoq_e5198e372cf03e",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "community",
+      "title": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
+      "author": "青和",
+      "originalUrl": "https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK",
+      "summary": "点击查看原文>",
+      "publishedAt": "2026-12-17T20:16:22.000Z",
+      "fetchedAt": "2026-12-19T05:06:46.416Z",
+      "updatedAt": "2026-12-19T05:06:46.416Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [
+        "updates"
+      ],
+      "tags": [
+        "豆包"
+      ],
+      "tools": [],
+      "models": [
+        "doubao"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 32,
+      "popularityScore": null
+    },
+    {
+      "id": "oschina_4669a6e89313c8",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "Termexo 0.25.0 发布，支持跨仓库审查代码和按需读取远程终端历史",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504371",
+      "summary": "Termexo 是一款采用 MIT 许可证的跨平台 AI 编程终端工作台。开发者可以在同一项目中并排运行 Codex CLI、Claude Code 和普通命令行，跟踪任务状态、恢复会话，也可以从手机接回正在运行的终端。 0.25.0 的 Git 窗口支持独立选择仓库。例如，前端项目的助手还在运行时，可以选择后端目录检查差异，无需改变前端终端的工作...",
+      "publishedAt": "2026-12-17T08:20:21.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.736Z",
+      "updatedAt": "2026-12-19T05:06:42.736Z",
+      "category": "ai-tools",
+      "practiceCategories": [
+        "ai-coding",
+        "open-source",
+        "frontend",
+        "backend"
+      ],
+      "discussionTopics": [
+        "updates"
+      ],
+      "tags": [
+        "Claude Code",
+        "Codex",
+        "Claude",
+        "AI 编程实战",
+        "开源项目",
+        "更新"
+      ],
+      "tools": [
+        "claude-code",
+        "codex"
+      ],
+      "models": [
+        "claude"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 76,
+      "popularityScore": null
+    },
+    {
+      "id": "oschina_628ee45dcbaec1",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "Replit 收购开源 AI 编程工具 Cline，斥资近亿美元买下 17 人团队",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504370/cline-joining-replit",
+      "summary": "人均 650 万美元。这是 Replit 为 Cline 的 17 名工程师和研究员付出的“价格”。 12 月 16 日，Replit 总裁 Michele Catasta 向 The Information 独家确认了这笔收购。按一位知情人士的说法，成交价「距离 Cline 最近一轮 1.1 亿美元估值不太远」。折算下来，Replit 为每人支付的股票价值约 650 万美元。Replit 自己的私...",
+      "publishedAt": "2026-12-17T07:55:29.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.736Z",
+      "updatedAt": "2026-12-19T05:06:42.736Z",
+      "category": "ai-tools",
+      "practiceCategories": [
+        "ai-coding",
+        "open-source"
+      ],
+      "discussionTopics": [
+        "pricing-quota"
+      ],
+      "tags": [
+        "Cline",
+        "AI 编程实战",
+        "开源项目",
+        "价格",
+        "开源",
+        "综合新闻"
+      ],
+      "tools": [
+        "cline"
+      ],
+      "models": [],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 62,
+      "popularityScore": null
+    },
+    {
+      "id": "oschina_2d4ee46344dc74",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "Meta 正在用最原始的方式追赶 AI 训练数据",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504369/meta-is-ripping-books-apart-to-scan-them",
+      "summary": "一台裁纸刀，一把扫描仪，一本书。Meta 正在用最原始的方式追赶 AI 训练数据。 这个细节来自 11 月提交的法庭文件，属于 2023 年 7 月喜剧演员 Sarah Silverman 等人起诉 Meta 案的案卷。作者们指控 Meta 未经许可复制书籍、用其内容训练模型且未向作者付费。原告方对 OpenAI 也提了类似的独立诉讼。 时间线得捋清楚，因...",
+      "publishedAt": "2026-12-17T06:59:27.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.736Z",
+      "updatedAt": "2026-12-19T05:06:42.736Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "open-source"
+      ],
+      "discussionTopics": [],
+      "tags": [
+        "GPT",
+        "开源项目",
+        "开源",
+        "综合新闻"
+      ],
+      "tools": [],
+      "models": [
+        "gpt"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 23,
+      "popularityScore": null
+    },
+    {
+      "id": "eleduck_dDfp58",
+      "sourceId": "eleduck",
+      "sourceName": "电鸭社区",
+      "sourceType": "community",
+      "title": "做AI Agent时，如何处理大模型响应期间的业务状态变化？",
+      "author": "乔木王",
+      "originalUrl": "https://eleduck.com/posts/dDfp58",
+      "summary": "最近用Go自研了一套Agent框架，并基于它开发了一款AI狼人杀游戏。 在开发过程中，遇到一个比较有意思的工程问题。 假设一局游戏中，3号AI正在思考应该投票给谁。 调用大模型需要几秒甚至十几秒，而在等待模型返回期间，游戏可能已经发生了变化： 投票时间结束了。 游戏进入了下一个阶段。 当前对局已经提前结束。 用户重新开始了一局游戏。 这时候，大模型终于返回了一个看似完全正确的决策，但它所依据的业务",
+      "publishedAt": "2026-12-17T04:39:59.447Z",
+      "fetchedAt": "2026-12-19T05:06:43.610Z",
+      "updatedAt": "2026-12-19T05:06:43.610Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "ai-agent",
+        "backend"
+      ],
+      "discussionTopics": [
+        "updates"
+      ],
+      "tags": [
+        "AI Agent",
+        "后端开发",
+        "问题",
+        "AI"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 0,
+      "replies": 5,
+      "views": 49,
+      "relevanceScore": 54,
+      "popularityScore": 51
+    },
+    {
+      "id": "oschina_c18ed1832d3a5b",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "微信拒绝与 OpenAI Skydive 共存，若观测到就强制退出登录",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504363",
+      "summary": "ChatGPT 新功能 Skydive 上线两天，撞上了第一个硬钉子：微信。 12 月 14 日 OpenAI 发布 Skydive，Mac 版 ChatGPT 的新交互界面，通过语音或文字指令让 AI 直接操作电脑桌面，支持点击、打字、跨应用切换，官方称响应速度最高达旧版的 26 倍。 两天后社交平台上陆续有人反馈：让 Skydive 操作电脑时，微信会被强制退出账...",
+      "publishedAt": "2026-12-17T03:35:37.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.736Z",
+      "updatedAt": "2026-12-19T05:06:42.736Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "open-source"
+      ],
+      "discussionTopics": [
+        "indie-revenue",
+        "updates"
+      ],
+      "tags": [
+        "GPT",
+        "开源项目",
+        "开源",
+        "综合新闻"
+      ],
+      "tools": [],
+      "models": [
+        "gpt"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 47,
+      "popularityScore": null
+    },
+    {
+      "id": "sspai_1af78839378a33",
+      "sourceId": "sspai",
+      "sourceName": "少数派",
+      "sourceType": "community",
+      "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+      "author": "少数派编辑部",
+      "originalUrl": "https://sspai.com/post/120876",
+      "summary": "字节跳动发布新款模型、微软推出多款小型 AI 模型等。 查看全文",
+      "publishedAt": "2026-12-17T00:40:09.000Z",
+      "fetchedAt": "2026-12-19T05:06:46.332Z",
+      "updatedAt": "2026-12-19T05:06:46.332Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [
+        "updates"
+      ],
+      "tags": [
+        "Gemini",
+        "效率工具"
+      ],
+      "tools": [],
+      "models": [
+        "gemini"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 32,
+      "popularityScore": null
+    },
+    {
+      "id": "oschina_4734044eda71ee",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "Verre 0.7.3 发布，新增原生会话管理、GPU 语音识别与弱网远程压缩分页",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504356",
+      "summary": "开源 AI 编程命令行客户端 Verre 已发布 0.7.3（涵盖 0.6.8 至 0.7.3 多轮更新）。Verre 基于 Rust 和系统原生 WebView（Tauri 2），主程序约 14 MB，无需 Electron 或 Node 运行时，可在同一窗口使用本机已安装并登录的 Claude Code、Codex 及 20 种内置 ACP 编程代理，也支持自定义 ACP 工具。Verre 不注入系统提示词或..…",
+      "publishedAt": "2026-12-16T13:40:46.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.736Z",
+      "updatedAt": "2026-12-19T05:06:42.736Z",
+      "category": "ai-tools",
+      "practiceCategories": [
+        "ai-coding",
+        "open-source",
+        "backend"
+      ],
+      "discussionTopics": [
+        "updates"
+      ],
+      "tags": [
+        "Claude Code",
+        "Codex",
+        "Claude",
+        "AI 编程实战",
+        "开源项目",
+        "更新"
+      ],
+      "tools": [
+        "claude-code",
+        "codex"
+      ],
+      "models": [
+        "claude"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 76,
+      "popularityScore": null
+    },
+    {
+      "id": "oschina_de27e1e78e3415",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "别盲目信任你的 Agent，它会不经意“泄露”大模型 API key",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504345",
+      "summary": "损失是 40 美元。代价是作者从此不再信任任何「在本地跑 Agent 很方便」的说法。 博客作者 Andrei Sviridov 在 11 月 18 日写了这篇记录。开头是某天醒来收到 OpenAI 的异常活动提醒，登录后台一看，账户超出了限额，欠了 40 美元。他原本只在 100 美元的档位，而且只跑几个小项目，所以损失不大——这笔钱正好够让他意识...",
+      "publishedAt": "2026-12-16T08:28:02.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.736Z",
+      "updatedAt": "2026-12-19T05:06:42.736Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "web-dev",
+        "ai-agent",
+        "open-source"
+      ],
+      "discussionTopics": [
+        "pricing-quota"
+      ],
+      "tags": [
+        "GPT",
+        "网站开发",
+        "AI Agent",
+        "限额",
+        "开源",
+        "综合新闻"
+      ],
+      "tools": [],
+      "models": [
+        "gpt",
+        "other-models"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 59,
+      "popularityScore": null
+    },
+    {
+      "id": "oschina_f7fbb6f1a631c5",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "开源版23.0发布，禅道正式迈向“智能研发工厂”，AI对话和智能体支持编码，工时和需求规模增加按人天记录，表单支持自动保存，看板样式升级",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504324",
+      "summary": "大家好，禅道开源版23.0正式发布！本次发布，禅道将AI深度融入研发全流程，正式从研发管理软件升级为智能研发工厂——让AI进入项目每一个环节，让研发更高效，让交付更从容。 在智能研发工厂中，需求阶段即可由AI智能识别需求规模，自动拆解需求、辅助需求评审并完成价值评估，让需求进入研发前更清晰、更可控；研发阶段...",
+      "publishedAt": "2026-12-16T05:27:13.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.736Z",
+      "updatedAt": "2026-12-19T05:06:42.736Z",
+      "category": "ai-agent",
+      "practiceCategories": [
+        "ai-agent",
+        "open-source"
+      ],
+      "discussionTopics": [
+        "updates"
+      ],
+      "tags": [
+        "AI Agent",
+        "开源项目",
+        "更新",
+        "开源",
+        "软件更新新闻"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 22,
+      "popularityScore": null
+    },
+    {
+      "id": "oschina_79751e7d77a9af",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "财报CT 发布 Python 零依赖 SDK 与远程免 Key MCP 服务：支持 5,580+ 家 A 股法定财报硬红线核查",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504322",
+      "summary": "财报CT（CaibaoCT）是一套面向 A 股上市公司公开财务报告的分析与核查工具。近日，财报CT 发布了 9.0.0 版本，提供基于 Python 标准库的 SDK 和远程 MCP 服务，支持财务风险筛查、同业指标对比及现金流分析等功能。 本次发布的核心亮点包括： 1. 纯 Python 标准库零依赖负向滤网：pip install caibaoct 不引入任何第三方...",
+      "publishedAt": "2026-12-16T04:18:01.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.736Z",
+      "updatedAt": "2026-12-19T05:06:42.736Z",
+      "category": "ai-agent",
+      "practiceCategories": [
+        "mcp",
+        "open-source",
+        "python"
+      ],
+      "discussionTopics": [
+        "tool-comparison",
+        "updates"
+      ],
+      "tags": [
+        "MCP",
+        "开源项目",
+        "对比",
+        "更新",
+        "开源",
+        "软件更新新闻"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 32,
+      "popularityScore": null
+    },
+    {
+      "id": "eleduck_b2fAoW",
+      "sourceId": "eleduck",
+      "sourceName": "电鸭社区",
+      "sourceType": "community",
+      "title": "AI测评编辑｜视频/Agent工具类 远程办公",
+      "author": "公众号Vposy Agent",
+      "originalUrl": "https://eleduck.com/posts/b2fAoW",
+      "summary": "工作内容（仅商单） 实测两类AI工具，真实上手操作，AI仅辅助，禁止纯AI成稿： 1. AI视频工具：例如LibTV新功能，产出1分钟内短视频+公众号测评软文 ​ 2. Agent类工具：测试豆包工作、千问Qoder等网页/App生成智能体，输出功能测评推文 公众号写作风格参考：vposy agent、pyke ai 按客户bf需求撰稿，从痛点场景切入，拒绝说明书文案，配合合理修改；甲方提供付费测",
+      "publishedAt": "2026-12-15T19:48:07.540Z",
+      "fetchedAt": "2026-12-19T05:06:43.610Z",
+      "updatedAt": "2026-12-19T05:06:43.610Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "web-dev",
+        "ai-agent"
+      ],
+      "discussionTopics": [
+        "tool-comparison",
+        "beginner"
+      ],
+      "tags": [
+        "豆包",
+        "网站开发",
+        "AI Agent",
+        "测评",
+        "实测",
+        "上手"
+      ],
+      "tools": [],
+      "models": [
+        "doubao"
+      ],
+      "likes": 0,
+      "replies": 21,
+      "views": 954,
+      "relevanceScore": 44,
+      "popularityScore": 76
+    },
+    {
+      "id": "eleduck_oQfRm4",
+      "sourceId": "eleduck",
+      "sourceName": "电鸭社区",
+      "sourceType": "community",
+      "title": "AI 工程师",
+      "author": "Ulin",
+      "originalUrl": "https://eleduck.com/posts/oQfRm4",
+      "summary": "我们是一家面向全球，解决出海营销问题的AI应用公司，如果你也对前沿AI产品感兴趣，欢迎加入我们，用好的产品，改变世界。 Tips：我们目前实行了全员远程办公制度，你可以base在全球任何地方 AI 全栈工程师-远程 岗位职责 负责公司 AI 产品的全栈研发，包括后端接口、前端页面、模型推理服务等整体架构的设计与实现。 基于 LLM（如 OpenAI / Claude / Gemini /",
+      "publishedAt": "2026-12-15T14:42:51.943Z",
+      "fetchedAt": "2026-12-19T05:06:43.610Z",
+      "updatedAt": "2026-12-19T05:06:43.610Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "saas",
+        "frontend",
+        "backend"
+      ],
+      "discussionTopics": [
+        "pitfalls",
+        "indie-revenue"
+      ],
+      "tags": [
+        "GPT",
+        "Claude",
+        "Gemini",
+        "SaaS 产品",
+        "前端开发",
+        "问题"
+      ],
+      "tools": [],
+      "models": [
+        "gpt",
+        "claude",
+        "gemini",
+        "other-models"
+      ],
+      "likes": 2,
+      "replies": 24,
+      "views": 952,
+      "relevanceScore": 66,
+      "popularityScore": 76
+    },
+    {
+      "id": "eleduck_4lfRyK",
+      "sourceId": "eleduck",
+      "sourceName": "电鸭社区",
+      "sourceType": "community",
+      "title": "最近把十几个 AI Agent 跑进真实业务后，总结了 4 个最容易翻车的工程坑",
+      "author": "AImax",
+      "originalUrl": "https://eleduck.com/posts/4lfRyK",
+      "summary": "最近大半年一直在折腾把 AI Agent 和自动化工作流真正用到日常业务里，前后搭了十几个不同场景的小系统和业务工作台。 过程中最大的体感是，挑哪个模型反而很少是卡点，真正把项目拖垮的，基本都是很朴素的工程问题。顺手把踩得最痛的 4 个坑记一下，给也在做类似东西的朋友参考。 第一个坑，把所有步骤塞进一个大 Prompt 里赌运气。 刚开始图省事，喜欢让模型一口气做完信息提取、规则判断、格式整理和最",
+      "publishedAt": "2026-12-15T12:36:18.430Z",
+      "fetchedAt": "2026-12-19T05:06:43.610Z",
+      "updatedAt": "2026-12-19T05:06:43.610Z",
+      "category": "ai-agent",
+      "practiceCategories": [
+        "ai-agent",
+        "automation"
+      ],
+      "discussionTopics": [
+        "pitfalls"
+      ],
+      "tags": [
+        "AI Agent",
+        "AI 自动化",
+        "问题",
+        "职场&职业"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": 1,
+      "replies": 6,
+      "views": 139,
+      "relevanceScore": 43,
+      "popularityScore": 54
+    },
+    {
+      "id": "oschina_0a9c121bf200db",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "OpenAI 推出 Skydive：用语音实时操控电脑、反应速度比之前快 17 倍",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504313/openai-skydive",
+      "summary": "OpenAI 宣布推出名为 Skydive 的全新 AI 交互助手，用户只需通过语音发出指令，就能让 ChatGPT 代替自己实时操作电脑。 先简单介绍一下 Skydive，它是 OpenAI 为 Mac 版 ChatGPT 桌面应用新增的功能，不是独立软件。你对着它说话或者打字，它就去操作你的电脑——移动鼠标、点按钮、敲键盘、在应用之间来回切换。整个过程...",
+      "publishedAt": "2026-12-15T09:44:20.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.736Z",
+      "updatedAt": "2026-12-19T05:06:42.736Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "open-source"
+      ],
+      "discussionTopics": [],
+      "tags": [
+        "GPT",
+        "开源项目",
+        "开源",
+        "综合新闻"
+      ],
+      "tools": [],
+      "models": [
+        "gpt"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 41,
+      "popularityScore": null
+    },
+    {
+      "id": "oschina_869eee1df8ca91",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "国行“Apple 智能”正式上线",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504304/apple-intelligence-available-to-users-in-china",
+      "summary": "12 月 15 日，随着 iOS 27.3、iPadOS 27.3 和 macOS Golden Gate 27.3 的更新，苹果推出了首批旨在进一步提升中国用户 iPhone、iPad 和 Mac 体验的 Apple 智能功能。 Apple 智能由 Apple 构建的生成式模型驱动。Apple 与阿里巴巴达成合作，在部分 Apple 智能体验中加入对千问的支持，让中国用户能直接在 Siri、写作工具以...",
+      "publishedAt": "2026-12-15T03:55:33.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.736Z",
+      "updatedAt": "2026-12-19T05:06:42.736Z",
+      "category": "ai-agent",
+      "practiceCategories": [
+        "app-dev",
+        "ai-agent",
+        "open-source"
+      ],
+      "discussionTopics": [
+        "indie-revenue",
+        "beginner",
+        "updates"
+      ],
+      "tags": [
+        "App 开发",
+        "AI Agent",
+        "体验",
+        "更新",
+        "开源",
+        "综合新闻"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 23,
+      "popularityScore": null
+    },
+    {
+      "id": "oschina_eeee616b8a5a2a",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "「豆包手机」系统级智能体服务已下线",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504303",
+      "summary": "12 月 14 日晚 22 点，豆包手机助手下线了系统级智能体服务。涉及努比亚 M153 和 NaviX Ultra 两款机型。两款机上的豆包 App 和语音助手还能正常用，下线的只是「替用户操作手机」那部分。 这件事的标志性在于，被下线的是产品最大的卖点。 2025 年 12 月 1 日，字节跳动发布豆包手机助手技术预览版，和中兴合作推出工程...",
+      "publishedAt": "2026-12-15T03:30:48.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.736Z",
+      "updatedAt": "2026-12-19T05:06:42.736Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "ai-agent",
+        "open-source"
+      ],
+      "discussionTopics": [
+        "indie-revenue",
+        "updates"
+      ],
+      "tags": [
+        "豆包",
+        "AI Agent",
+        "开源项目",
+        "开源",
+        "综合新闻"
+      ],
+      "tools": [],
+      "models": [
+        "doubao"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 50,
+      "popularityScore": null
+    },
+    {
+      "id": "oschina_ea87761bca0ebb",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "DeepSeek V4.1-Flash-1214 发布，强化模型执行长程复杂任务的 CUA 能力",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504301/deepseek-v4-1-flash-1214",
+      "summary": "DeepSeek V4.1 Flash 昨晚更新到了 1214 版本（版本号里的 1214 是日期，上一次更新是 1017）。官方网页端、APP 和 API 已经同步换成新模型，调用方式不用改。 根据官方公告，V4.1-Flash-1214 增强了 CUA 能力，也就是 Computer Use Agent。模型可以通过 Agent 框架，在后台使用电脑、读取屏幕信息、完成一系列操作，替用...",
+      "publishedAt": "2026-12-15T02:34:03.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.736Z",
+      "updatedAt": "2026-12-19T05:06:42.736Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "web-dev",
+        "ai-agent",
+        "open-source"
+      ],
+      "discussionTopics": [
+        "updates"
+      ],
+      "tags": [
+        "DeepSeek",
+        "网站开发",
+        "AI Agent",
+        "更新",
+        "开源",
+        "综合新闻"
+      ],
+      "tools": [],
+      "models": [
+        "deepseek"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 36,
+      "popularityScore": null
+    },
+    {
+      "id": "segmentfault_1e12c0e11b9129",
+      "sourceId": "segmentfault",
+      "sourceName": "思否 SegmentFault",
+      "sourceType": "community",
+      "title": "SGLang 两次都命中 256 个 token，如何区分预填计算差异和缓存恢复误差？",
+      "author": "面冷心慈的登山鞋",
+      "originalUrl": "https://segmentfault.com/q/1010000048463311",
+      "summary": "我在 8 张 RTX 6000D 上用 SGLang 0.5.23 跑 GLM-5.3-Flash，做过 SM120 适配。长回答偶尔会出现重复生成，想先用短的合成输入排查前缀复用。 如果两次缓存命中的长度一样，后缀相同位置的下一词概率却不同，怎么区分是预填形状改变带来的数值差异，还是状态保存、恢复的问题？ 关过投机解码，还是遇到过长回答反复生成。现在打算做下面这个对照。 取同一段 token 序列，分别用前 256…",
+      "publishedAt": "2026-12-14T14:59:11.000Z",
+      "fetchedAt": "2026-12-19T05:06:34.059Z",
+      "updatedAt": "2026-12-19T05:06:34.059Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [
+        "pricing-quota"
+      ],
+      "tags": [
+        "GLM",
+        "问题",
+        "问答",
+        "llm",
+        "人工智能"
+      ],
+      "tools": [],
+      "models": [
+        "glm",
+        "other-models"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 50,
+      "popularityScore": null
+    },
+    {
+      "id": "oschina_08a0f583a7af6f",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "Casvisor 开源堡垒机新增 AI 智能体支持：Claude Code、Codex 经 MCP 操作服务器、数据库和 Kubernetes",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504295",
+      "summary": "Casvisor 是一个以 Apache-2.0 协议开源的堡垒机，使用 Go 编写，支持在网页中访问 SSH、RDP、VNC、Telnet、数据库和 Kubernetes，提供命令规则、会话录像、系统账号托管、访问申请等功能。 近日 Casvisor 新增了面向 AI 智能体的 MCP 服务，Claude Code、Codex 等智能体可以经 Casvisor 操作服务器、数据库和 Kubernet...",
+      "publishedAt": "2026-12-14T14:45:36.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.736Z",
+      "updatedAt": "2026-12-19T05:06:42.736Z",
+      "category": "ai-tools",
+      "practiceCategories": [
+        "ai-coding",
+        "web-dev",
+        "ai-agent",
+        "mcp",
+        "open-source",
+        "backend"
+      ],
+      "discussionTopics": [
+        "updates"
+      ],
+      "tags": [
+        "Claude Code",
+        "Codex",
+        "Claude",
+        "AI 编程实战",
+        "网站开发",
+        "更新"
+      ],
+      "tools": [
+        "claude-code",
+        "codex"
+      ],
+      "models": [
+        "claude"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 94,
+      "popularityScore": null
+    },
+    {
+      "id": "oschina_206b9513a1840f",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "SmartCall v2.1.1发布 智能IVR升级，AI通话支持流程编排与按键收号",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504294",
+      "summary": "📖 项目简介 SmartCall 是一套基于 AI 大模型 + Asterisk 通信引擎 + 实时音频链路构建的新一代开源 AI 语音通话框架。 通话音频经 Asterisk AudioSocket 直达独立 Python Agent，完成 ASR → LLM → TTS 的全双工对话，Java 侧专注呼叫控制、会话编排与业务集成，同时支持端到端实时语音模型。 引入依赖、声明一个 Be...",
+      "publishedAt": "2026-12-14T12:46:57.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.736Z",
+      "updatedAt": "2026-12-19T05:06:42.736Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "ai-agent",
+        "open-source",
+        "backend",
+        "python"
+      ],
+      "discussionTopics": [
+        "updates"
+      ],
+      "tags": [
+        "AI Agent",
+        "开源项目",
+        "更新",
+        "开源",
+        "软件更新新闻"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 42,
+      "popularityScore": null
+    },
+    {
+      "id": "oschina_dddf001efa54a8",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "phimint：Rust 写的终端 AI 编程 agent — v0.17.0 发布：没装 Python 也能跑代码、工具面按场景选、上下文轮转自动化",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504286",
+      "summary": "phimint v0.17.0 已发布（2026-12-13）。phimint 是一个用 Rust 写的终端 AI 编程 agent：一条命令装上，配好 API key，就能在终端里把需求变成跑通的代码。这一版把「装好就能用」这件事往前推了一步——机器上没有 Python 3，代码照样能跑；工具菜单按你要干的活来选；上下文轮转交给 handoff 接管。 没装 Python 3，c...",
+      "publishedAt": "2026-12-14T06:47:08.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.736Z",
+      "updatedAt": "2026-12-19T05:06:42.736Z",
+      "category": "ai-agent",
+      "practiceCategories": [
+        "ai-coding",
+        "ai-agent",
+        "automation",
+        "open-source",
+        "backend",
+        "python"
+      ],
+      "discussionTopics": [
+        "tool-comparison",
+        "updates"
+      ],
+      "tags": [
+        "AI 编程实战",
+        "AI Agent",
+        "更新",
+        "开源",
+        "软件更新新闻"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 34,
+      "popularityScore": null
+    },
+    {
+      "id": "oschina_aef1fff9b96335",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "Kimi 将推出首款“Flash”级别模型，支持使用国产芯片进行推理",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504285",
+      "summary": "月之暗面 Kimi 最近要发布一款 Flash 模型，已有体验版。多个独立信源的说法是：这款模型能用国产芯片推理。 这条消息的分量，得放在 Kimi 一贯的路数里看。去年底，创始人杨植麟在内部信里说，公司要更激进地扩充显卡规模，加快研发 K3，追求智能上限，目前不追求绝对用户量。K3 发布时是全球参数最多的开源模型，接近同...",
+      "publishedAt": "2026-12-14T06:37:58.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.736Z",
+      "updatedAt": "2026-12-19T05:06:42.736Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "open-source"
+      ],
+      "discussionTopics": [
+        "beginner",
+        "updates"
+      ],
+      "tags": [
+        "Kimi",
+        "开源项目",
+        "体验",
+        "开源",
+        "综合新闻"
+      ],
+      "tools": [],
+      "models": [
+        "kimi",
+        "other-models"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 50,
+      "popularityScore": null
+    },
+    {
+      "id": "oschina_9b76e335c6a556",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "虚幻引擎 5.9 发布，将 AI Agent 接进编辑器的工具层",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504284/unreal-engine-5-9-is-now-available",
+      "summary": "Epic 在 12 月 10 日发布了虚幻引擎 5.9。官方给这一版的定位很明确：把更多工作流搬进编辑器内部。 最值得注意的是 AI 相关的部分。它不是加了一个聊天窗口，而是把智能体接进了编辑器的工具层。Unreal MCP 是实验性功能，但这一版里它随编辑器自动启动，重启后智能体会话还能保持连接。智能体能查看视口截图、渲染场景...",
+      "publishedAt": "2026-12-14T06:20:01.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.736Z",
+      "updatedAt": "2026-12-19T05:06:42.736Z",
+      "category": "ai-agent",
+      "practiceCategories": [
+        "ai-agent",
+        "mcp",
+        "automation",
+        "open-source"
+      ],
+      "discussionTopics": [
+        "updates"
+      ],
+      "tags": [
+        "AI Agent",
+        "MCP",
+        "开源",
+        "综合新闻"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 42,
+      "popularityScore": null
+    },
+    {
+      "id": "oschina_e0061191090ce5",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "Termexo 0.22.0 发布，新增无界面服务和远程安装编程助手功能",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504278",
+      "summary": "Termexo 是一款采用 MIT 许可证的开源终端工作台，可在同一工作区管理 Codex CLI、Claude Code 等编程助手。0.22.0 新增独立的 termexo-server，服务器无需安装图形桌面即可运行，用户可用浏览器连接工作区。 服务端支持局域网 HTTPS 直连、自建中继和只读访问。关闭浏览器后，终端继续在服务账号下运行。Linux x64 和 ...",
+      "publishedAt": "2026-12-14T02:47:46.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.736Z",
+      "updatedAt": "2026-12-19T05:06:42.736Z",
+      "category": "ai-tools",
+      "practiceCategories": [
+        "ai-coding",
+        "open-source",
+        "frontend"
+      ],
+      "discussionTopics": [
+        "updates"
+      ],
+      "tags": [
+        "Claude Code",
+        "Codex",
+        "Claude",
+        "AI 编程实战",
+        "开源项目",
+        "更新"
+      ],
+      "tools": [
+        "claude-code",
+        "codex"
+      ],
+      "models": [
+        "claude"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 76,
+      "popularityScore": null
+    },
+    {
+      "id": "oschina_a84f76e789867f",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "OpenAI 发布全新旗舰模型 GPT‑6.3 Astra，支持原生理解音视频",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504277/openai-gpt-6-3-astra",
+      "summary": "12 月 11 日，OpenAI 发布新一代旗舰模型 GPT‑6.3 Astra，首次引入原生音视频感知能力和可连续工作 24 小时的持续模式，据称该模型比以往更聪明、更快速，也更善于协作，在编程、视觉设计和专业工作方面树立了新的能力边界，官方给它的定义是「用来处理你最困难工作的新旗舰模型」。 GPT‑6.3 Astra 在编程、视觉设计和...",
+      "publishedAt": "2026-12-14T02:42:57.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.736Z",
+      "updatedAt": "2026-12-19T05:06:42.736Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "open-source"
+      ],
+      "discussionTopics": [
+        "updates"
+      ],
+      "tags": [
+        "GPT",
+        "开源项目",
+        "开源",
+        "综合新闻"
+      ],
+      "tools": [],
+      "models": [
+        "gpt"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 32,
+      "popularityScore": null
+    },
+    {
+      "id": "oschina_6e1282a86df679",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "XXL-AI v2.0.0 发布｜AI应用开发平台（新Bot助理、知识库强化、会话模型重构）",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504264",
+      "summary": "Release Notes 【本地版（Desk 桌面端）】 1、【新增】Bot助理： 定位：一个拥有独立身份与长期记忆、能在授权边界内自主发起并持续推进任务、并对目标拆分与结果验收负责的常驻型个人助理实体。 对比：Agent 是能力，Session 是一次会话，Schedule 是触发时机，Bot 是承载身份与记忆、长期负责的主体。能力在会话中被使...",
+      "publishedAt": "2026-12-13T16:44:52.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.736Z",
+      "updatedAt": "2026-12-19T05:06:42.736Z",
+      "category": "ai-agent",
+      "practiceCategories": [
+        "ai-agent",
+        "rag",
+        "open-source"
+      ],
+      "discussionTopics": [
+        "tool-comparison",
+        "updates"
+      ],
+      "tags": [
+        "AI Agent",
+        "RAG",
+        "对比",
+        "更新",
+        "开源",
+        "软件更新新闻"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 26,
+      "popularityScore": null
+    },
+    {
+      "id": "oschina_89c4a5d5e010b0",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "covo-agent 1.1.1 发布：完善 ACP/MCP 集成，加固运行安全与终端体验",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504262",
+      "summary": "covo-agent 是一个运行在终端里的通用型 AI Agent，提供 general、code、cyber 三种工作模式，覆盖日常知识工作、软件开发、安全侦察与验证等场景。它带有交互式 TUI、工具调用、持久上下文和技能系统，并支持 MCP、ACP、LSP 等扩展集成，以 AGPL-3.0 协议开源。 1.1.1 版本现已发布。这次更新以稳定性和边界加固为主：一...",
+      "publishedAt": "2026-12-13T13:38:44.000Z",
+      "fetchedAt": "2026-12-19T05:06:42.736Z",
+      "updatedAt": "2026-12-19T05:06:42.736Z",
+      "category": "ai-agent",
+      "practiceCategories": [
+        "ai-agent",
+        "mcp",
+        "open-source"
+      ],
+      "discussionTopics": [
+        "beginner",
+        "updates"
+      ],
+      "tags": [
+        "AI Agent",
+        "MCP",
+        "体验",
+        "更新",
+        "开源",
+        "软件更新新闻"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 35,
+      "popularityScore": null
+    },
+    {
+      "id": "eleduck_XNfOvp",
+      "sourceId": "eleduck",
+      "sourceName": "电鸭社区",
+      "sourceType": "community",
+      "title": "AI / data engineer - 初创团队MCP数据产品 - 远程或混合办公（可签订香港合同）",
+      "author": "Alan",
+      "originalUrl": "https://eleduck.com/posts/XNfOvp",
+      "summary": "AI 全栈工程师（Full-Stack Engineer） 香港 AI 创业公司｜可远程｜接受优秀的不同资历候选人 关于我们 一家总部位于香港的 AI Native 创业公司，致力于利用 AI 重新定义股票投资研究。 我们的产品服务于对冲基金、专业投资者及高阶个人投资者（Prosumer Investors），包括 AI Agent 驱动的投资研究平台，以及 MCP / API 数据与工具服务，主",
+      "publishedAt": "2026-12-12T04:28:07.532Z",
+      "fetchedAt": "2026-12-19T05:06:43.610Z",
+      "updatedAt": "2026-12-19T05:06:43.610Z",
+      "category": "ai-agent",
+      "practiceCategories": [
+        "saas",
+        "ai-agent",
+        "mcp"
+      ],
+      "discussionTopics": [
+        "indie-revenue"
+      ],
+      "tags": [
+        "SaaS 产品",
+        "AI Agent",
+        "社区帖子招聘",
+        "混合办公",
+        "企业直招",
+        "AI工程师"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": 4,
+      "replies": 24,
+      "views": 1076,
+      "relevanceScore": 39,
+      "popularityScore": 64
+    },
+    {
+      "id": "eleduck_z1fBbG",
+      "sourceId": "eleduck",
+      "sourceName": "电鸭社区",
+      "sourceType": "community",
+      "title": "【全职远程】20 - 35K / 高级 AI Agent 工程师（Senior AI Agent Engineer）",
+      "author": "131****0171",
+      "originalUrl": "https://eleduck.com/posts/z1fBbG",
+      "summary": "公司简介 Spira.ai 是一家专注于 AI Agent 和内容自动化领域的全球化 AI 科技公司，致力于打造新一代 Autonomous AI Influencers。 我们希望通过 AI Agent 技术，让 AI 不仅能够理解和生成内容，还能够自主完成任务、调用工具、理解用户需求，并持续执行复杂的业务工作流。 目前，Spira 已经构建了涵盖 AI 内容生成、多模态模型、智能 Agent、",
+      "publishedAt": "2026-12-08T09:47:22.463Z",
+      "fetchedAt": "2026-12-19T05:06:43.610Z",
+      "updatedAt": "2026-12-19T05:06:43.610Z",
+      "category": "ai-agent",
+      "practiceCategories": [
+        "ai-agent",
+        "automation"
+      ],
+      "discussionTopics": [],
+      "tags": [
+        "AI Agent",
+        "AI 自动化",
+        "简历智能匹配",
+        "企业直招",
+        "海外",
+        "AI工程师"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": 0,
+      "replies": 9,
+      "views": 1016,
+      "relevanceScore": 30,
+      "popularityScore": 50
+    },
+    {
+      "id": "eleduck_kRfZ2n",
+      "sourceId": "eleduck",
+      "sourceName": "电鸭社区",
+      "sourceType": "community",
+      "title": "AI全栈工程师（web3钱包方向）",
+      "author": "183****9890",
+      "originalUrl": "https://eleduck.com/posts/kRfZ2n",
+      "summary": "岗位要求： 一、5年以上全栈开发经验，有完整的 APP 客户端开发经验（React Native / Flutter / Swift / Kotlin 至少熟悉一项） 二、熟练掌握主流前端框架（React / Vue / Next.js）及后端技术栈（Node.js / Python / Go 任一） 三、熟悉 AI 应用开发，有实际项目经验，包括但不限于： 1.LLM API 集成与应用开发（O",
+      "publishedAt": "2026-12-07T03:22:32.785Z",
+      "fetchedAt": "2026-12-19T05:06:43.610Z",
+      "updatedAt": "2026-12-19T05:06:43.610Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "app-dev",
+        "frontend",
+        "backend",
+        "python",
+        "javascript",
+        "react",
+        "vue",
+        "nextjs"
+      ],
+      "discussionTopics": [],
+      "tags": [
+        "App 开发",
+        "前端开发",
+        "社区帖子招聘",
+        "企业直招",
+        "AI工程师",
+        "全职远程"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 0,
+      "replies": 37,
+      "views": 1078,
+      "relevanceScore": 41,
+      "popularityScore": 58
+    },
+    {
+      "id": "ruanyifeng_79cba8d6c3d498",
+      "sourceId": "ruanyifeng",
+      "sourceName": "阮一峰科技爱好者周刊",
+      "sourceType": "community",
+      "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+      "author": "阮一峰",
+      "originalUrl": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+      "summary": "这里记录每周值得分享的科技内容，周五发布。...",
+      "publishedAt": "2026-12-04T00:08:05.000Z",
+      "fetchedAt": "2026-12-19T05:06:46.618Z",
+      "updatedAt": "2026-12-19T05:06:46.618Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [
+        "updates"
+      ],
+      "tags": [
+        "Claude",
+        "分享",
+        "科技周刊",
+        "Weekly"
+      ],
+      "tools": [],
+      "models": [
+        "claude"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 36,
+      "popularityScore": null
+    },
+    {
+      "id": "segmentfault_782849b0ffe458",
+      "sourceId": "segmentfault",
+      "sourceName": "思否 SegmentFault",
+      "sourceType": "community",
+      "title": "编程新手想做软件，想入门，求教？",
+      "author": "被表白的板栗",
+      "originalUrl": "https://segmentfault.com/q/1010000048434755",
+      "summary": "大家好，本人是个编程新手，纯萌新。我想做一个基于AI的心理学的一站式集成推荐咨询师，陪护，陪伴，分析问题提供思路和医生的软件。我完全不知道该怎么写属于自己的数据库，所以想请教各位，教我一些入门的东西和方向，可以有偿，我主要想学习。谢谢各位了😭 我通过AI，用Smilte接通了Deepseek，我觉的还可以，也成功运行了，但是是AI写的我完全不知道啥意思 。。。",
+      "publishedAt": "2026-11-30T06:00:36.000Z",
+      "fetchedAt": "2026-12-19T05:06:34.059Z",
+      "updatedAt": "2026-12-19T05:06:34.059Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "backend",
+        "python"
+      ],
+      "discussionTopics": [
+        "beginner"
+      ],
+      "tags": [
+        "DeepSeek",
+        "后端开发",
+        "Python",
+        "推荐",
+        "问题",
+        "新手"
+      ],
+      "tools": [],
+      "models": [
+        "deepseek"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 41,
+      "popularityScore": null
+    }
+  ]
+}

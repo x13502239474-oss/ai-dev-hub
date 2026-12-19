@@ -1,0 +1,190 @@
+{
+  "updatedAt": "2026-12-19T05:06:58.849Z",
+  "tools": [
+    {
+      "id": "antigravity",
+      "name": "Google Antigravity",
+      "shortName": "Antigravity",
+      "website": "https://antigravity.google/",
+      "description": "Google 推出的智能体优先 AI 编程与开发平台，支持多代理协作、终端与浏览器自动化开发。",
+      "aliases": [
+        "antigravity",
+        "google antigravity",
+        "agy"
+      ],
+      "postCount": 0
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "shortName": "Claude Code",
+      "website": "https://docs.anthropic.com/en/docs/claude-code",
+      "description": "Anthropic 官方推出的终端 AI 编程代理工具，擅长大型代码库理解、重构与自主开发。",
+      "aliases": [
+        "claude code",
+        "claude-code",
+        "claudecode"
+      ],
+      "postCount": 4
+    },
+    {
+      "id": "codex",
+      "name": "OpenAI Codex",
+      "shortName": "Codex",
+      "website": "https://github.com/openai/codex",
+      "description": "OpenAI 推出的 AI 编程助手与开源命令行编程 Agent，支持沙盒代码执行与云端任务。",
+      "aliases": [
+        "openai codex",
+        "codex",
+        "codex cli"
+      ],
+      "postCount": 5
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "shortName": "Cursor",
+      "website": "https://www.cursor.com/",
+      "description": "主流 AI 原生代码编辑器，支持多文件编辑、Tab 预测补全与 Composer Agent 模式。",
+      "aliases": [
+        "cursor",
+        "cursor ide",
+        "cursor pro"
+      ],
+      "postCount": 0
+    },
+    {
+      "id": "windsurf",
+      "name": "Windsurf",
+      "shortName": "Windsurf",
+      "website": "https://windsurf.com/",
+      "description": "Codeium 推出的 AI Agent IDE，以 Cascade 多步上下文流式编程体验著称。",
+      "aliases": [
+        "windsurf",
+        "codeium windsurf"
+      ],
+      "postCount": 0
+    },
+    {
+      "id": "copilot",
+      "name": "GitHub Copilot",
+      "shortName": "Copilot",
+      "website": "https://github.com/features/copilot",
+      "description": "GitHub 与微软推出的 AI 编程助手，深度集成 VS Code、JetBrains 与 GitHub 工作流。",
+      "aliases": [
+        "github copilot",
+        "copilot"
+      ],
+      "postCount": 0
+    },
+    {
+      "id": "cline",
+      "name": "Cline",
+      "shortName": "Cline",
+      "website": "https://github.com/cline/cline",
+      "description": "开源 VS Code AI 编程代理插件，支持自定义多家大模型 API、MCP 工具与终端执行。",
+      "aliases": [
+        "cline",
+        "claude dev"
+      ],
+      "postCount": 1
+    },
+    {
+      "id": "roo-code",
+      "name": "Roo Code",
+      "shortName": "Roo Code",
+      "website": "https://github.com/RooCodeInc/Roo-Code",
+      "description": "基于 Cline 演进的开源多角色 AI 编程插件，支持自定义架构师/编码/调试模式。",
+      "aliases": [
+        "roo code",
+        "roo-code",
+        "roocode",
+        "roo cline"
+      ],
+      "postCount": 0
+    },
+    {
+      "id": "trae",
+      "name": "Trae",
+      "shortName": "Trae",
+      "website": "https://www.trae.ai/",
+      "description": "字节跳动推出的 AI 原生 IDE，面向中文与全球开发者提供 Builder 模式与多模型支持。",
+      "aliases": [
+        "trae",
+        "trae ide",
+        "trae cn"
+      ],
+      "postCount": 0
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "shortName": "OpenCode",
+      "website": "https://github.com/anomalyco/opencode",
+      "description": "开源终端 AI 编程代理，支持多模型提供商切换与高度可定制的命令行交互体验。",
+      "aliases": [
+        "opencode",
+        "open code"
+      ],
+      "postCount": 0
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI",
+      "shortName": "Gemini CLI",
+      "website": "https://github.com/google-gemini/gemini-cli",
+      "description": "Google 开源的终端 AI Agent 工具，提供大上下文代码分析、搜索与免费额度接入。",
+      "aliases": [
+        "gemini cli",
+        "gemini-cli"
+      ],
+      "postCount": 0
+    },
+    {
+      "id": "aider",
+      "name": "Aider",
+      "shortName": "Aider",
+      "website": "https://aider.chat/",
+      "description": "经典开源终端结对 AI 编程工具，深度集成 Git 提交与多模型基准评测。",
+      "aliases": [
+        "aider"
+      ],
+      "postCount": 0
+    },
+    {
+      "id": "continue",
+      "name": "Continue",
+      "shortName": "Continue",
+      "website": "https://www.continue.dev/",
+      "description": "开源 IDE AI 编程扩展，支持灵活连接本地 Ollama 与云端任意大模型 API。",
+      "aliases": [
+        "continue.dev",
+        "continue dev",
+        "continue插件"
+      ],
+      "postCount": 0
+    },
+    {
+      "id": "other-tools",
+      "name": "其他 AI 编程工具",
+      "shortName": "其他工具",
+      "website": "https://github.com/topics/ai-coding",
+      "description": "涵盖 Kiro、Augment、Bolt、v0、Lovable、通义灵码、MarsCode、CodeBuddy 等 AI 编程工具讨论。",
+      "aliases": [
+        "kiro",
+        "augment code",
+        "bolt.new",
+        "v0.dev",
+        "lovable",
+        "通义灵码",
+        "marscode",
+        "codebuddy",
+        "devin",
+        "openclaw",
+        "zed ai",
+        "tabnine"
+      ],
+      "postCount": 0
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "updatedAt": "2026-12-19T05:06:58.849Z",
+  "models": [
+    {
+      "id": "gpt",
+      "name": "GPT",
+      "description": "OpenAI GPT / o 系列模型（GPT-4o、GPT-4.1、GPT-5、o3、o4-mini 等）在代码生成、推理与 API 成本上的讨论。",
+      "aliases": [
+        "gpt-4",
+        "gpt-5",
+        "gpt4",
+        "gpt5",
+        "chatgpt",
+        "openai",
+        "o1",
+        "o3",
+        "o4-mini",
+        "gpt"
+      ],
+      "postCount": 9
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "description": "Anthropic Claude 系列模型（Sonnet、Opus、Haiku）在代码重构、长上下文与 Agent 能力上的真实口碑。",
+      "aliases": [
+        "claude",
+        "sonnet",
+        "opus",
+        "anthropic"
+      ],
+      "postCount": 6
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "description": "Google Gemini 系列模型在百万级上下文、前端视觉理解、代码生成与免费 API 额度方面的讨论。",
+      "aliases": [
+        "gemini",
+        "gemini 2.5",
+        "gemini 3",
+        "google ai studio"
+      ],
+      "postCount": 4
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "description": "DeepSeek 系列国产开源与推理模型（R1、V3、Coder）在编程性价比与本地部署上的实践分享。",
+      "aliases": [
+        "deepseek",
+        "深度求索",
+        "deepseek-r1",
+        "deepseek-v3"
+      ],
+      "postCount": 5
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen",
+      "description": "阿里通义千问与 Qwen-Coder 开源模型在中文理解、代码补全与本地量化运行方面的讨论。",
+      "aliases": [
+        "qwen",
+        "通义千问",
+        "qwen2.5",
+        "qwen3",
+        "qwen-coder"
+      ],
+      "postCount": 2
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi",
+      "description": "月之暗面 Kimi 及开源 K2 等模型在长文本代码分析、Agent 工具调用上的使用体验。",
+      "aliases": [
+        "kimi",
+        "moonshot",
+        "月之暗面",
+        "kimi k2"
+      ],
+      "postCount": 1
+    },
+    {
+      "id": "glm",
+      "name": "GLM",
+      "description": "智谱清言 GLM 系列模型在中文编程、Agent 与高性价比 API 套餐上的实测反馈。",
+      "aliases": [
+        "glm",
+        "智谱",
+        "chatglm",
+        "glm-4",
+        "glm-4.5",
+        "glm-5"
+      ],
+      "postCount": 1
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "description": "MiniMax 文本、多模态与编程模型在长上下文推理和 Agent 场景下的体验分享。",
+      "aliases": [
+        "minimax",
+        "海螺ai"
+      ],
+      "postCount": 1
+    },
+    {
+      "id": "doubao",
+      "name": "豆包",
+      "description": "字节跳动豆包大模型与火山引擎 API 在中文应用开发、成本与响应速度方面的讨论。",
+      "aliases": [
+        "豆包",
+        "doubao",
+        "火山方舟",
+        "扣子",
+        "coze"
+      ],
+      "postCount": 7
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "description": "xAI Grok 系列模型在代码推理、实时检索与订阅权益上的讨论。",
+      "aliases": [
+        "grok",
+        "xai"
+      ],
+      "postCount": 0
+    },
+    {
+      "id": "llama",
+      "name": "Llama",
+      "description": "Meta Llama 开源模型家族在私有化微调、Ollama 本地部署与端侧运行方面的实战。",
+      "aliases": [
+        "llama",
+        "llama 3",
+        "llama 4",
+        "ollama"
+      ],
+      "postCount": 0
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral",
+      "description": "Mistral 与 Codestral 开源代码模型在轻量部署与高速补全上的表现。",
+      "aliases": [
+        "mistral",
+        "codestral",
+        "devstral"
+      ],
+      "postCount": 0
+    },
+    {
+      "id": "other-models",
+      "name": "其他模型",
+      "description": "涵盖混元、文心、StepFun、星火、Yi、昇腾适配及其他开源与多模态模型讨论。",
+      "aliases": [
+        "混元",
+        "文心",
+        "stepfun",
+        "阶跃星辰",
+        "星火",
+        "yi-",
+        "大模型",
+        "llm",
+        "开源模型",
+        "本地部署",
+        "vllm"
+      ],
+      "postCount": 18
+    }
+  ]
+}

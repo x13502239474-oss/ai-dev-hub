@@ -1,0 +1,229 @@
+{
+  "tools": [
+    {
+      "id": "antigravity",
+      "name": "Google Antigravity",
+      "shortName": "Antigravity",
+      "website": "https://antigravity.google/",
+      "description": "Google 推出的智能体优先 AI 编程与开发平台，支持多代理协作、终端与浏览器自动化开发。",
+      "aliases": ["antigravity", "google antigravity", "agy"]
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "shortName": "Claude Code",
+      "website": "https://docs.anthropic.com/en/docs/claude-code",
+      "description": "Anthropic 官方推出的终端 AI 编程代理工具，擅长大型代码库理解、重构与自主开发。",
+      "aliases": ["claude code", "claude-code", "claudecode"]
+    },
+    {
+      "id": "codex",
+      "name": "OpenAI Codex",
+      "shortName": "Codex",
+      "website": "https://github.com/openai/codex",
+      "description": "OpenAI 推出的 AI 编程助手与开源命令行编程 Agent，支持沙盒代码执行与云端任务。",
+      "aliases": ["openai codex", "codex", "codex cli"]
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "shortName": "Cursor",
+      "website": "https://www.cursor.com/",
+      "description": "主流 AI 原生代码编辑器，支持多文件编辑、Tab 预测补全与 Composer Agent 模式。",
+      "aliases": ["cursor", "cursor ide", "cursor pro"]
+    },
+    {
+      "id": "windsurf",
+      "name": "Windsurf",
+      "shortName": "Windsurf",
+      "website": "https://windsurf.com/",
+      "description": "Codeium 推出的 AI Agent IDE，以 Cascade 多步上下文流式编程体验著称。",
+      "aliases": ["windsurf", "codeium windsurf"]
+    },
+    {
+      "id": "copilot",
+      "name": "GitHub Copilot",
+      "shortName": "Copilot",
+      "website": "https://github.com/features/copilot",
+      "description": "GitHub 与微软推出的 AI 编程助手，深度集成 VS Code、JetBrains 与 GitHub 工作流。",
+      "aliases": ["github copilot", "copilot"]
+    },
+    {
+      "id": "cline",
+      "name": "Cline",
+      "shortName": "Cline",
+      "website": "https://github.com/cline/cline",
+      "description": "开源 VS Code AI 编程代理插件，支持自定义多家大模型 API、MCP 工具与终端执行。",
+      "aliases": ["cline", "claude dev"]
+    },
+    {
+      "id": "roo-code",
+      "name": "Roo Code",
+      "shortName": "Roo Code",
+      "website": "https://github.com/RooCodeInc/Roo-Code",
+      "description": "基于 Cline 演进的开源多角色 AI 编程插件，支持自定义架构师/编码/调试模式。",
+      "aliases": ["roo code", "roo-code", "roocode", "roo cline"]
+    },
+    {
+      "id": "trae",
+      "name": "Trae",
+      "shortName": "Trae",
+      "website": "https://www.trae.ai/",
+      "description": "字节跳动推出的 AI 原生 IDE，面向中文与全球开发者提供 Builder 模式与多模型支持。",
+      "aliases": ["trae", "trae ide", "trae cn"]
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "shortName": "OpenCode",
+      "website": "https://github.com/anomalyco/opencode",
+      "description": "开源终端 AI 编程代理，支持多模型提供商切换与高度可定制的命令行交互体验。",
+      "aliases": ["opencode", "open code"]
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI",
+      "shortName": "Gemini CLI",
+      "website": "https://github.com/google-gemini/gemini-cli",
+      "description": "Google 开源的终端 AI Agent 工具，提供大上下文代码分析、搜索与免费额度接入。",
+      "aliases": ["gemini cli", "gemini-cli"]
+    },
+    {
+      "id": "aider",
+      "name": "Aider",
+      "shortName": "Aider",
+      "website": "https://aider.chat/",
+      "description": "经典开源终端结对 AI 编程工具，深度集成 Git 提交与多模型基准评测。",
+      "aliases": ["aider"]
+    },
+    {
+      "id": "continue",
+      "name": "Continue",
+      "shortName": "Continue",
+      "website": "https://www.continue.dev/",
+      "description": "开源 IDE AI 编程扩展，支持灵活连接本地 Ollama 与云端任意大模型 API。",
+      "aliases": ["continue.dev", "continue dev", "continue插件"]
+    },
+    {
+      "id": "other-tools",
+      "name": "其他 AI 编程工具",
+      "shortName": "其他工具",
+      "website": "https://github.com/topics/ai-coding",
+      "description": "涵盖 Kiro、Augment、Bolt、v0、Lovable、通义灵码、MarsCode、CodeBuddy 等 AI 编程工具讨论。",
+      "aliases": ["kiro", "augment code", "bolt.new", "v0.dev", "lovable", "通义灵码", "marscode", "codebuddy", "devin", "openclaw", "zed ai", "tabnine"]
+    }
+  ],
+  "models": [
+    {
+      "id": "gpt",
+      "name": "GPT",
+      "description": "OpenAI GPT / o 系列模型（GPT-4o、GPT-4.1、GPT-5、o3、o4-mini 等）在代码生成、推理与 API 成本上的讨论。",
+      "aliases": ["gpt-4", "gpt-5", "gpt4", "gpt5", "chatgpt", "openai", "o1", "o3", "o4-mini", "gpt"]
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "description": "Anthropic Claude 系列模型（Sonnet、Opus、Haiku）在代码重构、长上下文与 Agent 能力上的真实口碑。",
+      "aliases": ["claude", "sonnet", "opus", "anthropic"]
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "description": "Google Gemini 系列模型在百万级上下文、前端视觉理解、代码生成与免费 API 额度方面的讨论。",
+      "aliases": ["gemini", "gemini 2.5", "gemini 3", "google ai studio"]
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "description": "DeepSeek 系列国产开源与推理模型（R1、V3、Coder）在编程性价比与本地部署上的实践分享。",
+      "aliases": ["deepseek", "深度求索", "deepseek-r1", "deepseek-v3"]
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen",
+      "description": "阿里通义千问与 Qwen-Coder 开源模型在中文理解、代码补全与本地量化运行方面的讨论。",
+      "aliases": ["qwen", "通义千问", "qwen2.5", "qwen3", "qwen-coder"]
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi",
+      "description": "月之暗面 Kimi 及开源 K2 等模型在长文本代码分析、Agent 工具调用上的使用体验。",
+      "aliases": ["kimi", "moonshot", "月之暗面", "kimi k2"]
+    },
+    {
+      "id": "glm",
+      "name": "GLM",
+      "description": "智谱清言 GLM 系列模型在中文编程、Agent 与高性价比 API 套餐上的实测反馈。",
+      "aliases": ["glm", "智谱", "chatglm", "glm-4", "glm-4.5", "glm-5"]
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "description": "MiniMax 文本、多模态与编程模型在长上下文推理和 Agent 场景下的体验分享。",
+      "aliases": ["minimax", "海螺ai"]
+    },
+    {
+      "id": "doubao",
+      "name": "豆包",
+      "description": "字节跳动豆包大模型与火山引擎 API 在中文应用开发、成本与响应速度方面的讨论。",
+      "aliases": ["豆包", "doubao", "火山方舟", "扣子", "coze"]
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "description": "xAI Grok 系列模型在代码推理、实时检索与订阅权益上的讨论。",
+      "aliases": ["grok", "xai"]
+    },
+    {
+      "id": "llama",
+      "name": "Llama",
+      "description": "Meta Llama 开源模型家族在私有化微调、Ollama 本地部署与端侧运行方面的实战。",
+      "aliases": ["llama", "llama 3", "llama 4", "ollama"]
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral",
+      "description": "Mistral 与 Codestral 开源代码模型在轻量部署与高速补全上的表现。",
+      "aliases": ["mistral", "codestral", "devstral"]
+    },
+    {
+      "id": "other-models",
+      "name": "其他模型",
+      "description": "涵盖混元、文心、StepFun、星火、Yi、昇腾适配及其他开源与多模态模型讨论。",
+      "aliases": ["混元", "文心", "stepfun", "阶跃星辰", "星火", "yi-", "大模型", "llm", "开源模型", "本地部署", "vllm"]
+    }
+  ],
+  "devKeywords": [
+    "AI编程", "AI 编程", "AI程序员", "Vibe Coding", "vibe coding", "PWA",
+    "AI Agent", "Agent", "智能体", "MCP", "Skills", "Skill", "RAG",
+    "Prompt", "提示词", "LLM", "大模型", "API", "Python", "JavaScript",
+    "TypeScript", "React", "Vue", "Next.js", "SaaS", "全栈", "前端", "后端",
+    "小程序", "微信小程序", "自动化", "工作流", "独立开发", "独立开发者",
+    "开源", "开源项目", "GitHub", "Docker", "部署", "变现", "出海", "副业",
+    "编程", "代码", "IDE", "CLI", "SDK", "微调", "推理", "量化", "Ollama", "LangChain", "Dify", "n8n"
+  ],
+  "experienceKeywords": [
+    "测评", "评测", "对比", "实测", "体验", "好用", "推荐", "踩坑",
+    "问题", "报错", "解决", "教程", "实战", "分享", "免费", "额度",
+    "订阅", "价格", "充值", "限额", "性价比", "收入", "变现", "复盘", "避坑", "上手", "新手", "更新"
+  ],
+  "strongAiCodingSignals": [
+    "ai编程", "ai 编程", "vibe coding", "claude code", "codex", "cursor", "antigravity",
+    "windsurf", "cline", "roo code", "trae", "opencode", "gemini cli", "aider",
+    "copilot", "mcp", "ai agent", "智能体", "大模型", "llm", "rag", "deepseek",
+    "claude", "gemini", "qwen", "通义千问", "kimi", "glm", "智谱", "minimax",
+    "豆包", "gpt-4", "gpt-5", "chatgpt", "openai", "ollama", "vllm", "dify",
+    "langchain", "langgraph", "prompt", "提示词", "ai工具", "ai应用", "ai开发",
+    "ai工作流", "ai自动化", "openclaw", "skills", "扣子", "coze", "模型部署", "微调"
+  ],
+  "secondaryDevSignals": [
+    "独立开发", "独立开发者", "saas", "出海", "pwa", "小程序", "开源项目",
+    "全栈", "react", "vue", "next.js", "typescript", "python", "github",
+    "自动化", "工作流", "产品分享", "上线", "变现", "副业", "踩坑", "实战", "工具网站"
+  ],
+  "excludePatterns": [
+    "招聘", "急聘", "内推", "猎头", "薪资面议", "岗位职责", "简历投递", "诚聘",
+    "高薪诚聘", "兼职刷单", "代写论文", "卖课", "加微领取", "限时特惠",
+    "抽奖送", "婚恋", "相亲", "求职贴", "招前端", "招后端", "招全栈"
+  ]
+}

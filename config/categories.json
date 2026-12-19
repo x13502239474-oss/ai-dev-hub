@@ -1,0 +1,44 @@
+{
+  "practiceCategories": [
+    { "id": "ai-coding", "name": "AI 编程实战", "keywords": ["ai编程", "ai 编程", "vibe coding", "ai写代码", "辅助编程", "claude code", "cursor", "codex", "antigravity"] },
+    { "id": "web-dev", "name": "网站开发", "keywords": ["网站", "网页", "建站", "博客", "landing", "web", "部署网站"] },
+    { "id": "pwa", "name": "PWA 开发", "keywords": ["pwa", "service worker", "manifest", "离线应用", "添加到主屏幕"] },
+    { "id": "miniprogram", "name": "微信小程序", "keywords": ["小程序", "微信小程序", "uniapp", "taro"] },
+    { "id": "app-dev", "name": "App 开发", "keywords": ["ios", "android", "flutter", "react native", "swift", "app开发", "原生应用"] },
+    { "id": "saas", "name": "SaaS 产品", "keywords": ["saas", "订阅制", "支付接入", "stripe", "产品上线", "出海"] },
+    { "id": "ai-agent", "name": "AI Agent", "keywords": ["agent", "智能体", "multi-agent", "多智能体", "openclaw", "langgraph", "autogen", "crewai"] },
+    { "id": "mcp", "name": "MCP", "keywords": ["mcp", "model context protocol", "mcp server"] },
+    { "id": "ai-skills", "name": "AI Skills", "keywords": ["skills", "skill.md", "agent skill", "工作流技能"] },
+    { "id": "rag", "name": "RAG", "keywords": ["rag", "知识库", "向量数据库", "embedding", "检索增强"] },
+    { "id": "automation", "name": "AI 自动化", "keywords": ["自动化", "工作流", "n8n", "dify", "coze", "扣子", "playwright", "workflow"] },
+    { "id": "indie-dev", "name": "独立开发", "keywords": ["独立开发", "独立开发者", "一人公司", "indie", "个人项目", "业余项目"] },
+    { "id": "open-source", "name": "开源项目", "keywords": ["开源", "github", "star", "release", "仓库", "开源协议"] },
+    { "id": "frontend", "name": "前端开发", "keywords": ["前端", "css", "html", "vite", "tailwind", "浏览器"] },
+    { "id": "backend", "name": "后端开发", "keywords": ["后端", "数据库", "postgres", "redis", "微服务", "并发", "接口", "go", "java", "rust"] },
+    { "id": "python", "name": "Python", "keywords": ["python", "fastapi", "pytorch", "uv", "pip"] },
+    { "id": "javascript", "name": "JavaScript", "keywords": ["javascript", "node.js", "nodejs", "es202", "npm"] },
+    { "id": "typescript", "name": "TypeScript", "keywords": ["typescript", "tsx", "类型系统"] },
+    { "id": "react", "name": "React", "keywords": ["react", "hooks", "jsx"] },
+    { "id": "vue", "name": "Vue", "keywords": ["vue", "vue3", "nuxt", "pinia"] },
+    { "id": "nextjs", "name": "Next.js", "keywords": ["next.js", "nextjs", "app router"] },
+    { "id": "deployment", "name": "产品部署", "keywords": ["部署", "docker", "github pages", "github actions", "ci/cd", "nginx", "cloudflare", "vercel"] },
+    { "id": "monetization", "name": "项目变现", "keywords": ["变现", "收入", "赚钱", "商业化", "副业", "定价", "mrr", "盈利"] }
+  ],
+  "discussionTopics": [
+    { "id": "tool-comparison", "name": "工具对比与选型", "keywords": ["对比", "哪个好用", "vs", "转", "替代", "选型", "评测", "测评"] },
+    { "id": "pricing-quota", "name": "订阅价格与额度", "keywords": ["订阅", "价格", "额度", "免费", "限额", "充值", "性价比", "套餐", "白嫖", "token"] },
+    { "id": "pitfalls", "name": "踩坑与解决方案", "keywords": ["踩坑", "避坑", "报错", "解决", "失败", "坑", "修复", "限制", "bug"] },
+    { "id": "indie-revenue", "name": "独立开发与变现", "keywords": ["独立开发", "变现", "收入", "赚钱", "产品", "上线", "出海", "副业"] },
+    { "id": "beginner", "name": "新手入门与体验", "keywords": ["新手", "入门", "上手", "教程", "指南", "零基础", "体验", "感受"] },
+    { "id": "updates", "name": "版本更新与变化", "keywords": ["更新", "发布", "新版", "升级", "降智", "变化"] }
+  ],
+  "defaultBookmarkFolders": [
+    "AI 编程工具",
+    "开发技巧",
+    "项目实战",
+    "问题解决",
+    "开源项目",
+    "值得研究",
+    "其他"
+  ]
+}

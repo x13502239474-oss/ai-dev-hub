@@ -1,0 +1,372 @@
+{
+  "updatedAt": "2026-12-19T05:06:58.849Z",
+  "retentionDays": 30,
+  "sources": [
+    {
+      "id": "juejin",
+      "name": "稀土掘金",
+      "shortName": "掘金",
+      "url": "https://juejin.cn/",
+      "aiUrl": "https://juejin.cn/ai",
+      "searchUrlTemplate": "https://juejin.cn/search?query={query}",
+      "description": "国内活跃的中文开发者技术社区，覆盖 AI 编程、大模型应用、Agent、MCP、前端与全栈实战及沸点讨论。",
+      "contentType": "community",
+      "tier": "A",
+      "method": "官方公开 JSON 接口（AI 分类 + 前端/后端筛选 + 沸点社区讨论）",
+      "enabled": true,
+      "color": "#1e80ff",
+      "notes": "通过掘金公开推荐流与沸点接口采集，包含真实点赞、评论与浏览量。"
+    },
+    {
+      "id": "v2ex",
+      "name": "V2EX",
+      "shortName": "V2EX",
+      "url": "https://www.v2ex.com/",
+      "aiUrl": "https://www.v2ex.com/?tab=tech",
+      "searchUrlTemplate": "https://www.google.com/search?q=site:v2ex.com+{query}",
+      "description": "面向程序员与创意工作者的中文技术社区，聚焦分享创造、独立开发、AI 编程工具与产品讨论。",
+      "contentType": "community",
+      "tier": "A",
+      "method": "官方公开 API / RSS（topics/latest.json、hot.json、create 节点与 index.xml）",
+      "enabled": true,
+      "color": "#334155",
+      "notes": "使用 V2EX 公开无需鉴权接口。国内直连环境可能超时并自动降级为 D 类提示；在 GitHub Actions 环境中可直接采集。"
+    },
+    {
+      "id": "linuxdo",
+      "name": "Linux DO",
+      "shortName": "Linux DO",
+      "url": "https://linux.do/",
+      "aiUrl": "https://linux.do/latest",
+      "searchUrlTemplate": "https://linux.do/search?q={query}",
+      "description": "高活跃度开发者与 AI 极客讨论社区，密集讨论 Claude Code、Codex、Cursor、Antigravity、大模型额度与实战经验。",
+      "contentType": "community",
+      "tier": "A",
+      "method": "Discourse 官方公开 RSS（latest.rss / top.rss）",
+      "enabled": true,
+      "color": "#0284c7",
+      "notes": "仅访问官方公开 RSS。如遇网络超时或 Cloudflare 403 限制，不绕过校验，自动标记为暂时不可用并保留快捷入口。"
+    },
+    {
+      "id": "segmentfault",
+      "name": "思否 SegmentFault",
+      "shortName": "思否",
+      "url": "https://segmentfault.com/",
+      "aiUrl": "https://segmentfault.com/t/ai",
+      "searchUrlTemplate": "https://segmentfault.com/search?q={query}",
+      "description": "中文开发者技术问答与专栏社区，聚焦 AI 编程排错、开发环境配置、项目实战问答。",
+      "contentType": "community",
+      "tier": "A",
+      "method": "官方公开 Atom RSS（segmentfault.com/feeds）",
+      "enabled": true,
+      "color": "#009a61",
+      "notes": "通过官方公开 Atom 订阅源自动同步，按 AI 编程与开发实战主题过滤。"
+    },
+    {
+      "id": "csdn",
+      "name": "CSDN",
+      "shortName": "CSDN",
+      "url": "https://blog.csdn.net/",
+      "aiUrl": "https://blog.csdn.net/nav/ai",
+      "searchUrlTemplate": "https://so.csdn.net/so/search?q={query}",
+      "description": "中文大型开发者技术博客与问答平台，涵盖 Python、RAG、MCP、Agent 与工程落地教程。",
+      "contentType": "community",
+      "tier": "A",
+      "method": "官方公开热榜 JSON 接口（hot-rank，仅收录 AI 与开发高相关帖子）",
+      "enabled": true,
+      "color": "#fc5531",
+      "notes": "仅采集公开热榜接口并经过 AI 编程相关度过滤，避免营销与无关内容。"
+    },
+    {
+      "id": "oschina",
+      "name": "开源中国 OSCHINA",
+      "shortName": "开源中国",
+      "url": "https://www.oschina.net/",
+      "aiUrl": "https://www.oschina.net/news/industry",
+      "searchUrlTemplate": "https://www.oschina.net/search?scope=all&q={query}",
+      "description": "中文开源技术交流社区，关注 AI 开源项目、国产大模型、开发工具与版本发布动态。",
+      "contentType": "community",
+      "tier": "A",
+      "method": "官方公开 RSS（oschina.net/news/rss）",
+      "enabled": true,
+      "color": "#21b351",
+      "notes": "通过官方新闻与开源动态 RSS 同步，严格筛选 AI 与开发工具条目。"
+    },
+    {
+      "id": "cnblogs",
+      "name": "博客园",
+      "shortName": "博客园",
+      "url": "https://www.cnblogs.com/",
+      "aiUrl": "https://www.cnblogs.com/",
+      "searchUrlTemplate": "https://zzk.cnblogs.com/s?w={query}",
+      "description": "老牌纯净中文程序员技术社区，沉淀大量一线工程师的 AI 编程实战与深度踩坑记录。",
+      "contentType": "community",
+      "tier": "A",
+      "method": "官方公开 Atom RSS（feed.cnblogs.com/blog/sitehome/rss）",
+      "enabled": true,
+      "color": "#2b6cb0",
+      "notes": "官方首页 Atom 订阅源，包含真实作者、摘要、浏览数与评论数。"
+    },
+    {
+      "id": "eleduck",
+      "name": "电鸭社区",
+      "shortName": "电鸭",
+      "url": "https://eleduck.com/",
+      "aiUrl": "https://eleduck.com/categories/1",
+      "searchUrlTemplate": "https://eleduck.com/search?q={query}",
+      "description": "国内活跃的独立开发者、远程工作与数字游民社区，真实分享独立产品、AI 副业与变现经验。",
+      "contentType": "community",
+      "tier": "A",
+      "method": "官方公开列表 JSON 接口（svc.eleduck.com/api/v1/posts）",
+      "enabled": true,
+      "color": "#f59e0b",
+      "notes": "补充调研接入的国内独立开发者社区，自动过滤纯招聘帖，重点保留 AI 编程与独立开发讨论。"
+    },
+    {
+      "id": "rubychina",
+      "name": "Ruby China",
+      "shortName": "RubyChina",
+      "url": "https://ruby-china.org/",
+      "aiUrl": "https://ruby-china.org/topics",
+      "searchUrlTemplate": "https://ruby-china.org/search?q={query}",
+      "description": "高质量中文开发者交流社区，包含大量全栈开发、AI 工具体验与独立产品上线分享。",
+      "contentType": "community",
+      "tier": "A",
+      "method": "官方公开 v3 JSON API（ruby-china.org/api/v3/topics.json）",
+      "enabled": true,
+      "color": "#dc2626",
+      "notes": "补充调研接入的中文开发者社区，采用官方开放 REST API，按 AI 编程与独立产品相关度筛选。"
+    },
+    {
+      "id": "sspai",
+      "name": "少数派",
+      "shortName": "少数派",
+      "url": "https://sspai.com/",
+      "aiUrl": "https://sspai.com/tag/AI",
+      "searchUrlTemplate": "https://sspai.com/search/post/{query}",
+      "description": "专注效率工具、AI 工作流、自动化与数字产品真实使用体验的中文高质量社区。",
+      "contentType": "community",
+      "tier": "B",
+      "method": "官方公开 RSS（sspai.com/feed，仅含标题、摘要与链接）",
+      "enabled": true,
+      "color": "#d71a1b",
+      "notes": "有限接入：官方 RSS 不提供点赞与回复数，仅保留 AI 工具与自动化相关文章。"
+    },
+    {
+      "id": "infoq",
+      "name": "InfoQ 中文",
+      "shortName": "InfoQ",
+      "url": "https://www.infoq.cn/",
+      "aiUrl": "https://www.infoq.cn/topic/AI",
+      "searchUrlTemplate": "https://www.infoq.cn/search?keyword={query}",
+      "description": "实践驱动的软件开发技术社区，深度追踪 AI 工程化、编程 Agent 与架构实战。",
+      "contentType": "community",
+      "tier": "B",
+      "method": "官方公开 RSS（infoq.cn/feed，仅含标题、摘要与链接）",
+      "enabled": true,
+      "color": "#0066cc",
+      "notes": "有限接入：官方 RSS 仅提供标题、作者与简短摘要，不提供互动数。"
+    },
+    {
+      "id": "ruanyifeng",
+      "name": "阮一峰科技爱好者周刊",
+      "shortName": "科技周刊",
+      "url": "https://www.ruanyifeng.com/blog/",
+      "aiUrl": "https://www.ruanyifeng.com/blog/weekly/",
+      "searchUrlTemplate": "https://www.google.com/search?q=site:ruanyifeng.com/blog+{query}",
+      "description": "中文开发者极具影响力的每周技术与开源项目精选，涵盖 AI 编程工具、新项目与行业趋势。",
+      "contentType": "community",
+      "tier": "B",
+      "method": "官方公开 Atom RSS（ruanyifeng.com/blog/atom.xml）",
+      "enabled": true,
+      "color": "#475569",
+      "notes": "有限接入：官方 Atom 仅提供文章摘要与原文链接。"
+    },
+    {
+      "id": "xiaoheihe",
+      "name": "小黑盒 AI 专区",
+      "shortName": "小黑盒",
+      "url": "https://www.xiaoheihe.cn/",
+      "aiUrl": "https://www.xiaoheihe.cn/app/bbs/home",
+      "searchUrlTemplate": "https://www.xiaoheihe.cn/app/search?q={query}",
+      "description": "年轻玩家与开发者聚集的社区，包含大量 Claude/Cursor/Codex/AI 订阅额度与实测经验帖。",
+      "contentType": "community",
+      "tier": "C",
+      "method": "手动访问（官方接口需 App 签名鉴权，暂不支持自动同步）",
+      "enabled": false,
+      "color": "#111827",
+      "notes": "已实测：官网为前端 SPA，移动端接口返回签名校验失败。遵守平台规则不绕过鉴权，提供 AI 专区快捷入口、关键词搜索入口与手动收藏帖子功能。",
+      "quickLinks": [
+        {
+          "label": "小黑盒社区首页",
+          "url": "https://www.xiaoheihe.cn/app/bbs/home"
+        },
+        {
+          "label": "搜索「AI编程」",
+          "url": "https://www.xiaoheihe.cn/app/search?q=AI%E7%BC%96%E7%A8%8B"
+        },
+        {
+          "label": "搜索「Claude Code」",
+          "url": "https://www.xiaoheihe.cn/app/search?q=Claude+Code"
+        },
+        {
+          "label": "搜索「Cursor」",
+          "url": "https://www.xiaoheihe.cn/app/search?q=Cursor"
+        },
+        {
+          "label": "搜索「Antigravity」",
+          "url": "https://www.xiaoheihe.cn/app/search?q=Antigravity"
+        }
+      ]
+    },
+    {
+      "id": "tieba",
+      "name": "百度贴吧",
+      "shortName": "贴吧",
+      "url": "https://tieba.baidu.com/",
+      "aiUrl": "https://tieba.baidu.com/f?kw=AI%E7%BC%96%E7%A8%8B&ie=utf-8",
+      "searchUrlTemplate": "https://tieba.baidu.com/f/search/res?qw={query}",
+      "description": "中文老牌兴趣贴吧社区，汇聚 AI 编程吧、Cursor 吧、ChatGPT 吧、DeepSeek 吧、Claude 吧、Python 吧等一线讨论。",
+      "contentType": "community",
+      "tier": "C",
+      "method": "手动访问（网页返回 HTTP 403 安全验证，暂不支持自动同步）",
+      "enabled": false,
+      "color": "#3385ff",
+      "notes": "已实测：贴吧页面对非浏览器请求返回 403 安全校验，遵守平台规则不破解验证码。提供核心主题贴吧直达入口与手动收藏。",
+      "quickLinks": [
+        {
+          "label": "AI编程吧",
+          "url": "https://tieba.baidu.com/f?kw=AI%E7%BC%96%E7%A8%8B&ie=utf-8"
+        },
+        {
+          "label": "Cursor吧",
+          "url": "https://tieba.baidu.com/f?kw=cursor&ie=utf-8"
+        },
+        {
+          "label": "Claude吧",
+          "url": "https://tieba.baidu.com/f?kw=claude&ie=utf-8"
+        },
+        {
+          "label": "ChatGPT吧",
+          "url": "https://tieba.baidu.com/f?kw=chatgpt&ie=utf-8"
+        },
+        {
+          "label": "DeepSeek吧",
+          "url": "https://tieba.baidu.com/f?kw=deepseek&ie=utf-8"
+        },
+        {
+          "label": "Gemini吧",
+          "url": "https://tieba.baidu.com/f?kw=gemini&ie=utf-8"
+        },
+        {
+          "label": "人工智能吧",
+          "url": "https://tieba.baidu.com/f?kw=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD&ie=utf-8"
+        },
+        {
+          "label": "Python吧",
+          "url": "https://tieba.baidu.com/f?kw=python&ie=utf-8"
+        }
+      ]
+    },
+    {
+      "id": "modelscope",
+      "name": "魔搭社区 ModelScope",
+      "shortName": "魔搭",
+      "url": "https://modelscope.cn/",
+      "aiUrl": "https://modelscope.cn/models",
+      "searchUrlTemplate": "https://modelscope.cn/models?name={query}",
+      "description": "国内领先的开源大模型与 AI 应用社区，聚焦国产开源模型发布、测评、本地部署与创空间体验。",
+      "contentType": "community",
+      "tier": "C",
+      "method": "手动访问（模型列表接口需要 CSRF Token 校验，暂不支持免登录自动采集）",
+      "enabled": false,
+      "color": "#624aff",
+      "notes": "已实测：公开 PUT 接口返回 CSRF token mismatch。暂作为 C 类社区提供直达入口与手动收藏。",
+      "quickLinks": [
+        {
+          "label": "开源模型库",
+          "url": "https://modelscope.cn/models"
+        },
+        {
+          "label": "创空间应用",
+          "url": "https://modelscope.cn/studios"
+        },
+        {
+          "label": "魔搭研习社",
+          "url": "https://modelscope.cn/learn"
+        },
+        {
+          "label": "热门 Qwen 模型",
+          "url": "https://modelscope.cn/models?name=Qwen"
+        },
+        {
+          "label": "热门 DeepSeek 模型",
+          "url": "https://modelscope.cn/models?name=DeepSeek"
+        }
+      ]
+    },
+    {
+      "id": "zhihu",
+      "name": "知乎",
+      "shortName": "知乎",
+      "url": "https://www.zhihu.com/",
+      "aiUrl": "https://www.zhihu.com/search?type=content&q=AI%E7%BC%96%E7%A8%8B",
+      "searchUrlTemplate": "https://www.zhihu.com/search?type=content&q={query}",
+      "description": "中文深度问答社区，适合检索 AI 编程工具横向对比、大模型编码能力评测、Vibe Coding 与独立开发复盘。",
+      "contentType": "community",
+      "tier": "C",
+      "method": "手动访问（接口需登录与签名校验，暂不支持自动同步）",
+      "enabled": false,
+      "color": "#0066ff",
+      "notes": "遵守知乎访问限制，仅提供主题搜索入口与本地手动收藏外部帖子功能。",
+      "quickLinks": [
+        {
+          "label": "搜索「AI编程工具对比」",
+          "url": "https://www.zhihu.com/search?type=content&q=AI%E7%BC%96%E7%A8%8B%E5%B7%A5%E5%85%B7%E5%AF%B9%E6%AF%94"
+        },
+        {
+          "label": "搜索「Claude Code」",
+          "url": "https://www.zhihu.com/search?type=content&q=Claude+Code"
+        },
+        {
+          "label": "搜索「Vibe Coding」",
+          "url": "https://www.zhihu.com/search?type=content&q=Vibe+Coding"
+        },
+        {
+          "label": "搜索「独立开发 变现」",
+          "url": "https://www.zhihu.com/search?type=content&q=%E7%8B%AC%E7%AB%8B%E5%BC%80%E5%8F%91+%E5%8F%98%E7%8E%B0"
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub 开源项目与 Release",
+      "shortName": "GitHub",
+      "url": "https://github.com/",
+      "aiUrl": "https://github.com/trending",
+      "searchUrlTemplate": "https://github.com/search?q={query}&type=repositories",
+      "description": "追踪 Codex、Claude Code、Gemini CLI、Cline、Roo Code、OpenCode、Aider、MCP Servers 等核心 AI 编程开源项目与最新版本。",
+      "contentType": "opensource",
+      "tier": "A",
+      "method": "GitHub 官方 REST API（配合 Actions GITHUB_TOKEN 自动限频采集）",
+      "enabled": true,
+      "color": "#24292f",
+      "notes": "独立归类于开源项目与版本更新数据源，绝不与社区讨论帖混淆。"
+    },
+    {
+      "id": "hellogithub",
+      "name": "HelloGitHub",
+      "shortName": "HelloGitHub",
+      "url": "https://hellogithub.com/",
+      "aiUrl": "https://hellogithub.com/?sort_by=featured",
+      "searchUrlTemplate": "https://hellogithub.com/search?q={query}",
+      "description": "中文开源项目精选社区，附带简洁中文介绍，持续发掘值得上手的 AI 与开发工具开源项目。",
+      "contentType": "opensource",
+      "tier": "A",
+      "method": "官方公开精选 JSON API（api.hellogithub.com/v1）",
+      "enabled": true,
+      "color": "#3b82f6",
+      "notes": "作为开源项目补充数据源，按 AI / 开发工具领域筛选，提供真实 Star 与中文摘要。"
+    }
+  ]
+}
