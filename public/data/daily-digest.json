@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-19T16:58:32.546Z",
+  "updatedAt": "2026-12-19T21:13:08.610Z",
   "latestDate": "2026-12-20",
   "digests": [
     {
       "date": "2026-12-20",
-      "generatedAt": "2026-12-19T16:58:32.546Z",
+      "generatedAt": "2026-12-19T21:13:08.609Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 104 条真实社区帖子与 50 个开源项目自动汇总生成。",
+      "notice": "基于 103 条真实社区帖子与 50 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 104,
-        "recent48hCount": 104,
+        "totalPostsEvaluated": 103,
+        "recent48hCount": 103,
         "sourcesCount": 8,
         "projectsCount": 5
       },
@@ -232,7 +232,7 @@
             "publishedAt": "2026-12-19T03:06:01.000Z",
             "likes": 0,
             "replies": 0,
-            "views": 28,
+            "views": 42,
             "tags": [
               "Claude Code",
               "Claude",
@@ -322,24 +322,20 @@
             ]
           },
           {
-            "id": "juejin_7720312377870925858",
-            "title": "事业低谷到重启：Spring AI 工具调用（Tool Calling）：让大模型真正\"动手\"",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "小小程序猿_肥牛",
-            "summary": "只用文本生成的大模型，本质上是个聊天机器人；能查信息、能执行动作、能为了一个目标反复循环的模型，才叫 Agent。而把这两者区分开的，就是工具调用（Tool Calling） 。 它解决两类问题： 信",
-            "originalUrl": "https://juejin.cn/post/7720312377870925858",
-            "publishedAt": "2026-12-18T08:57:37.000Z",
-            "likes": 0,
-            "replies": 0,
-            "views": 99,
+            "id": "csdn_172664475",
+            "title": "从0实现基于LLM的微服务智能数据处理平台（七）：数据库设计——MySQL业务数据建模与Redis缓存设计",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "星恒随风",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/Face_FeaR/article/details/172664475",
+            "publishedAt": "2026-12-19T11:00:00.000Z",
+            "likes": 15,
+            "replies": 10,
+            "views": 338,
             "tags": [
-              "AI Agent",
               "后端开发",
-              "问题",
-              "解决",
-              "后端",
-              "程序员"
+              "blog"
             ]
           }
         ],
@@ -439,7 +435,7 @@
             "publishedAt": "2026-12-19T03:06:01.000Z",
             "likes": 0,
             "replies": 0,
-            "views": 28,
+            "views": 42,
             "tags": [
               "Claude Code",
               "Claude",
@@ -457,19 +453,9 @@
             "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
             "url": "https://github.com/openclaw/openclaw",
             "language": "TypeScript",
-            "stars": 396448,
+            "stars": 396467,
             "latestVersion": "v2026.12.16",
             "category": "AI Agent"
-          },
-          {
-            "id": "github_langgenius_dify",
-            "name": "langgenius/dify",
-            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
-            "url": "https://github.com/langgenius/dify",
-            "language": "Python",
-            "stars": 163344,
-            "latestVersion": "1.21.0",
-            "category": "AI 自动化工具"
           },
           {
             "id": "github_anomalyco_opencode",
@@ -477,7 +463,7 @@
             "description": "The open source coding agent.",
             "url": "https://github.com/anomalyco/opencode",
             "language": "Rust",
-            "stars": 234450,
+            "stars": 234502,
             "latestVersion": "v2.6.4",
             "category": "AI 编程工具"
           },
@@ -487,18 +473,28 @@
             "description": "Coding agent that runs in your terminal",
             "url": "https://github.com/openai/codex",
             "language": "Rust",
-            "stars": 139175,
+            "stars": 139191,
             "latestVersion": "rust-v0.179.0",
             "category": "AI 编程工具"
           },
           {
-            "id": "github_anthropics_claude-code",
-            "name": "anthropics/claude-code",
-            "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows…",
-            "url": "https://github.com/anthropics/claude-code",
+            "id": "github_langgenius_dify",
+            "name": "langgenius/dify",
+            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
+            "url": "https://github.com/langgenius/dify",
+            "language": "Python",
+            "stars": 163349,
+            "latestVersion": "1.21.0",
+            "category": "AI 自动化工具"
+          },
+          {
+            "id": "github_continuedev_continue",
+            "name": "continuedev/continue",
+            "description": "open-source coding agent",
+            "url": "https://github.com/continuedev/continue",
             "language": "TypeScript",
-            "stars": 159721,
-            "latestVersion": "v2.1.353",
+            "stars": 36698,
+            "latestVersion": "v2.0.0-vscode",
             "category": "AI 编程工具"
           }
         ],
@@ -598,7 +594,7 @@
             "publishedAt": "2026-12-19T03:06:01.000Z",
             "likes": 0,
             "replies": 0,
-            "views": 28,
+            "views": 42,
             "tags": [
               "Claude Code",
               "Claude",
