@@ -1,101 +1,101 @@
 {
-  "updatedAt": "2026-12-19T11:56:30.717Z",
+  "updatedAt": "2026-12-19T16:58:32.546Z",
   "trending": [
     {
       "keyword": "AI Agent",
-      "count": 31
+      "count": 34
     },
     {
       "keyword": "GPT",
-      "count": 27
-    },
-    {
-      "keyword": "开源项目",
-      "count": 26
+      "count": 33
     },
     {
       "keyword": "AI 编程实战",
-      "count": 25
+      "count": 31
+    },
+    {
+      "keyword": "开源项目",
+      "count": 28
     },
     {
       "keyword": "Claude",
-      "count": 21
+      "count": 24
+    },
+    {
+      "keyword": "Codex",
+      "count": 20
+    },
+    {
+      "keyword": "问题",
+      "count": 19
     },
     {
       "keyword": "开源",
       "count": 19
     },
     {
-      "keyword": "问题",
-      "count": 17
-    },
-    {
-      "keyword": "Codex",
+      "keyword": "分享",
       "count": 16
     },
     {
       "keyword": "Gemini",
-      "count": 15
+      "count": 16
+    },
+    {
+      "keyword": "沸点",
+      "count": 14
     },
     {
       "keyword": "更新",
-      "count": 13
-    },
-    {
-      "keyword": "分享",
-      "count": 12
+      "count": 14
     },
     {
       "keyword": "综合新闻",
       "count": 12
     },
     {
-      "keyword": "沸点",
+      "keyword": "额度",
       "count": 10
+    },
+    {
+      "keyword": "分享创造",
+      "count": 10
+    },
+    {
+      "keyword": "Claude Code",
+      "count": 10
+    },
+    {
+      "keyword": "网站开发",
+      "count": 9
+    },
+    {
+      "keyword": "豆包",
+      "count": 9
+    },
+    {
+      "keyword": "后端开发",
+      "count": 9
+    },
+    {
+      "keyword": "人工智能",
+      "count": 9
+    },
+    {
+      "keyword": "DeepSeek",
+      "count": 9
     },
     {
       "keyword": "OpenAI",
       "count": 9
     },
     {
-      "keyword": "豆包",
-      "count": 8
-    },
-    {
-      "keyword": "额度",
-      "count": 8
-    },
-    {
-      "keyword": "后端开发",
-      "count": 8
-    },
-    {
-      "keyword": "Claude Code",
+      "keyword": "blog",
       "count": 8
     },
     {
       "keyword": "大模型生态圈",
       "count": 8
-    },
-    {
-      "keyword": "分享创造",
-      "count": 8
-    },
-    {
-      "keyword": "DeepSeek",
-      "count": 8
-    },
-    {
-      "keyword": "网站开发",
-      "count": 8
-    },
-    {
-      "keyword": "blog",
-      "count": 7
-    },
-    {
-      "keyword": "软件更新新闻",
-      "count": 7
     }
   ],
   "suggestedKeywords": [
