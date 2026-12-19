@@ -1,17 +1,29 @@
 {
-  "updatedAt": "2026-12-19T05:06:58.874Z",
+  "updatedAt": "2026-12-19T05:11:34.501Z",
   "trending": [
     {
       "keyword": "AI Agent",
-      "count": 26
+      "count": 27
+    },
+    {
+      "keyword": "开源项目",
+      "count": 23
     },
     {
       "keyword": "开源",
       "count": 19
     },
     {
-      "keyword": "开源项目",
-      "count": 17
+      "keyword": "GPT",
+      "count": 18
+    },
+    {
+      "keyword": "AI 编程实战",
+      "count": 16
+    },
+    {
+      "keyword": "Claude",
+      "count": 14
     },
     {
       "keyword": "更新",
@@ -22,16 +34,24 @@
       "count": 12
     },
     {
-      "keyword": "AI 编程实战",
+      "keyword": "问题",
+      "count": 11
+    },
+    {
+      "keyword": "Gemini",
       "count": 10
     },
     {
-      "keyword": "GPT",
+      "keyword": "Codex",
       "count": 9
     },
     {
-      "keyword": "问题",
-      "count": 9
+      "keyword": "网站开发",
+      "count": 8
+    },
+    {
+      "keyword": "分享",
+      "count": 7
     },
     {
       "keyword": "豆包",
@@ -50,19 +70,15 @@
       "count": 7
     },
     {
-      "keyword": "网站开发",
+      "keyword": "DeepSeek",
       "count": 6
     },
     {
-      "keyword": "Claude",
-      "count": 6
-    },
-    {
-      "keyword": "blog",
+      "keyword": "Claude Code",
       "count": 5
     },
     {
-      "keyword": "Codex",
+      "keyword": "blog",
       "count": 5
     },
     {
@@ -70,32 +86,16 @@
       "count": 5
     },
     {
-      "keyword": "DeepSeek",
+      "keyword": "程序员",
       "count": 5
     },
     {
-      "keyword": "AIGC",
+      "keyword": "分享创造",
       "count": 4
     },
     {
-      "keyword": "MCP",
+      "keyword": "价格",
       "count": 4
-    },
-    {
-      "keyword": "Gemini",
-      "count": 4
-    },
-    {
-      "keyword": "体验",
-      "count": 4
-    },
-    {
-      "keyword": "Claude Code",
-      "count": 4
-    },
-    {
-      "keyword": "AI编程",
-      "count": 3
     }
   ],
   "suggestedKeywords": [

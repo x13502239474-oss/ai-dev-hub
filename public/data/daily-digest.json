@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-19T05:06:58.873Z",
+  "updatedAt": "2026-12-19T05:11:34.500Z",
   "latestDate": "2026-12-19",
   "digests": [
     {
       "date": "2026-12-19",
-      "generatedAt": "2026-12-19T05:06:58.873Z",
+      "generatedAt": "2026-12-19T05:11:34.500Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 31 条真实社区帖子与 49 个开源项目自动汇总生成。",
+      "notice": "基于 56 条真实社区帖子与 49 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 31,
-        "recent48hCount": 31,
-        "sourcesCount": 6,
+        "totalPostsEvaluated": 56,
+        "recent48hCount": 56,
+        "sourcesCount": 7,
         "projectsCount": 5
       },
       "sections": {
@@ -36,6 +36,67 @@
             ]
           },
           {
+            "id": "v2ex_1265710",
+            "title": "求助帖：如果最大化利用 codex 和 antigravity 来提高高中生的成绩？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "apollo007",
+            "summary": "目前孩子高二理科，平时大概 500 分，家里人希望他高考能冲到 600 分以上。现在提分进度有点慢，家里人挺着急的，我就琢磨着现在 AI 这么强大，能不能借助它来提高涨分效率？不知道各位有什么高见？ 目前我已经订阅了 Codex Plus 和 Antigravity 的 Pro 账号，如果有必要也可以进一步升级。但具体怎样才能充分利用好这些工具来提高成绩呢？实际操作的方法是什么？ 之前见过有人学滑雪，录下视频发给 C…",
+            "originalUrl": "https://www.v2ex.com/t/1265710",
+            "publishedAt": "2026-12-18T06:42:30.000Z",
+            "likes": null,
+            "replies": 42,
+            "views": null,
+            "tags": [
+              "Antigravity",
+              "Codex",
+              "AI 编程实战",
+              "订阅",
+              "问与答"
+            ]
+          },
+          {
+            "id": "v2ex_1265810",
+            "title": "每天看那么多人吹 vibecoding，是无脑吹还是真的很厉害？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "c0011",
+            "summary": "今天我用过一段时间 claude+deepseek，ai 写的代码在比较小众方向上根本没法完全靠 ai 写对功能，有一些 bug 让 ai 反复改也改不对。例如 excel 插件，obsidian 插件。 另外一点，ai 写的前端代码和 python 后端代码都是一坨一坨的，尤其 python 代码，看起来太难理解。 我在想，真的有很多线上关键系统代码是用 vibe coding 出来的吗？ 经常看见有很多人说一年没…",
+            "originalUrl": "https://www.v2ex.com/t/1265810",
+            "publishedAt": "2026-12-18T12:24:27.000Z",
+            "likes": null,
+            "replies": 68,
+            "views": null,
+            "tags": [
+              "Claude",
+              "DeepSeek",
+              "AI 编程实战",
+              "前端开发",
+              "职场话题"
+            ]
+          },
+          {
+            "id": "v2ex_1265750",
+            "title": "手头 Claude Ultra / Google Ultra / ChatGPT 周期末尾常有富余额度，免费帮 V 友的开源项目修 Bug / 提 PR",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "heyzen",
+            "summary": "开了 Claude Ultra、Google Ultra 和 ChatGPT 几个订阅，平时重度写代码，但到了每个周期最后几天还是经常用不完，过期清零挺可惜的。 与其浪费，不如把这些富余额度回馈给开源社区。如果你正在维护开源项目，有积压的缺陷、缺单元测试、难定位的 Bug 或者希望做一次深度排查 / Code Review，欢迎直接在回复里留下： 1. GitHub 仓库链接 2. 具体诉求（例如：某个 Issue/…",
+            "originalUrl": "https://www.v2ex.com/t/1265750",
+            "publishedAt": "2026-12-18T08:58:21.000Z",
+            "likes": null,
+            "replies": 16,
+            "views": null,
+            "tags": [
+              "GPT",
+              "Claude",
+              "开源项目",
+              "免费",
+              "额度",
+              "订阅"
+            ]
+          },
+          {
             "id": "juejin_7720476973432733736",
             "title": "用 GPT 6.3 Astra 和 Three.js 做一个 3D 太阳系，带孩子们逛一圈",
             "sourceId": "juejin",
@@ -46,7 +107,7 @@
             "publishedAt": "2026-12-18T15:36:20.000Z",
             "likes": 0,
             "replies": 0,
-            "views": 92,
+            "views": 93,
             "tags": [
               "GPT",
               "AI 编程实战",
@@ -73,66 +134,70 @@
               "避坑",
               "blog"
             ]
-          },
-          {
-            "id": "csdn_172559404",
-            "title": "C++项目 从0实现基于LLM的微服务智能数据处理平台（五）：项目整体设计——微服务划分、系统架构与技术选型",
-            "sourceId": "csdn",
-            "sourceName": "CSDN",
-            "author": "星恒随风",
-            "summary": "",
-            "originalUrl": "https://blog.csdn.net/Face_FeaR/article/details/172559404",
-            "publishedAt": "2026-12-19T04:00:00.000Z",
-            "likes": 18,
-            "replies": 14,
-            "views": 222,
-            "tags": [
-              "后端开发",
-              "blog"
-            ]
-          },
-          {
-            "id": "juejin_7720312377870925858",
-            "title": "事业低谷到重启：Spring AI 工具调用（Tool Calling）：让大模型真正\"动手\"",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "小小程序猿_肥牛",
-            "summary": "只用文本生成的大模型，本质上是个聊天机器人；能查信息、能执行动作、能为了一个目标反复循环的模型，才叫 Agent。而把这两者区分开的，就是工具调用（Tool Calling） 。 它解决两类问题： 信",
-            "originalUrl": "https://juejin.cn/post/7720312377870925858",
-            "publishedAt": "2026-12-18T08:57:37.000Z",
-            "likes": 0,
-            "replies": 0,
-            "views": 83,
-            "tags": [
-              "AI Agent",
-              "后端开发",
-              "问题",
-              "解决",
-              "后端",
-              "程序员"
-            ]
-          },
-          {
-            "id": "juejin_7720517035234951168",
-            "title": "你的智能体真的需要强化学习吗？",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "掘金安东尼",
-            "summary": "Beaker 在 Qwen3.5-9B 上比较优化运行框架与强化学习：前者拿到后者大部分通过率增益，成本可低至约七分之一；两者能否叠加取决于基准，运行框架的收益有时能带到别的模型，强化学习适配器则不能",
-            "originalUrl": "https://juejin.cn/post/7720517035234951168",
-            "publishedAt": "2026-12-18T22:39:36.000Z",
-            "likes": 0,
-            "replies": 0,
-            "views": 58,
-            "tags": [
-              "Qwen",
-              "AI Agent",
-              "强化学习",
-              "AIGC"
-            ]
           }
         ],
         "toolUpdates": [
+          {
+            "id": "v2ex_1265879",
+            "title": "做了个零依赖小工具 Replica，给 Claude Code / Codex 加个个人语风库和写后把关 Hook",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "iridite",
+            "summary": "平时用 Claude Code / Codex 写邮件、文档或简历，遇到两个老问题：一是它总喜欢往中文里塞套话和机翻病句，二是改稿时经常悄悄把具体数字或链接给删了。 之前试过各种去 AI 味 Prompt，短对话里经常被跳过，或者把我的口吻洗没了。所以用纯 Python 3.12+ 标准库零依赖写了个叫 Replica 的工具，主要干两件事： 1. 本地编译个人语风库：把过去的 .md 和 .eml 还有 Flomo…",
+            "originalUrl": "https://www.v2ex.com/t/1265879",
+            "publishedAt": "2026-12-19T04:21:21.000Z",
+            "likes": null,
+            "replies": 2,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "Python",
+              "问题"
+            ]
+          },
+          {
+            "id": "v2ex_1265710",
+            "title": "求助帖：如果最大化利用 codex 和 antigravity 来提高高中生的成绩？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "apollo007",
+            "summary": "目前孩子高二理科，平时大概 500 分，家里人希望他高考能冲到 600 分以上。现在提分进度有点慢，家里人挺着急的，我就琢磨着现在 AI 这么强大，能不能借助它来提高涨分效率？不知道各位有什么高见？ 目前我已经订阅了 Codex Plus 和 Antigravity 的 Pro 账号，如果有必要也可以进一步升级。但具体怎样才能充分利用好这些工具来提高成绩呢？实际操作的方法是什么？ 之前见过有人学滑雪，录下视频发给 C…",
+            "originalUrl": "https://www.v2ex.com/t/1265710",
+            "publishedAt": "2026-12-18T06:42:30.000Z",
+            "likes": null,
+            "replies": 42,
+            "views": null,
+            "tags": [
+              "Antigravity",
+              "Codex",
+              "AI 编程实战",
+              "订阅",
+              "问与答"
+            ]
+          },
+          {
+            "id": "v2ex_1265862",
+            "title": "GPT Plus 用户也能免费使用 Skydive",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "eoeapp",
+            "summary": "今天打开 Codex，发现我的 Plus 账户也能用 Skydive 了。太神奇了。 ![图片](https://record-voice.toolsba.top/media/image-de731021ed3d.png)",
+            "originalUrl": "https://www.v2ex.com/t/1265862",
+            "publishedAt": "2026-12-19T02:43:46.000Z",
+            "likes": null,
+            "replies": 4,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "AI 编程实战",
+              "免费",
+              "OpenAI"
+            ]
+          },
           {
             "id": "oschina_4669a6e89313c8",
             "title": "Termexo 0.25.0 发布，支持跨仓库审查代码和按需读取远程终端历史",
@@ -171,27 +236,6 @@
               "GPT",
               "AI 编程实战",
               "blog"
-            ]
-          },
-          {
-            "id": "oschina_628ee45dcbaec1",
-            "title": "Replit 收购开源 AI 编程工具 Cline，斥资近亿美元买下 17 人团队",
-            "sourceId": "oschina",
-            "sourceName": "开源中国 OSCHINA",
-            "author": null,
-            "summary": "人均 650 万美元。这是 Replit 为 Cline 的 17 名工程师和研究员付出的“价格”。 12 月 16 日，Replit 总裁 Michele Catasta 向 The Information 独家确认了这笔收购。按一位知情人士的说法，成交价「距离 Cline 最近一轮 1.1 亿美元估值不太远」。折算下来，Replit 为每人支付的股票价值约 650 万美元。Replit 自己的私...",
-            "originalUrl": "https://www.oschina.net/news/504370/cline-joining-replit",
-            "publishedAt": "2026-12-17T07:55:29.000Z",
-            "likes": null,
-            "replies": null,
-            "views": null,
-            "tags": [
-              "Cline",
-              "AI 编程实战",
-              "开源项目",
-              "价格",
-              "开源",
-              "综合新闻"
             ]
           }
         ],
@@ -216,6 +260,45 @@
             ]
           },
           {
+            "id": "v2ex_1265810",
+            "title": "每天看那么多人吹 vibecoding，是无脑吹还是真的很厉害？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "c0011",
+            "summary": "今天我用过一段时间 claude+deepseek，ai 写的代码在比较小众方向上根本没法完全靠 ai 写对功能，有一些 bug 让 ai 反复改也改不对。例如 excel 插件，obsidian 插件。 另外一点，ai 写的前端代码和 python 后端代码都是一坨一坨的，尤其 python 代码，看起来太难理解。 我在想，真的有很多线上关键系统代码是用 vibe coding 出来的吗？ 经常看见有很多人说一年没…",
+            "originalUrl": "https://www.v2ex.com/t/1265810",
+            "publishedAt": "2026-12-18T12:24:27.000Z",
+            "likes": null,
+            "replies": 68,
+            "views": null,
+            "tags": [
+              "Claude",
+              "DeepSeek",
+              "AI 编程实战",
+              "前端开发",
+              "职场话题"
+            ]
+          },
+          {
+            "id": "v2ex_1265693",
+            "title": "野心勃勃的计划，我要做一个全新的移动端操作系统，做华为也没做到的事。",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "Facilis",
+            "summary": "https://github.com/619dev/velox-os 写代码的是 gpt 6.3 astra 欢迎大佬们多提意见",
+            "originalUrl": "https://www.v2ex.com/t/1265693",
+            "publishedAt": "2026-12-18T05:36:15.000Z",
+            "likes": null,
+            "replies": 53,
+            "views": null,
+            "tags": [
+              "GPT",
+              "开源项目",
+              "分享",
+              "分享创造"
+            ]
+          },
+          {
             "id": "juejin_7720476973432733736",
             "title": "用 GPT 6.3 Astra 和 Three.js 做一个 3D 太阳系，带孩子们逛一圈",
             "sourceId": "juejin",
@@ -226,7 +309,7 @@
             "publishedAt": "2026-12-18T15:36:20.000Z",
             "likes": 0,
             "replies": 0,
-            "views": 92,
+            "views": 93,
             "tags": [
               "GPT",
               "AI 编程实战",
@@ -250,51 +333,72 @@
               "后端开发",
               "blog"
             ]
-          },
+          }
+        ],
+        "devPractices": [
           {
-            "id": "juejin_7720312377870925858",
-            "title": "事业低谷到重启：Spring AI 工具调用（Tool Calling）：让大模型真正\"动手\"",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "小小程序猿_肥牛",
-            "summary": "只用文本生成的大模型，本质上是个聊天机器人；能查信息、能执行动作、能为了一个目标反复循环的模型，才叫 Agent。而把这两者区分开的，就是工具调用（Tool Calling） 。 它解决两类问题： 信",
-            "originalUrl": "https://juejin.cn/post/7720312377870925858",
-            "publishedAt": "2026-12-18T08:57:37.000Z",
-            "likes": 0,
-            "replies": 0,
-            "views": 83,
-            "tags": [
-              "AI Agent",
-              "后端开发",
-              "问题",
-              "解决",
-              "后端",
-              "程序员"
-            ]
-          },
-          {
-            "id": "oschina_4669a6e89313c8",
-            "title": "Termexo 0.25.0 发布，支持跨仓库审查代码和按需读取远程终端历史",
-            "sourceId": "oschina",
-            "sourceName": "开源中国 OSCHINA",
-            "author": null,
-            "summary": "Termexo 是一款采用 MIT 许可证的跨平台 AI 编程终端工作台。开发者可以在同一项目中并排运行 Codex CLI、Claude Code 和普通命令行，跟踪任务状态、恢复会话，也可以从手机接回正在运行的终端。 0.25.0 的 Git 窗口支持独立选择仓库。例如，前端项目的助手还在运行时，可以选择后端目录检查差异，无需改变前端终端的工作...",
-            "originalUrl": "https://www.oschina.net/news/504371",
-            "publishedAt": "2026-12-17T08:20:21.000Z",
+            "id": "v2ex_1265879",
+            "title": "做了个零依赖小工具 Replica，给 Claude Code / Codex 加个个人语风库和写后把关 Hook",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "iridite",
+            "summary": "平时用 Claude Code / Codex 写邮件、文档或简历，遇到两个老问题：一是它总喜欢往中文里塞套话和机翻病句，二是改稿时经常悄悄把具体数字或链接给删了。 之前试过各种去 AI 味 Prompt，短对话里经常被跳过，或者把我的口吻洗没了。所以用纯 Python 3.12+ 标准库零依赖写了个叫 Replica 的工具，主要干两件事： 1. 本地编译个人语风库：把过去的 .md 和 .eml 还有 Flomo…",
+            "originalUrl": "https://www.v2ex.com/t/1265879",
+            "publishedAt": "2026-12-19T04:21:21.000Z",
             "likes": null,
-            "replies": null,
+            "replies": 2,
             "views": null,
             "tags": [
               "Claude Code",
               "Codex",
               "Claude",
               "AI 编程实战",
-              "开源项目",
-              "更新"
+              "Python",
+              "问题"
             ]
-          }
-        ],
-        "devPractices": [
+          },
+          {
+            "id": "v2ex_1265750",
+            "title": "手头 Claude Ultra / Google Ultra / ChatGPT 周期末尾常有富余额度，免费帮 V 友的开源项目修 Bug / 提 PR",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "heyzen",
+            "summary": "开了 Claude Ultra、Google Ultra 和 ChatGPT 几个订阅，平时重度写代码，但到了每个周期最后几天还是经常用不完，过期清零挺可惜的。 与其浪费，不如把这些富余额度回馈给开源社区。如果你正在维护开源项目，有积压的缺陷、缺单元测试、难定位的 Bug 或者希望做一次深度排查 / Code Review，欢迎直接在回复里留下： 1. GitHub 仓库链接 2. 具体诉求（例如：某个 Issue/…",
+            "originalUrl": "https://www.v2ex.com/t/1265750",
+            "publishedAt": "2026-12-18T08:58:21.000Z",
+            "likes": null,
+            "replies": 16,
+            "views": null,
+            "tags": [
+              "GPT",
+              "Claude",
+              "开源项目",
+              "免费",
+              "额度",
+              "订阅"
+            ]
+          },
+          {
+            "id": "v2ex_1265880",
+            "title": "GPT6.3 能力测试，我实测了一下。包括用量，速度，出来的程序效果",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "silverdog",
+            "summary": "### 账号 GPT Pro 100 ``` 实测用量周的55%左右，用量个人觉得可以这个量挺多的（中间也混合着处理一些真题数据），感觉比claude5x 多一些。比gemini的多很多。Gemini 的 99美元的感觉不抗造。虽然里面有opus5.5 然后全程用的是6.3 Astra MAX，没用1.5x倍速 ``` 技术栈：python + react + 小程序原生语法 小程序+管理后台+API+web端（响应…",
+            "originalUrl": "https://www.v2ex.com/t/1265880",
+            "publishedAt": "2026-12-19T04:28:39.000Z",
+            "likes": null,
+            "replies": 1,
+            "views": null,
+            "tags": [
+              "GPT",
+              "Claude",
+              "Gemini",
+              "网站开发",
+              "微信小程序",
+              "实测"
+            ]
+          },
           {
             "id": "juejin_pin_7720529661302571049",
             "title": "昇腾910A的开源项目：MiniMax-H3 和 Qwen-Image 的踩坑与限制",
@@ -335,67 +439,6 @@
               "沸点",
               "大模型生态圈"
             ]
-          },
-          {
-            "id": "oschina_4669a6e89313c8",
-            "title": "Termexo 0.25.0 发布，支持跨仓库审查代码和按需读取远程终端历史",
-            "sourceId": "oschina",
-            "sourceName": "开源中国 OSCHINA",
-            "author": null,
-            "summary": "Termexo 是一款采用 MIT 许可证的跨平台 AI 编程终端工作台。开发者可以在同一项目中并排运行 Codex CLI、Claude Code 和普通命令行，跟踪任务状态、恢复会话，也可以从手机接回正在运行的终端。 0.25.0 的 Git 窗口支持独立选择仓库。例如，前端项目的助手还在运行时，可以选择后端目录检查差异，无需改变前端终端的工作...",
-            "originalUrl": "https://www.oschina.net/news/504371",
-            "publishedAt": "2026-12-17T08:20:21.000Z",
-            "likes": null,
-            "replies": null,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Codex",
-              "Claude",
-              "AI 编程实战",
-              "开源项目",
-              "更新"
-            ]
-          },
-          {
-            "id": "csdn_172609720",
-            "title": "Codex 与 ChatGPT：会话管理、记忆读写与学习环境隔离",
-            "sourceId": "csdn",
-            "sourceName": "CSDN",
-            "author": "Brookty",
-            "summary": "",
-            "originalUrl": "https://blog.csdn.net/2401_86112610/article/details/172609720",
-            "publishedAt": "2026-12-19T04:00:00.000Z",
-            "likes": 22,
-            "replies": 19,
-            "views": 707,
-            "tags": [
-              "Codex",
-              "GPT",
-              "AI 编程实战",
-              "blog"
-            ]
-          },
-          {
-            "id": "juejin_7720539858326650890",
-            "title": "ChatGPT 变笨了吗？社区 6 种「降智」检测法，我整理成了一张表（附糖果题答案）",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "afumu",
-            "summary": "ChatGPT 变笨了吗？社区里 6 种降智检测法，糖果题答案 21，有一半的「变笨」其实是额度用完的回落。",
-            "originalUrl": "https://juejin.cn/post/7720539858326650890",
-            "publishedAt": "2026-12-19T01:55:21.000Z",
-            "likes": 0,
-            "replies": 0,
-            "views": 41,
-            "tags": [
-              "GPT",
-              "AI 编程实战",
-              "额度",
-              "AI编程",
-              "OpenAI",
-              "AIGC"
-            ]
           }
         ],
         "openSourceProjects": [
@@ -405,8 +448,8 @@
             "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
             "url": "https://github.com/openclaw/openclaw",
             "language": "TypeScript",
-            "stars": 396423,
-            "latestVersion": null,
+            "stars": 396424,
+            "latestVersion": "v2026.12.15",
             "category": "AI Agent"
           },
           {
@@ -425,7 +468,7 @@
             "description": "Coding agent that runs in your terminal",
             "url": "https://github.com/openai/codex",
             "language": "Rust",
-            "stars": 139096,
+            "stars": 139095,
             "latestVersion": "rust-v0.179.0",
             "category": "AI 编程工具"
           },
@@ -452,6 +495,48 @@
         ],
         "worthReading": [
           {
+            "id": "v2ex_1265879",
+            "title": "做了个零依赖小工具 Replica，给 Claude Code / Codex 加个个人语风库和写后把关 Hook",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "iridite",
+            "summary": "平时用 Claude Code / Codex 写邮件、文档或简历，遇到两个老问题：一是它总喜欢往中文里塞套话和机翻病句，二是改稿时经常悄悄把具体数字或链接给删了。 之前试过各种去 AI 味 Prompt，短对话里经常被跳过，或者把我的口吻洗没了。所以用纯 Python 3.12+ 标准库零依赖写了个叫 Replica 的工具，主要干两件事： 1. 本地编译个人语风库：把过去的 .md 和 .eml 还有 Flomo…",
+            "originalUrl": "https://www.v2ex.com/t/1265879",
+            "publishedAt": "2026-12-19T04:21:21.000Z",
+            "likes": null,
+            "replies": 2,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "Python",
+              "问题"
+            ]
+          },
+          {
+            "id": "v2ex_1265880",
+            "title": "GPT6.3 能力测试，我实测了一下。包括用量，速度，出来的程序效果",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "silverdog",
+            "summary": "### 账号 GPT Pro 100 ``` 实测用量周的55%左右，用量个人觉得可以这个量挺多的（中间也混合着处理一些真题数据），感觉比claude5x 多一些。比gemini的多很多。Gemini 的 99美元的感觉不抗造。虽然里面有opus5.5 然后全程用的是6.3 Astra MAX，没用1.5x倍速 ``` 技术栈：python + react + 小程序原生语法 小程序+管理后台+API+web端（响应…",
+            "originalUrl": "https://www.v2ex.com/t/1265880",
+            "publishedAt": "2026-12-19T04:28:39.000Z",
+            "likes": null,
+            "replies": 1,
+            "views": null,
+            "tags": [
+              "GPT",
+              "Claude",
+              "Gemini",
+              "网站开发",
+              "微信小程序",
+              "实测"
+            ]
+          },
+          {
             "id": "juejin_pin_7720529661302571049",
             "title": "昇腾910A的开源项目：MiniMax-H3 和 Qwen-Image 的踩坑与限制",
             "sourceId": "juejin",
@@ -493,64 +578,23 @@
             ]
           },
           {
-            "id": "oschina_4669a6e89313c8",
-            "title": "Termexo 0.25.0 发布，支持跨仓库审查代码和按需读取远程终端历史",
-            "sourceId": "oschina",
-            "sourceName": "开源中国 OSCHINA",
-            "author": null,
-            "summary": "Termexo 是一款采用 MIT 许可证的跨平台 AI 编程终端工作台。开发者可以在同一项目中并排运行 Codex CLI、Claude Code 和普通命令行，跟踪任务状态、恢复会话，也可以从手机接回正在运行的终端。 0.25.0 的 Git 窗口支持独立选择仓库。例如，前端项目的助手还在运行时，可以选择后端目录检查差异，无需改变前端终端的工作...",
-            "originalUrl": "https://www.oschina.net/news/504371",
-            "publishedAt": "2026-12-17T08:20:21.000Z",
+            "id": "v2ex_1265862",
+            "title": "GPT Plus 用户也能免费使用 Skydive",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "eoeapp",
+            "summary": "今天打开 Codex，发现我的 Plus 账户也能用 Skydive 了。太神奇了。 ![图片](https://record-voice.toolsba.top/media/image-de731021ed3d.png)",
+            "originalUrl": "https://www.v2ex.com/t/1265862",
+            "publishedAt": "2026-12-19T02:43:46.000Z",
             "likes": null,
-            "replies": null,
+            "replies": 4,
             "views": null,
             "tags": [
-              "Claude Code",
               "Codex",
-              "Claude",
-              "AI 编程实战",
-              "开源项目",
-              "更新"
-            ]
-          },
-          {
-            "id": "juejin_7720539858326650890",
-            "title": "ChatGPT 变笨了吗？社区 6 种「降智」检测法，我整理成了一张表（附糖果题答案）",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "afumu",
-            "summary": "ChatGPT 变笨了吗？社区里 6 种降智检测法，糖果题答案 21，有一半的「变笨」其实是额度用完的回落。",
-            "originalUrl": "https://juejin.cn/post/7720539858326650890",
-            "publishedAt": "2026-12-19T01:55:21.000Z",
-            "likes": 0,
-            "replies": 0,
-            "views": 41,
-            "tags": [
               "GPT",
               "AI 编程实战",
-              "额度",
-              "AI编程",
-              "OpenAI",
-              "AIGC"
-            ]
-          },
-          {
-            "id": "segmentfault_dffe63cc448729",
-            "title": "怎么搭建一个可以有效识别大模型生成答案的全链路监测工具？",
-            "sourceId": "segmentfault",
-            "sourceName": "思否 SegmentFault",
-            "author": "重庆联石讯科技",
-            "summary": "我需要一个能监测大模型（比如豆包）的算法监测代码 请问怎么搭建这个结构，需要了解从改写到生成答案决定排序的全链路 比如某个品牌的权重分如何计算出来的 分别是哪些地方计算出来的 理由和依据是什么？ 用AI工具写过本地代码监测 无法计算出某个品牌的权重分与语义情况",
-            "originalUrl": "https://segmentfault.com/q/1010000048470120",
-            "publishedAt": "2026-12-18T01:21:54.000Z",
-            "likes": null,
-            "replies": null,
-            "views": null,
-            "tags": [
-              "豆包",
-              "问答",
-              "大模型",
-              "算法"
+              "免费",
+              "OpenAI"
             ]
           }
         ]
