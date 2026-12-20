@@ -1,58 +1,38 @@
 {
-  "updatedAt": "2026-12-20T04:52:33.736Z",
+  "updatedAt": "2026-12-20T12:02:50.574Z",
   "latestDate": "2026-12-20",
   "digests": [
     {
       "date": "2026-12-20",
-      "generatedAt": "2026-12-20T04:52:33.736Z",
+      "generatedAt": "2026-12-20T12:02:50.574Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 130 条真实社区帖子与 50 个开源项目自动汇总生成。",
+      "notice": "基于 159 条真实社区帖子与 51 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 130,
-        "recent48hCount": 130,
+        "totalPostsEvaluated": 159,
+        "recent48hCount": 159,
         "sourcesCount": 7,
         "projectsCount": 5
       },
       "sections": {
         "hotDiscussions": [
           {
-            "id": "csdn_172609720",
-            "title": "Codex 与 ChatGPT：会话管理、记忆读写与学习环境隔离",
+            "id": "csdn_172624397",
+            "title": "AstrBot 安卓版实战：手机部署DeepSeek大肥鱼、QQ人设与表情包插件",
             "sourceId": "csdn",
             "sourceName": "CSDN",
-            "author": "Brookty",
+            "author": "承渊政道",
             "summary": "",
-            "originalUrl": "https://blog.csdn.net/2401_86112610/article/details/172609720",
-            "publishedAt": "2026-12-19T04:00:00.000Z",
-            "likes": 22,
-            "replies": 19,
-            "views": 737,
+            "originalUrl": "https://blog.csdn.net/2401_87629362/article/details/172624397",
+            "publishedAt": "2026-12-20T11:00:00.000Z",
+            "likes": 27,
+            "replies": 30,
+            "views": 16935,
             "tags": [
-              "Codex",
-              "GPT",
-              "AI 编程实战",
+              "DeepSeek",
+              "产品部署",
+              "实战",
               "blog"
-            ]
-          },
-          {
-            "id": "v2ex_1265710",
-            "title": "求助帖：如果最大化利用 codex 和 antigravity 来提高高中生的成绩？",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "apollo007",
-            "summary": "目前孩子高二理科，平时大概 500 分，家里人希望他高考能冲到 600 分以上。现在提分进度有点慢，家里人挺着急的，我就琢磨着现在 AI 这么强大，能不能借助它来提高涨分效率？不知道各位有什么高见？ 目前我已经订阅了 Codex Plus 和 Antigravity 的 Pro 账号，如果有必要也可以进一步升级。但具体怎样才能充分利用好这些工具来提高成绩呢？实际操作的方法是什么？ 之前见过有人学滑雪，录下视频发给 C…",
-            "originalUrl": "https://www.v2ex.com/t/1265710",
-            "publishedAt": "2026-12-18T06:42:30.000Z",
-            "likes": null,
-            "replies": 42,
-            "views": null,
-            "tags": [
-              "Antigravity",
-              "Codex",
-              "AI 编程实战",
-              "订阅",
-              "问与答"
             ]
           },
           {
@@ -76,62 +56,75 @@
             ]
           },
           {
-            "id": "v2ex_1265750",
-            "title": "手头 Claude Ultra / Google Ultra / ChatGPT 周期末尾常有富余额度，免费帮 V 友的开源项目修 Bug / 提 PR",
+            "id": "v2ex_1266041",
+            "title": "Anthropic 一出事，站里都静悄悄？",
             "sourceId": "v2ex",
             "sourceName": "V2EX",
-            "author": "heyzen",
-            "summary": "开了 Claude Ultra、Google Ultra 和 ChatGPT 几个订阅，平时重度写代码，但到了每个周期最后几天还是经常用不完，过期清零挺可惜的。 与其浪费，不如把这些富余额度回馈给开源社区。如果你正在维护开源项目，有积压的缺陷、缺单元测试、难定位的 Bug 或者希望做一次深度排查 / Code Review，欢迎直接在回复里留下： 1. GitHub 仓库链接 2. 具体诉求（例如：某个 Issue/…",
-            "originalUrl": "https://www.v2ex.com/t/1265750",
-            "publishedAt": "2026-12-18T08:58:21.000Z",
+            "author": "1874w",
+            "summary": "## 起因： https://x.com/Sam_McCandlish/status/2134118897267728668 https://www.anthropic.com/news/expanding-safeguards-ai-research Anthropic 联合创始人兼首席架构师 Sam McCandlish 发了个推文，以及 Anthropic 官网中写明： - 他们早在 6 月就悄悄削弱了付费用户…",
+            "originalUrl": "https://www.v2ex.com/t/1266041",
+            "publishedAt": "2026-12-20T05:37:12.000Z",
             "likes": null,
-            "replies": 24,
+            "replies": 55,
             "views": null,
             "tags": [
-              "GPT",
-              "Claude",
-              "开源项目",
-              "免费",
-              "额度",
-              "订阅"
+              "Claude"
             ]
           },
           {
-            "id": "csdn_171668423",
-            "title": "【AI智能体】Codex 基于SDD实现智能问数平台项目实战详解",
-            "sourceId": "csdn",
-            "sourceName": "CSDN",
-            "author": "小码农叔叔",
-            "summary": "",
-            "originalUrl": "https://blog.csdn.net/zhangcongyi420/article/details/171668423",
-            "publishedAt": "2026-12-19T11:00:00.000Z",
-            "likes": 12,
-            "replies": 8,
-            "views": 299,
+            "id": "v2ex_1266069",
+            "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "Visoar",
+            "summary": "知识库截止日期是 24 年 6 月.. 这是哪个版本的 luna 😂 ![codex 截图](https://pbs.twimg.com/media/HZ-FEE_bAAA7dmd?format=jpg&name=large)",
+            "originalUrl": "https://www.v2ex.com/t/1266069",
+            "publishedAt": "2026-12-20T08:48:37.000Z",
+            "likes": null,
+            "replies": 14,
+            "views": null,
             "tags": [
               "Codex",
+              "GPT",
               "AI 编程实战",
-              "AI Agent",
-              "实战",
-              "blog"
+              "RAG",
+              "OpenAI"
             ]
           },
           {
-            "id": "csdn_172696969",
-            "title": "AI Agent 远程开发实战：SSH 断线任务不丢，用 tmux + 端口转发跑通 CLI 与网页调试",
+            "id": "v2ex_1265904",
+            "title": "有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "dylanyht",
+            "summary": "",
+            "originalUrl": "https://www.v2ex.com/t/1265904",
+            "publishedAt": "2026-12-19T07:02:41.000Z",
+            "likes": null,
+            "replies": 26,
+            "views": null,
+            "tags": [
+              "Claude",
+              "订阅",
+              "充值"
+            ]
+          },
+          {
+            "id": "csdn_172609720",
+            "title": "Codex 与 ChatGPT：会话管理、记忆读写与学习环境隔离",
             "sourceId": "csdn",
             "sourceName": "CSDN",
-            "author": "MSTcheng",
+            "author": "Brookty",
             "summary": "",
-            "originalUrl": "https://blog.csdn.net/2403_86779341/article/details/172696969",
+            "originalUrl": "https://blog.csdn.net/2401_86112610/article/details/172609720",
             "publishedAt": "2026-12-19T04:00:00.000Z",
-            "likes": 18,
-            "replies": 25,
-            "views": 563,
+            "likes": 22,
+            "replies": 19,
+            "views": 737,
             "tags": [
-              "网站开发",
-              "AI Agent",
-              "实战",
+              "Codex",
+              "GPT",
+              "AI 编程实战",
               "blog"
             ]
           }
@@ -266,21 +259,21 @@
             ]
           },
           {
-            "id": "csdn_172609720",
-            "title": "Codex 与 ChatGPT：会话管理、记忆读写与学习环境隔离",
+            "id": "csdn_172624397",
+            "title": "AstrBot 安卓版实战：手机部署DeepSeek大肥鱼、QQ人设与表情包插件",
             "sourceId": "csdn",
             "sourceName": "CSDN",
-            "author": "Brookty",
+            "author": "承渊政道",
             "summary": "",
-            "originalUrl": "https://blog.csdn.net/2401_86112610/article/details/172609720",
-            "publishedAt": "2026-12-19T04:00:00.000Z",
-            "likes": 22,
-            "replies": 19,
-            "views": 737,
+            "originalUrl": "https://blog.csdn.net/2401_87629362/article/details/172624397",
+            "publishedAt": "2026-12-20T11:00:00.000Z",
+            "likes": 27,
+            "replies": 30,
+            "views": 16935,
             "tags": [
-              "Codex",
-              "GPT",
-              "AI 编程实战",
+              "DeepSeek",
+              "产品部署",
+              "实战",
               "blog"
             ]
           },
@@ -304,20 +297,19 @@
             ]
           },
           {
-            "id": "csdn_172624342",
-            "title": "C++项目 从0实现基于LLM的微服务智能数据处理平台（六）：接口设计——HTTP API与微服务RPC通信协议",
-            "sourceId": "csdn",
-            "sourceName": "CSDN",
-            "author": "星恒随风",
-            "summary": "",
-            "originalUrl": "https://blog.csdn.net/Face_FeaR/article/details/172624342",
-            "publishedAt": "2026-12-20T04:00:00.000Z",
-            "likes": 16,
-            "replies": 15,
-            "views": 412,
+            "id": "v2ex_1266041",
+            "title": "Anthropic 一出事，站里都静悄悄？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "1874w",
+            "summary": "## 起因： https://x.com/Sam_McCandlish/status/2134118897267728668 https://www.anthropic.com/news/expanding-safeguards-ai-research Anthropic 联合创始人兼首席架构师 Sam McCandlish 发了个推文，以及 Anthropic 官网中写明： - 他们早在 6 月就悄悄削弱了付费用户…",
+            "originalUrl": "https://www.v2ex.com/t/1266041",
+            "publishedAt": "2026-12-20T05:37:12.000Z",
+            "likes": null,
+            "replies": 55,
+            "views": null,
             "tags": [
-              "后端开发",
-              "blog"
+              "Claude"
             ]
           },
           {
@@ -450,23 +442,43 @@
         ],
         "openSourceProjects": [
           {
-            "id": "github_openclaw_openclaw",
-            "name": "openclaw/openclaw",
-            "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
-            "url": "https://github.com/openclaw/openclaw",
-            "language": "TypeScript",
-            "stars": 396473,
-            "latestVersion": "v2026.12.16",
-            "category": "AI Agent"
-          },
-          {
             "id": "github_anomalyco_opencode",
             "name": "anomalyco/opencode",
             "description": "The open source coding agent.",
             "url": "https://github.com/anomalyco/opencode",
             "language": "Rust",
-            "stars": 234571,
-            "latestVersion": "v2.6.5",
+            "stars": 234653,
+            "latestVersion": "v2.6.6",
+            "category": "AI 编程工具"
+          },
+          {
+            "id": "github_openclaw_openclaw",
+            "name": "openclaw/openclaw",
+            "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+            "url": "https://github.com/openclaw/openclaw",
+            "language": "TypeScript",
+            "stars": 396498,
+            "latestVersion": "v2026.12.16",
+            "category": "AI Agent"
+          },
+          {
+            "id": "github_langgenius_dify",
+            "name": "langgenius/dify",
+            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
+            "url": "https://github.com/langgenius/dify",
+            "language": "Python",
+            "stars": 163381,
+            "latestVersion": "1.21.0",
+            "category": "AI 自动化工具"
+          },
+          {
+            "id": "github_continuedev_continue",
+            "name": "continuedev/continue",
+            "description": "open-source coding agent",
+            "url": "https://github.com/continuedev/continue",
+            "language": "TypeScript",
+            "stars": 36701,
+            "latestVersion": "v2.0.0-vscode",
             "category": "AI 编程工具"
           },
           {
@@ -475,28 +487,8 @@
             "description": "Coding agent that runs in your terminal",
             "url": "https://github.com/openai/codex",
             "language": "Rust",
-            "stars": 139229,
+            "stars": 139274,
             "latestVersion": "rust-v0.179.0",
-            "category": "AI 编程工具"
-          },
-          {
-            "id": "github_langgenius_dify",
-            "name": "langgenius/dify",
-            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
-            "url": "https://github.com/langgenius/dify",
-            "language": "Python",
-            "stars": 163362,
-            "latestVersion": "1.21.0",
-            "category": "AI 自动化工具"
-          },
-          {
-            "id": "github_google-gemini_gemini-cli",
-            "name": "google-gemini/gemini-cli",
-            "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-            "url": "https://github.com/google-gemini/gemini-cli",
-            "language": "TypeScript",
-            "stars": 110108,
-            "latestVersion": "v0.74.1",
             "category": "AI 编程工具"
           }
         ],
