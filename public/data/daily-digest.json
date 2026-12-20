@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-20T17:16:17.250Z",
+  "updatedAt": "2026-12-20T21:31:12.586Z",
   "latestDate": "2026-12-21",
   "digests": [
     {
       "date": "2026-12-21",
-      "generatedAt": "2026-12-20T17:16:17.250Z",
+      "generatedAt": "2026-12-20T21:31:12.586Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 183 条真实社区帖子与 51 个开源项目自动汇总生成。",
+      "notice": "基于 186 条真实社区帖子与 51 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 183,
-        "recent48hCount": 183,
+        "totalPostsEvaluated": 186,
+        "recent48hCount": 186,
         "sourcesCount": 8,
         "projectsCount": 5
       },
@@ -36,6 +36,22 @@
             ]
           },
           {
+            "id": "v2ex_1266041",
+            "title": "Anthropic 一出事，站里都静悄悄？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "1874w",
+            "summary": "## 起因： https://x.com/Sam_McCandlish/status/2134118897267728668 https://www.anthropic.com/news/expanding-safeguards-ai-research Anthropic 联合创始人兼首席架构师 Sam McCandlish 发了个推文，以及 Anthropic 官网中写明： - 他们早在 6 月就悄悄削弱了付费用户…",
+            "originalUrl": "https://www.v2ex.com/t/1266041",
+            "publishedAt": "2026-12-20T05:37:12.000Z",
+            "likes": null,
+            "replies": 62,
+            "views": null,
+            "tags": [
+              "Claude"
+            ]
+          },
+          {
             "id": "v2ex_1266069",
             "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
             "sourceId": "v2ex",
@@ -53,22 +69,6 @@
               "AI 编程实战",
               "RAG",
               "OpenAI"
-            ]
-          },
-          {
-            "id": "v2ex_1266041",
-            "title": "Anthropic 一出事，站里都静悄悄？",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "1874w",
-            "summary": "## 起因： https://x.com/Sam_McCandlish/status/2134118897267728668 https://www.anthropic.com/news/expanding-safeguards-ai-research Anthropic 联合创始人兼首席架构师 Sam McCandlish 发了个推文，以及 Anthropic 官网中写明： - 他们早在 6 月就悄悄削弱了付费用户…",
-            "originalUrl": "https://www.v2ex.com/t/1266041",
-            "publishedAt": "2026-12-20T05:37:12.000Z",
-            "likes": null,
-            "replies": 60,
-            "views": null,
-            "tags": [
-              "Claude"
             ]
           },
           {
@@ -309,7 +309,7 @@
             "originalUrl": "https://www.v2ex.com/t/1266041",
             "publishedAt": "2026-12-20T05:37:12.000Z",
             "likes": null,
-            "replies": 60,
+            "replies": 62,
             "views": null,
             "tags": [
               "Claude"
@@ -338,6 +338,27 @@
           }
         ],
         "devPractices": [
+          {
+            "id": "v2ex_1266133",
+            "title": "Claude vs. ChatGPT vs. Gemini 谁在项目跨语言重写方面更优秀一些？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "AkaGhost",
+            "summary": "背景：有一个 Java 25 的[项目](https://github.com/PBH-BTN/PeerBanHelper)，想要迁移到 Golang（没错，绝对不是 Rust），体量不大但并不是标准的 CRUD 项目（尽管用了些 Spring 的组件）。 结果问题来了：三家的模型在迁移一般 SpringBoot 的标准增删改查的项目的时候都做得相当完美，但碰到我这种野路子项目历史包袱沉重业务逻辑复杂甚至部分功能依赖…",
+            "originalUrl": "https://www.v2ex.com/t/1266133",
+            "publishedAt": "2026-12-20T19:28:45.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "GPT",
+              "Claude",
+              "Gemini",
+              "开源项目",
+              "后端开发",
+              "问题"
+            ]
+          },
           {
             "id": "v2ex_1266105",
             "title": "今天对比了一下 gpt-6.3-astra 和 gemini 4 neon",
@@ -421,27 +442,6 @@
               "实测",
               "体验"
             ]
-          },
-          {
-            "id": "cnblogs_61c35fac762886",
-            "title": "Go (Kratos) + React 单镜像自托管 AI API 网关实战：一套 Docker 统一接管 Claude Code、Cursor 与 OpenAI SDK 的双协议转换、Key 池容灾与额度治理 - 风清扬 No.1",
-            "sourceId": "cnblogs",
-            "sourceName": "博客园",
-            "author": "风清扬 No.1",
-            "summary": "团队里同时用 Claude Code、Cursor、Codex 和 OpenAI SDK 之后，很快会出现几个绕不开的问题： 上游 API Key 被复制到每个人的电脑和配置文件里，谁泄露了都很难追查； 每个工具说的协议不一样，Claude Code 走 Anthropic Messages，Cur",
-            "originalUrl": "https://www.cnblogs.com/fengqingyangNo1/p/24022897",
-            "publishedAt": "2026-12-19T10:17:00.000Z",
-            "likes": null,
-            "replies": null,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Codex",
-              "Cursor",
-              "GPT",
-              "Claude",
-              "AI 编程实战"
-            ]
           }
         ],
         "openSourceProjects": [
@@ -451,29 +451,9 @@
             "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
             "url": "https://github.com/openclaw/openclaw",
             "language": "TypeScript",
-            "stars": 396525,
+            "stars": 396530,
             "latestVersion": "v2026.12.16",
             "category": "AI Agent"
-          },
-          {
-            "id": "github_langgenius_dify",
-            "name": "langgenius/dify",
-            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
-            "url": "https://github.com/langgenius/dify",
-            "language": "Python",
-            "stars": 163399,
-            "latestVersion": "1.21.0",
-            "category": "AI 自动化工具"
-          },
-          {
-            "id": "github_anomalyco_opencode",
-            "name": "anomalyco/opencode",
-            "description": "The open source coding agent.",
-            "url": "https://github.com/anomalyco/opencode",
-            "language": "Rust",
-            "stars": 234726,
-            "latestVersion": "v2.6.6",
-            "category": "AI 编程工具"
           },
           {
             "id": "github_openai_codex",
@@ -481,22 +461,63 @@
             "description": "Coding agent that runs in your terminal",
             "url": "https://github.com/openai/codex",
             "language": "Rust",
-            "stars": 139321,
+            "stars": 139340,
             "latestVersion": "rust-v0.179.0",
             "category": "AI 编程工具"
           },
           {
-            "id": "github_continuedev_continue",
-            "name": "continuedev/continue",
-            "description": "open-source coding agent",
-            "url": "https://github.com/continuedev/continue",
+            "id": "github_vercel_ai",
+            "name": "vercel/ai",
+            "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
+            "url": "https://github.com/vercel/ai",
             "language": "TypeScript",
-            "stars": 36701,
-            "latestVersion": "v2.0.0-vscode",
+            "stars": 28663,
+            "latestVersion": "@ai-sdk/vue@3.0.351",
+            "category": "AI 编程框架"
+          },
+          {
+            "id": "github_anomalyco_opencode",
+            "name": "anomalyco/opencode",
+            "description": "The open source coding agent.",
+            "url": "https://github.com/anomalyco/opencode",
+            "language": "Rust",
+            "stars": 234777,
+            "latestVersion": "v2.6.6",
             "category": "AI 编程工具"
+          },
+          {
+            "id": "github_langgenius_dify",
+            "name": "langgenius/dify",
+            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
+            "url": "https://github.com/langgenius/dify",
+            "language": "Python",
+            "stars": 163405,
+            "latestVersion": "1.21.0",
+            "category": "AI 自动化工具"
           }
         ],
         "worthReading": [
+          {
+            "id": "v2ex_1266133",
+            "title": "Claude vs. ChatGPT vs. Gemini 谁在项目跨语言重写方面更优秀一些？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "AkaGhost",
+            "summary": "背景：有一个 Java 25 的[项目](https://github.com/PBH-BTN/PeerBanHelper)，想要迁移到 Golang（没错，绝对不是 Rust），体量不大但并不是标准的 CRUD 项目（尽管用了些 Spring 的组件）。 结果问题来了：三家的模型在迁移一般 SpringBoot 的标准增删改查的项目的时候都做得相当完美，但碰到我这种野路子项目历史包袱沉重业务逻辑复杂甚至部分功能依赖…",
+            "originalUrl": "https://www.v2ex.com/t/1266133",
+            "publishedAt": "2026-12-20T19:28:45.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "GPT",
+              "Claude",
+              "Gemini",
+              "开源项目",
+              "后端开发",
+              "问题"
+            ]
+          },
           {
             "id": "juejin_pin_7720699515728887842",
             "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
@@ -579,27 +600,6 @@
               "GPT",
               "Claude",
               "AI 编程实战"
-            ]
-          },
-          {
-            "id": "v2ex_1265879",
-            "title": "做了个零依赖小工具 Replica，给 Claude Code / Codex 加个个人语风库和写后把关 Hook",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "iridite",
-            "summary": "平时用 Claude Code / Codex 写邮件、文档或简历，遇到两个老问题：一是它总喜欢往中文里塞套话和机翻病句，二是改稿时经常悄悄把具体数字或链接给删了。 之前试过各种去 AI 味 Prompt，短对话里经常被跳过，或者把我的口吻洗没了。所以用纯 Python 3.12+ 标准库零依赖写了个叫 Replica 的工具，主要干两件事： 1. 本地编译个人语风库：把过去的 .md 和 .eml 还有 Flomo…",
-            "originalUrl": "https://www.v2ex.com/t/1265879",
-            "publishedAt": "2026-12-19T04:21:21.000Z",
-            "likes": null,
-            "replies": 2,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Codex",
-              "Claude",
-              "AI 编程实战",
-              "Python",
-              "问题"
             ]
           }
         ]

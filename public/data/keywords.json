@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-20T17:16:17.251Z",
+  "updatedAt": "2026-12-20T21:31:12.587Z",
   "trending": [
     {
       "keyword": "GPT",
-      "count": 61
-    },
-    {
-      "keyword": "AI Agent",
-      "count": 55
-    },
-    {
-      "keyword": "AI 编程实战",
-      "count": 54
+      "count": 62
     },
     {
       "keyword": "Claude",
-      "count": 53
+      "count": 56
+    },
+    {
+      "keyword": "AI 编程实战",
+      "count": 56
+    },
+    {
+      "keyword": "AI Agent",
+      "count": 56
     },
     {
       "keyword": "开源项目",
-      "count": 41
+      "count": 42
     },
     {
       "keyword": "沸点",
@@ -35,11 +35,15 @@
     },
     {
       "keyword": "Gemini",
-      "count": 28
+      "count": 29
     },
     {
       "keyword": "问题",
-      "count": 24
+      "count": 25
+    },
+    {
+      "keyword": "Claude Code",
+      "count": 22
     },
     {
       "keyword": "开源",
@@ -47,11 +51,7 @@
     },
     {
       "keyword": "后端开发",
-      "count": 20
-    },
-    {
-      "keyword": "Claude Code",
-      "count": 20
+      "count": 21
     },
     {
       "keyword": "更新",
@@ -86,16 +86,16 @@
       "count": 15
     },
     {
+      "keyword": "推广",
+      "count": 13
+    },
+    {
       "keyword": "DeepSeek",
       "count": 13
     },
     {
       "keyword": "Agent",
       "count": 13
-    },
-    {
-      "keyword": "豆包",
-      "count": 12
     }
   ],
   "suggestedKeywords": [
