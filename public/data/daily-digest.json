@@ -1,7 +1,610 @@
 {
-  "updatedAt": "2026-12-20T12:02:50.574Z",
-  "latestDate": "2026-12-20",
+  "updatedAt": "2026-12-20T17:16:17.250Z",
+  "latestDate": "2026-12-21",
   "digests": [
+    {
+      "date": "2026-12-21",
+      "generatedAt": "2026-12-20T17:16:17.250Z",
+      "windowLabel": "最近 48 小时",
+      "insufficientData": false,
+      "notice": "基于 183 条真实社区帖子与 51 个开源项目自动汇总生成。",
+      "stats": {
+        "totalPostsEvaluated": 183,
+        "recent48hCount": 183,
+        "sourcesCount": 8,
+        "projectsCount": 5
+      },
+      "sections": {
+        "hotDiscussions": [
+          {
+            "id": "csdn_172624397",
+            "title": "AstrBot 安卓版实战：手机部署DeepSeek大肥鱼、QQ人设与表情包插件",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "承渊政道",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/2401_87629362/article/details/172624397",
+            "publishedAt": "2026-12-20T11:00:00.000Z",
+            "likes": 28,
+            "replies": 31,
+            "views": 16948,
+            "tags": [
+              "DeepSeek",
+              "产品部署",
+              "实战",
+              "blog"
+            ]
+          },
+          {
+            "id": "v2ex_1266069",
+            "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "Visoar",
+            "summary": "知识库截止日期是 24 年 6 月.. 这是哪个版本的 luna 😂 ![codex 截图](https://pbs.twimg.com/media/HZ-FEE_bAAA7dmd?format=jpg&name=large)",
+            "originalUrl": "https://www.v2ex.com/t/1266069",
+            "publishedAt": "2026-12-20T08:48:37.000Z",
+            "likes": null,
+            "replies": 20,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "AI 编程实战",
+              "RAG",
+              "OpenAI"
+            ]
+          },
+          {
+            "id": "v2ex_1266041",
+            "title": "Anthropic 一出事，站里都静悄悄？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "1874w",
+            "summary": "## 起因： https://x.com/Sam_McCandlish/status/2134118897267728668 https://www.anthropic.com/news/expanding-safeguards-ai-research Anthropic 联合创始人兼首席架构师 Sam McCandlish 发了个推文，以及 Anthropic 官网中写明： - 他们早在 6 月就悄悄削弱了付费用户…",
+            "originalUrl": "https://www.v2ex.com/t/1266041",
+            "publishedAt": "2026-12-20T05:37:12.000Z",
+            "likes": null,
+            "replies": 60,
+            "views": null,
+            "tags": [
+              "Claude"
+            ]
+          },
+          {
+            "id": "v2ex_1266105",
+            "title": "今天对比了一下 gpt-6.3-astra 和 gemini 4 neon",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "jinweijie",
+            "summary": "目标是重写 RustDesk，环境是 Codex 和 Gemini 的 cli 完全是一样的条件，我把 RustDesk 代码全部下载让它们参考，然后再告诉它们其他已有 rust 项目的位置，让他们按照之前 rust 项目的风格、实践实现。 以下是第一版出来的对比: neon 写的第一版就能跑通，astra 写的什么都不是。 ![对比](https://i.imgur.com/9r8rwYP.png) 差距太大了。",
+            "originalUrl": "https://www.v2ex.com/t/1266105",
+            "publishedAt": "2026-12-20T13:57:45.000Z",
+            "likes": null,
+            "replies": 8,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "Gemini",
+              "AI 编程实战",
+              "后端开发",
+              "对比"
+            ]
+          },
+          {
+            "id": "v2ex_1266032",
+            "title": "为了充分利用 Gemini Ultra 订阅，做了个工具利用 Google Drive 给电脑扩容 30T 的磁盘空间，性能极其强悍",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "plqws",
+            "summary": "分享一下最近用 Go 写的一个开源工具 **Hollow**。 仓库地址：https://github.com/wspl/hollow 协议采用 MIT + NO CLAUDE License (MITNC-1.0)，支持 macOS / Linux / Windows。 ### 背景 手上持有的 Gemini Ultra 20x 订阅附带了 30TB 的 Google Drive 空间，平日里基本上用不完。而 Ma…",
+            "originalUrl": "https://www.v2ex.com/t/1266032",
+            "publishedAt": "2026-12-20T04:27:21.000Z",
+            "likes": null,
+            "replies": 18,
+            "views": null,
+            "tags": [
+              "Claude",
+              "Gemini",
+              "开源项目",
+              "后端开发",
+              "分享",
+              "订阅"
+            ]
+          },
+          {
+            "id": "v2ex_1265904",
+            "title": "有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "dylanyht",
+            "summary": "",
+            "originalUrl": "https://www.v2ex.com/t/1265904",
+            "publishedAt": "2026-12-19T07:02:41.000Z",
+            "likes": null,
+            "replies": 26,
+            "views": null,
+            "tags": [
+              "Claude",
+              "订阅",
+              "充值"
+            ]
+          }
+        ],
+        "toolUpdates": [
+          {
+            "id": "v2ex_1266105",
+            "title": "今天对比了一下 gpt-6.3-astra 和 gemini 4 neon",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "jinweijie",
+            "summary": "目标是重写 RustDesk，环境是 Codex 和 Gemini 的 cli 完全是一样的条件，我把 RustDesk 代码全部下载让它们参考，然后再告诉它们其他已有 rust 项目的位置，让他们按照之前 rust 项目的风格、实践实现。 以下是第一版出来的对比: neon 写的第一版就能跑通，astra 写的什么都不是。 ![对比](https://i.imgur.com/9r8rwYP.png) 差距太大了。",
+            "originalUrl": "https://www.v2ex.com/t/1266105",
+            "publishedAt": "2026-12-20T13:57:45.000Z",
+            "likes": null,
+            "replies": 8,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "Gemini",
+              "AI 编程实战",
+              "后端开发",
+              "对比"
+            ]
+          },
+          {
+            "id": "juejin_pin_7720699515728887842",
+            "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "科技热点",
+            "summary": "#每日快讯# e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤 e2e（原名 TesterArmy）是一款开源的代理式测试框架，其开发团队近日宣布了 0.23 版本。该版本允许开发者通过现有的 Claude Code 或 Codex 订阅来运行代理驱动的测试步骤，而无需单独的模型 API 密钥。该版本由框…",
+            "originalUrl": "https://juejin.cn/pin/7720699515728887842",
+            "publishedAt": "2026-12-20T03:00:04.000Z",
+            "likes": 1,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "开源项目",
+              "订阅"
+            ]
+          },
+          {
+            "id": "v2ex_1265960",
+            "title": "最新 deepseek 1214 免费薅",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "kidult",
+            "summary": "商汤小浣熊送 12000 积分，约等于 9600 万 token 的 DeepSeek 用量 先说结论：通过邀请链接注册商汤小浣熊，新用户最高能拿 12000 积分。不付费也能拿满 10000 分，积分有效期 1 年。 这积分到底值多少？ 小浣熊官方界面不露模型名，但它的模型网关是 OpenAI 兼容接口，社区已经实测把登录态包成本地 API 网关，接进 Claude Code / Codex 使用，模型目录里有 D…",
+            "originalUrl": "https://www.v2ex.com/t/1265960",
+            "publishedAt": "2026-12-19T12:30:22.000Z",
+            "likes": null,
+            "replies": 3,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "GPT",
+              "Claude",
+              "DeepSeek",
+              "AI 编程实战"
+            ]
+          },
+          {
+            "id": "juejin_7720565597180280866",
+            "title": "腾讯版 Claude Code 正式更名 WorkBuddy Code（附实测）",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "苍何",
+            "summary": "我也把自己电脑上的 CodeBuddy 更新到了最新版本，针对这次升级的几个重点能力做了一轮实测，给大家分享一下体验。",
+            "originalUrl": "https://juejin.cn/post/7720565597180280866",
+            "publishedAt": "2026-12-19T11:02:13.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 19,
+            "tags": [
+              "Claude Code",
+              "其他工具",
+              "Claude",
+              "AI 编程实战",
+              "实测",
+              "体验"
+            ]
+          },
+          {
+            "id": "cnblogs_61c35fac762886",
+            "title": "Go (Kratos) + React 单镜像自托管 AI API 网关实战：一套 Docker 统一接管 Claude Code、Cursor 与 OpenAI SDK 的双协议转换、Key 池容灾与额度治理 - 风清扬 No.1",
+            "sourceId": "cnblogs",
+            "sourceName": "博客园",
+            "author": "风清扬 No.1",
+            "summary": "团队里同时用 Claude Code、Cursor、Codex 和 OpenAI SDK 之后，很快会出现几个绕不开的问题： 上游 API Key 被复制到每个人的电脑和配置文件里，谁泄露了都很难追查； 每个工具说的协议不一样，Claude Code 走 Anthropic Messages，Cur",
+            "originalUrl": "https://www.cnblogs.com/fengqingyangNo1/p/24022897",
+            "publishedAt": "2026-12-19T10:17:00.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "GPT",
+              "Claude",
+              "AI 编程实战"
+            ]
+          }
+        ],
+        "modelDiscussions": [
+          {
+            "id": "cnblogs_61c35fac762886",
+            "title": "Go (Kratos) + React 单镜像自托管 AI API 网关实战：一套 Docker 统一接管 Claude Code、Cursor 与 OpenAI SDK 的双协议转换、Key 池容灾与额度治理 - 风清扬 No.1",
+            "sourceId": "cnblogs",
+            "sourceName": "博客园",
+            "author": "风清扬 No.1",
+            "summary": "团队里同时用 Claude Code、Cursor、Codex 和 OpenAI SDK 之后，很快会出现几个绕不开的问题： 上游 API Key 被复制到每个人的电脑和配置文件里，谁泄露了都很难追查； 每个工具说的协议不一样，Claude Code 走 Anthropic Messages，Cur",
+            "originalUrl": "https://www.cnblogs.com/fengqingyangNo1/p/24022897",
+            "publishedAt": "2026-12-19T10:17:00.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "GPT",
+              "Claude",
+              "AI 编程实战"
+            ]
+          },
+          {
+            "id": "csdn_172624397",
+            "title": "AstrBot 安卓版实战：手机部署DeepSeek大肥鱼、QQ人设与表情包插件",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "承渊政道",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/2401_87629362/article/details/172624397",
+            "publishedAt": "2026-12-20T11:00:00.000Z",
+            "likes": 28,
+            "replies": 31,
+            "views": 16948,
+            "tags": [
+              "DeepSeek",
+              "产品部署",
+              "实战",
+              "blog"
+            ]
+          },
+          {
+            "id": "infoq_5861ee39a4f8ec",
+            "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+            "sourceId": "infoq",
+            "sourceName": "InfoQ 中文",
+            "author": "作者：Daniel Curtis",
+            "summary": "点击查看原文>",
+            "originalUrl": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r",
+            "publishedAt": "2026-12-20T10:00:00.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战"
+            ]
+          },
+          {
+            "id": "v2ex_1266041",
+            "title": "Anthropic 一出事，站里都静悄悄？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "1874w",
+            "summary": "## 起因： https://x.com/Sam_McCandlish/status/2134118897267728668 https://www.anthropic.com/news/expanding-safeguards-ai-research Anthropic 联合创始人兼首席架构师 Sam McCandlish 发了个推文，以及 Anthropic 官网中写明： - 他们早在 6 月就悄悄削弱了付费用户…",
+            "originalUrl": "https://www.v2ex.com/t/1266041",
+            "publishedAt": "2026-12-20T05:37:12.000Z",
+            "likes": null,
+            "replies": 60,
+            "views": null,
+            "tags": [
+              "Claude"
+            ]
+          },
+          {
+            "id": "cnblogs_1ac3980f4f63ed",
+            "title": "为什么越来越多人用Orca？ - 苏三说技术",
+            "sourceId": "cnblogs",
+            "sourceName": "博客园",
+            "author": "苏三说技术",
+            "summary": "前言 不知道你有没有遇到过这种场景：你同时开着三个终端，一个跑着 Claude Code 在修 bug，一个跑着 Codex 在升依赖，还有一个跑着 Gemini 在写新功能。 三个窗口来回切，切着切着就忘了哪个分支对应哪个任务。 更糟的是，两个 Agent 改到了同一个文件，冲突了，你得手动去解。",
+            "originalUrl": "https://www.cnblogs.com/12lisu/p/24028220",
+            "publishedAt": "2026-12-20T09:12:00.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "Gemini",
+              "AI 编程实战",
+              "AI Agent"
+            ]
+          }
+        ],
+        "devPractices": [
+          {
+            "id": "v2ex_1266105",
+            "title": "今天对比了一下 gpt-6.3-astra 和 gemini 4 neon",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "jinweijie",
+            "summary": "目标是重写 RustDesk，环境是 Codex 和 Gemini 的 cli 完全是一样的条件，我把 RustDesk 代码全部下载让它们参考，然后再告诉它们其他已有 rust 项目的位置，让他们按照之前 rust 项目的风格、实践实现。 以下是第一版出来的对比: neon 写的第一版就能跑通，astra 写的什么都不是。 ![对比](https://i.imgur.com/9r8rwYP.png) 差距太大了。",
+            "originalUrl": "https://www.v2ex.com/t/1266105",
+            "publishedAt": "2026-12-20T13:57:45.000Z",
+            "likes": null,
+            "replies": 8,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "Gemini",
+              "AI 编程实战",
+              "后端开发",
+              "对比"
+            ]
+          },
+          {
+            "id": "juejin_pin_7720699515728887842",
+            "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "科技热点",
+            "summary": "#每日快讯# e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤 e2e（原名 TesterArmy）是一款开源的代理式测试框架，其开发团队近日宣布了 0.23 版本。该版本允许开发者通过现有的 Claude Code 或 Codex 订阅来运行代理驱动的测试步骤，而无需单独的模型 API 密钥。该版本由框…",
+            "originalUrl": "https://juejin.cn/pin/7720699515728887842",
+            "publishedAt": "2026-12-20T03:00:04.000Z",
+            "likes": 1,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "开源项目",
+              "订阅"
+            ]
+          },
+          {
+            "id": "v2ex_1265960",
+            "title": "最新 deepseek 1214 免费薅",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "kidult",
+            "summary": "商汤小浣熊送 12000 积分，约等于 9600 万 token 的 DeepSeek 用量 先说结论：通过邀请链接注册商汤小浣熊，新用户最高能拿 12000 积分。不付费也能拿满 10000 分，积分有效期 1 年。 这积分到底值多少？ 小浣熊官方界面不露模型名，但它的模型网关是 OpenAI 兼容接口，社区已经实测把登录态包成本地 API 网关，接进 Claude Code / Codex 使用，模型目录里有 D…",
+            "originalUrl": "https://www.v2ex.com/t/1265960",
+            "publishedAt": "2026-12-19T12:30:22.000Z",
+            "likes": null,
+            "replies": 3,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "GPT",
+              "Claude",
+              "DeepSeek",
+              "AI 编程实战"
+            ]
+          },
+          {
+            "id": "juejin_7720565597180280866",
+            "title": "腾讯版 Claude Code 正式更名 WorkBuddy Code（附实测）",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "苍何",
+            "summary": "我也把自己电脑上的 CodeBuddy 更新到了最新版本，针对这次升级的几个重点能力做了一轮实测，给大家分享一下体验。",
+            "originalUrl": "https://juejin.cn/post/7720565597180280866",
+            "publishedAt": "2026-12-19T11:02:13.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 19,
+            "tags": [
+              "Claude Code",
+              "其他工具",
+              "Claude",
+              "AI 编程实战",
+              "实测",
+              "体验"
+            ]
+          },
+          {
+            "id": "cnblogs_61c35fac762886",
+            "title": "Go (Kratos) + React 单镜像自托管 AI API 网关实战：一套 Docker 统一接管 Claude Code、Cursor 与 OpenAI SDK 的双协议转换、Key 池容灾与额度治理 - 风清扬 No.1",
+            "sourceId": "cnblogs",
+            "sourceName": "博客园",
+            "author": "风清扬 No.1",
+            "summary": "团队里同时用 Claude Code、Cursor、Codex 和 OpenAI SDK 之后，很快会出现几个绕不开的问题： 上游 API Key 被复制到每个人的电脑和配置文件里，谁泄露了都很难追查； 每个工具说的协议不一样，Claude Code 走 Anthropic Messages，Cur",
+            "originalUrl": "https://www.cnblogs.com/fengqingyangNo1/p/24022897",
+            "publishedAt": "2026-12-19T10:17:00.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "GPT",
+              "Claude",
+              "AI 编程实战"
+            ]
+          }
+        ],
+        "openSourceProjects": [
+          {
+            "id": "github_openclaw_openclaw",
+            "name": "openclaw/openclaw",
+            "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+            "url": "https://github.com/openclaw/openclaw",
+            "language": "TypeScript",
+            "stars": 396525,
+            "latestVersion": "v2026.12.16",
+            "category": "AI Agent"
+          },
+          {
+            "id": "github_langgenius_dify",
+            "name": "langgenius/dify",
+            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
+            "url": "https://github.com/langgenius/dify",
+            "language": "Python",
+            "stars": 163399,
+            "latestVersion": "1.21.0",
+            "category": "AI 自动化工具"
+          },
+          {
+            "id": "github_anomalyco_opencode",
+            "name": "anomalyco/opencode",
+            "description": "The open source coding agent.",
+            "url": "https://github.com/anomalyco/opencode",
+            "language": "Rust",
+            "stars": 234726,
+            "latestVersion": "v2.6.6",
+            "category": "AI 编程工具"
+          },
+          {
+            "id": "github_openai_codex",
+            "name": "openai/codex",
+            "description": "Coding agent that runs in your terminal",
+            "url": "https://github.com/openai/codex",
+            "language": "Rust",
+            "stars": 139321,
+            "latestVersion": "rust-v0.179.0",
+            "category": "AI 编程工具"
+          },
+          {
+            "id": "github_continuedev_continue",
+            "name": "continuedev/continue",
+            "description": "open-source coding agent",
+            "url": "https://github.com/continuedev/continue",
+            "language": "TypeScript",
+            "stars": 36701,
+            "latestVersion": "v2.0.0-vscode",
+            "category": "AI 编程工具"
+          }
+        ],
+        "worthReading": [
+          {
+            "id": "juejin_pin_7720699515728887842",
+            "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "科技热点",
+            "summary": "#每日快讯# e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤 e2e（原名 TesterArmy）是一款开源的代理式测试框架，其开发团队近日宣布了 0.23 版本。该版本允许开发者通过现有的 Claude Code 或 Codex 订阅来运行代理驱动的测试步骤，而无需单独的模型 API 密钥。该版本由框…",
+            "originalUrl": "https://juejin.cn/pin/7720699515728887842",
+            "publishedAt": "2026-12-20T03:00:04.000Z",
+            "likes": 1,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "开源项目",
+              "订阅"
+            ]
+          },
+          {
+            "id": "v2ex_1265960",
+            "title": "最新 deepseek 1214 免费薅",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "kidult",
+            "summary": "商汤小浣熊送 12000 积分，约等于 9600 万 token 的 DeepSeek 用量 先说结论：通过邀请链接注册商汤小浣熊，新用户最高能拿 12000 积分。不付费也能拿满 10000 分，积分有效期 1 年。 这积分到底值多少？ 小浣熊官方界面不露模型名，但它的模型网关是 OpenAI 兼容接口，社区已经实测把登录态包成本地 API 网关，接进 Claude Code / Codex 使用，模型目录里有 D…",
+            "originalUrl": "https://www.v2ex.com/t/1265960",
+            "publishedAt": "2026-12-19T12:30:22.000Z",
+            "likes": null,
+            "replies": 3,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "GPT",
+              "Claude",
+              "DeepSeek",
+              "AI 编程实战"
+            ]
+          },
+          {
+            "id": "juejin_7720565597180280866",
+            "title": "腾讯版 Claude Code 正式更名 WorkBuddy Code（附实测）",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "苍何",
+            "summary": "我也把自己电脑上的 CodeBuddy 更新到了最新版本，针对这次升级的几个重点能力做了一轮实测，给大家分享一下体验。",
+            "originalUrl": "https://juejin.cn/post/7720565597180280866",
+            "publishedAt": "2026-12-19T11:02:13.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 19,
+            "tags": [
+              "Claude Code",
+              "其他工具",
+              "Claude",
+              "AI 编程实战",
+              "实测",
+              "体验"
+            ]
+          },
+          {
+            "id": "cnblogs_61c35fac762886",
+            "title": "Go (Kratos) + React 单镜像自托管 AI API 网关实战：一套 Docker 统一接管 Claude Code、Cursor 与 OpenAI SDK 的双协议转换、Key 池容灾与额度治理 - 风清扬 No.1",
+            "sourceId": "cnblogs",
+            "sourceName": "博客园",
+            "author": "风清扬 No.1",
+            "summary": "团队里同时用 Claude Code、Cursor、Codex 和 OpenAI SDK 之后，很快会出现几个绕不开的问题： 上游 API Key 被复制到每个人的电脑和配置文件里，谁泄露了都很难追查； 每个工具说的协议不一样，Claude Code 走 Anthropic Messages，Cur",
+            "originalUrl": "https://www.cnblogs.com/fengqingyangNo1/p/24022897",
+            "publishedAt": "2026-12-19T10:17:00.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "GPT",
+              "Claude",
+              "AI 编程实战"
+            ]
+          },
+          {
+            "id": "v2ex_1265879",
+            "title": "做了个零依赖小工具 Replica，给 Claude Code / Codex 加个个人语风库和写后把关 Hook",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "iridite",
+            "summary": "平时用 Claude Code / Codex 写邮件、文档或简历，遇到两个老问题：一是它总喜欢往中文里塞套话和机翻病句，二是改稿时经常悄悄把具体数字或链接给删了。 之前试过各种去 AI 味 Prompt，短对话里经常被跳过，或者把我的口吻洗没了。所以用纯 Python 3.12+ 标准库零依赖写了个叫 Replica 的工具，主要干两件事： 1. 本地编译个人语风库：把过去的 .md 和 .eml 还有 Flomo…",
+            "originalUrl": "https://www.v2ex.com/t/1265879",
+            "publishedAt": "2026-12-19T04:21:21.000Z",
+            "likes": null,
+            "replies": 2,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "Python",
+              "问题"
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-20",
       "generatedAt": "2026-12-20T12:02:50.574Z",
