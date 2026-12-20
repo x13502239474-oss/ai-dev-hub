@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:52:39.708Z",
+  "updatedAt": "2026-12-20T04:52:33.576Z",
   "tools": [
     {
       "id": "antigravity",
@@ -12,7 +12,7 @@
         "google antigravity",
         "agy"
       ],
-      "postCount": 1
+      "postCount": 2
     },
     {
       "id": "claude-code",
@@ -25,7 +25,7 @@
         "claude-code",
         "claudecode"
       ],
-      "postCount": 10
+      "postCount": 13
     },
     {
       "id": "codex",
@@ -38,7 +38,7 @@
         "codex",
         "codex cli"
       ],
-      "postCount": 20
+      "postCount": 25
     },
     {
       "id": "cursor",
