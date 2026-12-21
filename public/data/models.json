@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:00:58.785Z",
+  "updatedAt": "2026-12-21T22:35:44.968Z",
   "models": [
     {
       "id": "gpt",
@@ -17,7 +17,7 @@
         "o4-mini",
         "gpt"
       ],
-      "postCount": 86
+      "postCount": 88
     },
     {
       "id": "claude",
@@ -29,7 +29,7 @@
         "opus",
         "anthropic"
       ],
-      "postCount": 76
+      "postCount": 83
     },
     {
       "id": "gemini",

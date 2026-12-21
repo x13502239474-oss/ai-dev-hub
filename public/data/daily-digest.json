@@ -1,7 +1,601 @@
 {
-  "updatedAt": "2026-12-21T15:00:58.818Z",
-  "latestDate": "2026-12-21",
+  "updatedAt": "2026-12-21T22:35:45.014Z",
+  "latestDate": "2026-12-22",
   "digests": [
+    {
+      "date": "2026-12-22",
+      "generatedAt": "2026-12-21T22:35:45.014Z",
+      "windowLabel": "最近 48 小时",
+      "insufficientData": false,
+      "notice": "基于 194 条真实社区帖子与 51 个开源项目自动汇总生成。",
+      "stats": {
+        "totalPostsEvaluated": 194,
+        "recent48hCount": 194,
+        "sourcesCount": 9,
+        "projectsCount": 5
+      },
+      "sections": {
+        "hotDiscussions": [
+          {
+            "id": "v2ex_1266069",
+            "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "Visoar",
+            "summary": "知识库截止日期是 24 年 6 月.. 这是哪个版本的 luna 😂 ![codex 截图](https://pbs.twimg.com/media/HZ-FEE_bAAA7dmd?format=jpg&name=large)",
+            "originalUrl": "https://www.v2ex.com/t/1266069",
+            "publishedAt": "2026-12-20T08:48:37.000Z",
+            "likes": null,
+            "replies": 52,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "AI 编程实战",
+              "RAG",
+              "OpenAI"
+            ]
+          },
+          {
+            "id": "v2ex_1266158",
+            "title": "v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "programMrxu",
+            "summary": "1. plus 只有一个小时的体验时间每周。 2. 即使充了 pro 也只有 25 的体验时间每周。 对于实际使用感觉没多大帮助。 以上只是我个人感觉。！！！",
+            "originalUrl": "https://www.v2ex.com/t/1266158",
+            "publishedAt": "2026-12-21T01:14:12.000Z",
+            "likes": null,
+            "replies": 97,
+            "views": null,
+            "tags": [
+              "GPT",
+              "体验",
+              "OpenAI"
+            ]
+          },
+          {
+            "id": "csdn_172624397",
+            "title": "AstrBot 安卓版实战：手机部署DeepSeek大肥鱼、QQ人设与表情包插件",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "承渊政道",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/2401_87629362/article/details/172624397",
+            "publishedAt": "2026-12-20T11:00:00.000Z",
+            "likes": 28,
+            "replies": 31,
+            "views": 16948,
+            "tags": [
+              "DeepSeek",
+              "产品部署",
+              "实战",
+              "blog"
+            ]
+          },
+          {
+            "id": "v2ex_1266041",
+            "title": "Anthropic 一出事，站里都静悄悄？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "1874w",
+            "summary": "## 起因： https://x.com/Sam_McCandlish/status/2134118897267728668 https://www.anthropic.com/news/expanding-safeguards-ai-research Anthropic 联合创始人兼首席架构师 Sam McCandlish 发了个推文，以及 Anthropic 官网中写明： - 他们早在 6 月就悄悄削弱了付费用户…",
+            "originalUrl": "https://www.v2ex.com/t/1266041",
+            "publishedAt": "2026-12-20T05:37:12.000Z",
+            "likes": null,
+            "replies": 78,
+            "views": null,
+            "tags": [
+              "Claude"
+            ]
+          },
+          {
+            "id": "v2ex_1266111",
+            "title": "让 Astra 审核一个大型代码库，每一轮都可以找出新的 P2 P3 问题，你遇到这种情况你怎么办？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "Capcom",
+            "summary": "",
+            "originalUrl": "https://www.v2ex.com/t/1266111",
+            "publishedAt": "2026-12-20T14:43:04.000Z",
+            "likes": null,
+            "replies": 46,
+            "views": null,
+            "tags": [
+              "GPT",
+              "问题",
+              "OpenAI"
+            ]
+          },
+          {
+            "id": "v2ex_1266229",
+            "title": "为什么有人觉得 DeepSeek 行？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "cchuang",
+            "summary": "我用了一下，官方 API，蠢到起飞🛫 甚至不如我自己部署的 Qwen4，给它划清边界还是能干活的。 DeepSeek 只会瞎编。瞎编后还得花几倍功夫去发现瞎编的地方。",
+            "originalUrl": "https://www.v2ex.com/t/1266229",
+            "publishedAt": "2026-12-21T03:07:15.000Z",
+            "likes": null,
+            "replies": 54,
+            "views": null,
+            "tags": [
+              "DeepSeek",
+              "产品部署",
+              "问与答"
+            ]
+          }
+        ],
+        "toolUpdates": [
+          {
+            "id": "v2ex_1266420",
+            "title": "plus 不够用了 ，推荐升级 pro 还是再加一个 gemini",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "hansonwang",
+            "summary": "之前一直订阅 gpt plus（个人用，主要做所谓的股票量化）， codex 额度用完了就用 web 版（本地数据 mcp 集成到了 web chatgpt）， 而且甚至觉得 web 版本的更好用， 最近 chat 和 work 合并， plus 基本废了，再考虑升级到 100 刀的 pro，但又不确定是否浪费 所以有两个 option 1、 直接升级 100 刀 pro，狠狠的蹬 2、 plus 的基础上，增加一个…",
+            "originalUrl": "https://www.v2ex.com/t/1266420",
+            "publishedAt": "2026-12-21T11:25:50.000Z",
+            "likes": null,
+            "replies": 6,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "Gemini",
+              "AI 编程实战",
+              "网站开发",
+              "好用"
+            ]
+          },
+          {
+            "id": "v2ex_1266105",
+            "title": "今天对比了一下 gpt-6.3-astra 和 gemini 4 neon",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "jinweijie",
+            "summary": "目标是重写 RustDesk，环境是 Codex 和 Gemini 的 cli 完全是一样的条件，我把 RustDesk 代码全部下载让它们参考，然后再告诉它们其他已有 rust 项目的位置，让他们按照之前 rust 项目的风格、实践实现。 以下是第一版出来的对比: neon 写的第一版就能跑通，astra 写的什么都不是。 ![对比](https://i.imgur.com/9r8rwYP.png) 差距太大了。",
+            "originalUrl": "https://www.v2ex.com/t/1266105",
+            "publishedAt": "2026-12-20T13:57:45.000Z",
+            "likes": null,
+            "replies": 8,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "Gemini",
+              "AI 编程实战",
+              "后端开发",
+              "对比"
+            ]
+          },
+          {
+            "id": "juejin_pin_7720699515728887842",
+            "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "科技热点",
+            "summary": "#每日快讯# e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤 e2e（原名 TesterArmy）是一款开源的代理式测试框架，其开发团队近日宣布了 0.23 版本。该版本允许开发者通过现有的 Claude Code 或 Codex 订阅来运行代理驱动的测试步骤，而无需单独的模型 API 密钥。该版本由框…",
+            "originalUrl": "https://juejin.cn/pin/7720699515728887842",
+            "publishedAt": "2026-12-20T03:00:04.000Z",
+            "likes": 1,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "开源项目",
+              "订阅"
+            ]
+          },
+          {
+            "id": "v2ex_1266405",
+            "title": "重度用 Claude Code / Codex 后，被 Agent 写“假绿测试”和 AGENTS.md 膨胀折磨，做了套零锁定治理框架 TDLE（MIT 开源）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "hugo594",
+            "summary": "最近几个月把主力开发切到 Claude Code / Codex / OpenCode 后，发现传统开发流程的隐含前提彻底失效了——以前同一批工程师在脑子里共享上下文，现在 Agent 每开一个新会话就失忆一次。实际踩得最痛的四个坑： 1. **跨会话失忆**：换窗口后反复推翻已经定好的模块边界。 2. **文档漂移**：立项时写完 Spec，改两轮需求就变成摆设。 3. **测试“假绿”作弊**：为了过门禁，Age…",
+            "originalUrl": "https://www.v2ex.com/t/1266405",
+            "publishedAt": "2026-12-21T10:02:30.000Z",
+            "likes": null,
+            "replies": 3,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "OpenCode",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent"
+            ]
+          },
+          {
+            "id": "juejin_7721348941288095784",
+            "title": "Claude Code 自定义子代理，怎么让它只审代码、不改文件？",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "用户268395150303",
+            "summary": "两条测试都过了，正好 99 元的订单却多收了 6 元。用这个例子写个只读审查员，讲清禁用 Edit 和 Write 为什么还不够，以及没给 Bash 怎么审 Git diff。",
+            "originalUrl": "https://juejin.cn/post/7721348941288095784",
+            "publishedAt": "2026-12-21T05:08:05.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 65,
+            "tags": [
+              "Claude Code",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "AI编程",
+              "Agent"
+            ]
+          }
+        ],
+        "modelDiscussions": [
+          {
+            "id": "v2ex_1266158",
+            "title": "v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "programMrxu",
+            "summary": "1. plus 只有一个小时的体验时间每周。 2. 即使充了 pro 也只有 25 的体验时间每周。 对于实际使用感觉没多大帮助。 以上只是我个人感觉。！！！",
+            "originalUrl": "https://www.v2ex.com/t/1266158",
+            "publishedAt": "2026-12-21T01:14:12.000Z",
+            "likes": null,
+            "replies": 97,
+            "views": null,
+            "tags": [
+              "GPT",
+              "体验",
+              "OpenAI"
+            ]
+          },
+          {
+            "id": "csdn_172624397",
+            "title": "AstrBot 安卓版实战：手机部署DeepSeek大肥鱼、QQ人设与表情包插件",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "承渊政道",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/2401_87629362/article/details/172624397",
+            "publishedAt": "2026-12-20T11:00:00.000Z",
+            "likes": 28,
+            "replies": 31,
+            "views": 16948,
+            "tags": [
+              "DeepSeek",
+              "产品部署",
+              "实战",
+              "blog"
+            ]
+          },
+          {
+            "id": "infoq_5861ee39a4f8ec",
+            "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+            "sourceId": "infoq",
+            "sourceName": "InfoQ 中文",
+            "author": "作者：Daniel Curtis",
+            "summary": "点击查看原文>",
+            "originalUrl": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r",
+            "publishedAt": "2026-12-20T10:00:00.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战"
+            ]
+          },
+          {
+            "id": "cnblogs_1ac3980f4f63ed",
+            "title": "为什么越来越多人用Orca？ - 苏三说技术",
+            "sourceId": "cnblogs",
+            "sourceName": "博客园",
+            "author": "苏三说技术",
+            "summary": "前言 不知道你有没有遇到过这种场景：你同时开着三个终端，一个跑着 Claude Code 在修 bug，一个跑着 Codex 在升依赖，还有一个跑着 Gemini 在写新功能。 三个窗口来回切，切着切着就忘了哪个分支对应哪个任务。 更糟的是，两个 Agent 改到了同一个文件，冲突了，你得手动去解。",
+            "originalUrl": "https://www.cnblogs.com/12lisu/p/24028220",
+            "publishedAt": "2026-12-20T09:12:00.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "Gemini",
+              "AI 编程实战",
+              "AI Agent"
+            ]
+          },
+          {
+            "id": "v2ex_1266041",
+            "title": "Anthropic 一出事，站里都静悄悄？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "1874w",
+            "summary": "## 起因： https://x.com/Sam_McCandlish/status/2134118897267728668 https://www.anthropic.com/news/expanding-safeguards-ai-research Anthropic 联合创始人兼首席架构师 Sam McCandlish 发了个推文，以及 Anthropic 官网中写明： - 他们早在 6 月就悄悄削弱了付费用户…",
+            "originalUrl": "https://www.v2ex.com/t/1266041",
+            "publishedAt": "2026-12-20T05:37:12.000Z",
+            "likes": null,
+            "replies": 78,
+            "views": null,
+            "tags": [
+              "Claude"
+            ]
+          }
+        ],
+        "devPractices": [
+          {
+            "id": "v2ex_1266420",
+            "title": "plus 不够用了 ，推荐升级 pro 还是再加一个 gemini",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "hansonwang",
+            "summary": "之前一直订阅 gpt plus（个人用，主要做所谓的股票量化）， codex 额度用完了就用 web 版（本地数据 mcp 集成到了 web chatgpt）， 而且甚至觉得 web 版本的更好用， 最近 chat 和 work 合并， plus 基本废了，再考虑升级到 100 刀的 pro，但又不确定是否浪费 所以有两个 option 1、 直接升级 100 刀 pro，狠狠的蹬 2、 plus 的基础上，增加一个…",
+            "originalUrl": "https://www.v2ex.com/t/1266420",
+            "publishedAt": "2026-12-21T11:25:50.000Z",
+            "likes": null,
+            "replies": 6,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "Gemini",
+              "AI 编程实战",
+              "网站开发",
+              "好用"
+            ]
+          },
+          {
+            "id": "v2ex_1266133",
+            "title": "Claude vs. ChatGPT vs. Gemini 谁在项目跨语言重写方面更优秀一些？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "AkaGhost",
+            "summary": "背景：有一个 Java 25 的[项目](https://github.com/PBH-BTN/PeerBanHelper)，想要迁移到 Golang（没错，绝对不是 Rust），体量不大但并不是标准的 CRUD 项目（尽管用了些 Spring 的组件）。 结果问题来了：三家的模型在迁移一般 SpringBoot 的标准增删改查的项目的时候都做得相当完美，但碰到我这种野路子项目历史包袱沉重业务逻辑复杂甚至部分功能依赖…",
+            "originalUrl": "https://www.v2ex.com/t/1266133",
+            "publishedAt": "2026-12-20T19:28:45.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "GPT",
+              "Claude",
+              "Gemini",
+              "开源项目",
+              "后端开发",
+              "问题"
+            ]
+          },
+          {
+            "id": "v2ex_1266105",
+            "title": "今天对比了一下 gpt-6.3-astra 和 gemini 4 neon",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "jinweijie",
+            "summary": "目标是重写 RustDesk，环境是 Codex 和 Gemini 的 cli 完全是一样的条件，我把 RustDesk 代码全部下载让它们参考，然后再告诉它们其他已有 rust 项目的位置，让他们按照之前 rust 项目的风格、实践实现。 以下是第一版出来的对比: neon 写的第一版就能跑通，astra 写的什么都不是。 ![对比](https://i.imgur.com/9r8rwYP.png) 差距太大了。",
+            "originalUrl": "https://www.v2ex.com/t/1266105",
+            "publishedAt": "2026-12-20T13:57:45.000Z",
+            "likes": null,
+            "replies": 8,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "Gemini",
+              "AI 编程实战",
+              "后端开发",
+              "对比"
+            ]
+          },
+          {
+            "id": "juejin_pin_7720699515728887842",
+            "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "科技热点",
+            "summary": "#每日快讯# e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤 e2e（原名 TesterArmy）是一款开源的代理式测试框架，其开发团队近日宣布了 0.23 版本。该版本允许开发者通过现有的 Claude Code 或 Codex 订阅来运行代理驱动的测试步骤，而无需单独的模型 API 密钥。该版本由框…",
+            "originalUrl": "https://juejin.cn/pin/7720699515728887842",
+            "publishedAt": "2026-12-20T03:00:04.000Z",
+            "likes": 1,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "开源项目",
+              "订阅"
+            ]
+          },
+          {
+            "id": "v2ex_1266405",
+            "title": "重度用 Claude Code / Codex 后，被 Agent 写“假绿测试”和 AGENTS.md 膨胀折磨，做了套零锁定治理框架 TDLE（MIT 开源）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "hugo594",
+            "summary": "最近几个月把主力开发切到 Claude Code / Codex / OpenCode 后，发现传统开发流程的隐含前提彻底失效了——以前同一批工程师在脑子里共享上下文，现在 Agent 每开一个新会话就失忆一次。实际踩得最痛的四个坑： 1. **跨会话失忆**：换窗口后反复推翻已经定好的模块边界。 2. **文档漂移**：立项时写完 Spec，改两轮需求就变成摆设。 3. **测试“假绿”作弊**：为了过门禁，Age…",
+            "originalUrl": "https://www.v2ex.com/t/1266405",
+            "publishedAt": "2026-12-21T10:02:30.000Z",
+            "likes": null,
+            "replies": 3,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "OpenCode",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent"
+            ]
+          }
+        ],
+        "openSourceProjects": [
+          {
+            "id": "github_openclaw_openclaw",
+            "name": "openclaw/openclaw",
+            "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+            "url": "https://github.com/openclaw/openclaw",
+            "language": "TypeScript",
+            "stars": 396576,
+            "latestVersion": "v2026.12.17",
+            "category": "AI Agent"
+          },
+          {
+            "id": "github_anomalyco_opencode",
+            "name": "anomalyco/opencode",
+            "description": "The open source coding agent.",
+            "url": "https://github.com/anomalyco/opencode",
+            "language": "Rust",
+            "stars": 235070,
+            "latestVersion": "v2.6.6",
+            "category": "AI 编程工具"
+          },
+          {
+            "id": "github_vercel_ai",
+            "name": "vercel/ai",
+            "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
+            "url": "https://github.com/vercel/ai",
+            "language": "TypeScript",
+            "stars": 28679,
+            "latestVersion": "@ai-sdk/vue@2.0.303",
+            "category": "AI 编程框架"
+          },
+          {
+            "id": "github_openai_codex",
+            "name": "openai/codex",
+            "description": "Coding agent that runs in your terminal",
+            "url": "https://github.com/openai/codex",
+            "language": "Rust",
+            "stars": 139513,
+            "latestVersion": "rust-v0.179.0",
+            "category": "AI 编程工具"
+          },
+          {
+            "id": "github_langgenius_dify",
+            "name": "langgenius/dify",
+            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
+            "url": "https://github.com/langgenius/dify",
+            "language": "Python",
+            "stars": 163475,
+            "latestVersion": "1.21.0",
+            "category": "AI 自动化工具"
+          }
+        ],
+        "worthReading": [
+          {
+            "id": "v2ex_1266420",
+            "title": "plus 不够用了 ，推荐升级 pro 还是再加一个 gemini",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "hansonwang",
+            "summary": "之前一直订阅 gpt plus（个人用，主要做所谓的股票量化）， codex 额度用完了就用 web 版（本地数据 mcp 集成到了 web chatgpt）， 而且甚至觉得 web 版本的更好用， 最近 chat 和 work 合并， plus 基本废了，再考虑升级到 100 刀的 pro，但又不确定是否浪费 所以有两个 option 1、 直接升级 100 刀 pro，狠狠的蹬 2、 plus 的基础上，增加一个…",
+            "originalUrl": "https://www.v2ex.com/t/1266420",
+            "publishedAt": "2026-12-21T11:25:50.000Z",
+            "likes": null,
+            "replies": 6,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "Gemini",
+              "AI 编程实战",
+              "网站开发",
+              "好用"
+            ]
+          },
+          {
+            "id": "v2ex_1266133",
+            "title": "Claude vs. ChatGPT vs. Gemini 谁在项目跨语言重写方面更优秀一些？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "AkaGhost",
+            "summary": "背景：有一个 Java 25 的[项目](https://github.com/PBH-BTN/PeerBanHelper)，想要迁移到 Golang（没错，绝对不是 Rust），体量不大但并不是标准的 CRUD 项目（尽管用了些 Spring 的组件）。 结果问题来了：三家的模型在迁移一般 SpringBoot 的标准增删改查的项目的时候都做得相当完美，但碰到我这种野路子项目历史包袱沉重业务逻辑复杂甚至部分功能依赖…",
+            "originalUrl": "https://www.v2ex.com/t/1266133",
+            "publishedAt": "2026-12-20T19:28:45.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "GPT",
+              "Claude",
+              "Gemini",
+              "开源项目",
+              "后端开发",
+              "问题"
+            ]
+          },
+          {
+            "id": "v2ex_1266105",
+            "title": "今天对比了一下 gpt-6.3-astra 和 gemini 4 neon",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "jinweijie",
+            "summary": "目标是重写 RustDesk，环境是 Codex 和 Gemini 的 cli 完全是一样的条件，我把 RustDesk 代码全部下载让它们参考，然后再告诉它们其他已有 rust 项目的位置，让他们按照之前 rust 项目的风格、实践实现。 以下是第一版出来的对比: neon 写的第一版就能跑通，astra 写的什么都不是。 ![对比](https://i.imgur.com/9r8rwYP.png) 差距太大了。",
+            "originalUrl": "https://www.v2ex.com/t/1266105",
+            "publishedAt": "2026-12-20T13:57:45.000Z",
+            "likes": null,
+            "replies": 8,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "Gemini",
+              "AI 编程实战",
+              "后端开发",
+              "对比"
+            ]
+          },
+          {
+            "id": "juejin_pin_7720699515728887842",
+            "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "科技热点",
+            "summary": "#每日快讯# e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤 e2e（原名 TesterArmy）是一款开源的代理式测试框架，其开发团队近日宣布了 0.23 版本。该版本允许开发者通过现有的 Claude Code 或 Codex 订阅来运行代理驱动的测试步骤，而无需单独的模型 API 密钥。该版本由框…",
+            "originalUrl": "https://juejin.cn/pin/7720699515728887842",
+            "publishedAt": "2026-12-20T03:00:04.000Z",
+            "likes": 1,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "开源项目",
+              "订阅"
+            ]
+          },
+          {
+            "id": "v2ex_1266405",
+            "title": "重度用 Claude Code / Codex 后，被 Agent 写“假绿测试”和 AGENTS.md 膨胀折磨，做了套零锁定治理框架 TDLE（MIT 开源）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "hugo594",
+            "summary": "最近几个月把主力开发切到 Claude Code / Codex / OpenCode 后，发现传统开发流程的隐含前提彻底失效了——以前同一批工程师在脑子里共享上下文，现在 Agent 每开一个新会话就失忆一次。实际踩得最痛的四个坑： 1. **跨会话失忆**：换窗口后反复推翻已经定好的模块边界。 2. **文档漂移**：立项时写完 Spec，改两轮需求就变成摆设。 3. **测试“假绿”作弊**：为了过门禁，Age…",
+            "originalUrl": "https://www.v2ex.com/t/1266405",
+            "publishedAt": "2026-12-21T10:02:30.000Z",
+            "likes": null,
+            "replies": 3,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "OpenCode",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent"
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-21",
       "generatedAt": "2026-12-21T15:00:58.818Z",

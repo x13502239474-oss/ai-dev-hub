@@ -1,29 +1,33 @@
 {
-  "updatedAt": "2026-12-21T15:00:58.818Z",
+  "updatedAt": "2026-12-21T22:35:45.015Z",
   "trending": [
     {
       "keyword": "AI 编程实战",
-      "count": 87
+      "count": 89
     },
     {
       "keyword": "GPT",
-      "count": 86
-    },
-    {
-      "keyword": "AI Agent",
-      "count": 78
+      "count": 88
     },
     {
       "keyword": "Claude",
-      "count": 76
+      "count": 83
+    },
+    {
+      "keyword": "AI Agent",
+      "count": 79
     },
     {
       "keyword": "开源项目",
-      "count": 59
+      "count": 60
     },
     {
       "keyword": "Codex",
-      "count": 49
+      "count": 50
+    },
+    {
+      "keyword": "分享",
+      "count": 43
     },
     {
       "keyword": "沸点",
@@ -34,12 +38,8 @@
       "count": 40
     },
     {
-      "keyword": "分享",
-      "count": 40
-    },
-    {
       "keyword": "问题",
-      "count": 31
+      "count": 32
     },
     {
       "keyword": "后端开发",
@@ -47,7 +47,7 @@
     },
     {
       "keyword": "Claude Code",
-      "count": 27
+      "count": 29
     },
     {
       "keyword": "网站开发",
@@ -66,24 +66,28 @@
       "count": 24
     },
     {
+      "keyword": "OpenAI",
+      "count": 23
+    },
+    {
       "keyword": "更新",
       "count": 23
+    },
+    {
+      "keyword": "分享创造",
+      "count": 22
     },
     {
       "keyword": "订阅",
       "count": 22
     },
     {
-      "keyword": "OpenAI",
-      "count": 22
-    },
-    {
-      "keyword": "分享创造",
-      "count": 21
-    },
-    {
       "keyword": "额度",
       "count": 20
+    },
+    {
+      "keyword": "推广",
+      "count": 19
     },
     {
       "keyword": "Agent",
@@ -92,10 +96,6 @@
     {
       "keyword": "blog",
       "count": 19
-    },
-    {
-      "keyword": "AIGC",
-      "count": 17
     }
   ],
   "suggestedKeywords": [
