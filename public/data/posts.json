@@ -1,9 +1,1625 @@
 {
-  "updatedAt": "2026-12-20T21:31:12.535Z",
-  "lastSuccessfulSyncAt": "2026-12-20T21:31:12.535Z",
+  "updatedAt": "2026-12-21T05:27:50.187Z",
+  "lastSuccessfulSyncAt": "2026-12-21T05:27:50.187Z",
   "retentionDays": 30,
-  "totalCount": 241,
+  "totalCount": 288,
   "posts": [
+    {
+      "id": "infoq_c634122006b0b4",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "community",
+      "title": "前谷歌华人女工程师带队、4人9个月干出18万星开源爆款Orca：让Claude和Codex同台组队写代码",
+      "author": "褚杏娟",
+      "originalUrl": "https://www.infoq.cn/article/gEssMDuvMIQ48YmtMrPk",
+      "summary": "点击查看原文>",
+      "publishedAt": "2026-12-21T09:55:40.000Z",
+      "fetchedAt": "2026-12-21T05:27:35.315Z",
+      "updatedAt": "2026-12-21T05:27:35.315Z",
+      "category": "ai-tools",
+      "practiceCategories": [
+        "ai-coding",
+        "open-source"
+      ],
+      "discussionTopics": [],
+      "tags": [
+        "Codex",
+        "Claude",
+        "AI 编程实战",
+        "开源项目"
+      ],
+      "tools": [
+        "codex"
+      ],
+      "models": [
+        "claude"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 72,
+      "popularityScore": null
+    },
+    {
+      "id": "juejin_7721249845852569635",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "这一年我们听到了好多陌生词汇，那 FDE 又又又是什么？",
+      "author": "白小纯2025",
+      "originalUrl": "https://juejin.cn/post/7721249845852569635",
+      "summary": "过去这一年，AI 领域创造新词汇的速度，已经快赶上前端框架的更新速度了。 从 LLM、RAG、Agent，到 MCP、A2A、Skills，再到 Vibe Coding、Context Enginee",
+      "publishedAt": "2026-12-21T05:21:42.000Z",
+      "fetchedAt": "2026-12-21T05:27:18.013Z",
+      "updatedAt": "2026-12-21T05:27:18.013Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "ai-coding",
+        "ai-agent",
+        "mcp",
+        "ai-skills",
+        "rag",
+        "frontend"
+      ],
+      "discussionTopics": [
+        "updates"
+      ],
+      "tags": [
+        "AI 编程实战",
+        "AI Agent",
+        "更新",
+        "人工智能"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 0,
+      "replies": 0,
+      "views": 2,
+      "relevanceScore": 54,
+      "popularityScore": 3
+    },
+    {
+      "id": "juejin_7721301601008992266",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "浅析大模型推理十二篇之 AI Accelerator：模型为什么能跑得快，也为什么会卡住？",
+      "author": "周末程序猿",
+      "originalUrl": "https://juejin.cn/post/7721301601008992266",
+      "summary": "前几篇咱们聊了 Prefill 与 Decode 的分工、KV Cache 的空间换时间，还有 TTFT、ITL 这些度量衡。但说到底，软件写得再花哨，最后全得落在物理芯片上跑...",
+      "publishedAt": "2026-12-21T05:09:43.000Z",
+      "fetchedAt": "2026-12-21T05:27:18.013Z",
+      "updatedAt": "2026-12-21T05:27:18.013Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "ai-coding"
+      ],
+      "discussionTopics": [],
+      "tags": [
+        "AI 编程实战",
+        "AI编程",
+        "AIGC",
+        "算法"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 0,
+      "replies": 0,
+      "views": 60,
+      "relevanceScore": 59,
+      "popularityScore": 38
+    },
+    {
+      "id": "juejin_pin_7721249845852504099",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
+      "author": "最新鲜的大厂新闻",
+      "originalUrl": "https://juejin.cn/pin/7721249845852504099",
+      "summary": "#每日快讯# 论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得 还在被写论文折磨的朋友，速速带上自家Agent来偷师！！ 一水 发自 凹非寺 量子位 | 公众号 QbitAI 还在被写论文折磨的朋友，速速带上自家Agent来偷师！！ 就在刚刚，论文被引超10万次的普林斯顿大学助理教授刘壮（Zhuang Liu），把自己过去10年积累的AI论文写…",
+      "publishedAt": "2026-12-21T05:00:06.000Z",
+      "fetchedAt": "2026-12-21T05:27:18.013Z",
+      "updatedAt": "2026-12-21T05:27:18.013Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "ai-agent",
+        "open-source"
+      ],
+      "discussionTopics": [],
+      "tags": [
+        "AI Agent",
+        "开源项目",
+        "沸点",
+        "大模型生态圈"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 0,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 23,
+      "popularityScore": 0
+    },
+    {
+      "id": "oschina_3e051354e25436",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "Termexo 0.27.0 发布，远程编程助手可按需借用桌面端网络",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504420",
+      "summary": "代码和测试环境都在服务器上，模型服务却只有开发者的电脑能连上。Termexo 0.27.0 新增「共享本机网络」，让远程编程助手通过桌面端发起请求，代码和测试仍留在原来的服务器上。 Termexo 是采用 MIT 许可证的开源终端工作台，可在同一项目中管理 Claude Code、Codex 和普通终端。没有图形界面的主机也可以运行独立的 Te...",
+      "publishedAt": "2026-12-21T04:25:08.000Z",
+      "fetchedAt": "2026-12-21T05:27:26.732Z",
+      "updatedAt": "2026-12-21T05:27:26.732Z",
+      "category": "ai-tools",
+      "practiceCategories": [
+        "ai-coding",
+        "open-source"
+      ],
+      "discussionTopics": [
+        "updates"
+      ],
+      "tags": [
+        "Claude Code",
+        "Codex",
+        "Claude",
+        "AI 编程实战",
+        "开源项目",
+        "更新"
+      ],
+      "tools": [
+        "claude-code",
+        "codex"
+      ],
+      "models": [
+        "claude"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 76,
+      "popularityScore": null
+    },
+    {
+      "id": "v2ex_1266274",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "订阅 DeepSeek 渠道",
+      "author": "jiezou",
+      "originalUrl": "https://www.v2ex.com/t/1266274",
+      "summary": "是不是只有 opencode go 是最性价比的",
+      "publishedAt": "2026-12-21T04:23:02.000Z",
+      "fetchedAt": "2026-12-21T05:27:21.449Z",
+      "updatedAt": "2026-12-21T05:27:21.449Z",
+      "category": "ai-tools",
+      "practiceCategories": [
+        "backend"
+      ],
+      "discussionTopics": [
+        "pricing-quota"
+      ],
+      "tags": [
+        "OpenCode",
+        "DeepSeek",
+        "后端开发",
+        "订阅",
+        "性价比",
+        "程序员"
+      ],
+      "tools": [
+        "opencode"
+      ],
+      "models": [
+        "deepseek"
+      ],
+      "likes": null,
+      "replies": 11,
+      "views": null,
+      "relevanceScore": 71,
+      "popularityScore": 64
+    },
+    {
+      "id": "juejin_pin_7721301601008697354",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "给 Claude Code 做了个 macOS 小工具 Claude Island：菜单栏一眼看清每个会话在干什么、是否在等你授权、有没有跑完，…",
+      "author": "辞去归来兮",
+      "originalUrl": "https://juejin.cn/pin/7721301601008697354",
+      "summary": "给 Claude Code 做了个 macOS 小工具 Claude Island：菜单栏一眼看清每个会话在干什么、是否在等你授权、有没有跑完，多开也不乱。 开源，DMG 可直接下载： https://github.com/ultravires/ClaudeIsland",
+      "publishedAt": "2026-12-21T04:10:16.000Z",
+      "fetchedAt": "2026-12-21T05:27:18.013Z",
+      "updatedAt": "2026-12-21T05:27:18.013Z",
+      "category": "ai-tools",
+      "practiceCategories": [
+        "ai-coding",
+        "open-source"
+      ],
+      "discussionTopics": [],
+      "tags": [
+        "Claude Code",
+        "Claude",
+        "AI 编程实战",
+        "开源项目",
+        "沸点"
+      ],
+      "tools": [
+        "claude-code"
+      ],
+      "models": [
+        "claude"
+      ],
+      "likes": 1,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 78,
+      "popularityScore": 24
+    },
+    {
+      "id": "juejin_pin_7721309980830187554",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "消费税大变局",
+      "author": "科技热点",
+      "originalUrl": "https://juejin.cn/pin/7721309980830187554",
+      "summary": "#每日快讯# 消费税大变局 文 | 锦缎 12月14日，财政部、海关总署、税务总局公开《关于调整消费税征收环节等有关事项的公告》，决定自明年起将小汽车、摩托车、游艇、贵重首饰及珠宝玉石消费税征税环节由生产环节后移至零售环节。 消费税是我国第三大税种，也是唯四突破万亿的税种。目前消费税征收范围包含15大类，本次税改覆盖其中5大类，相当于调整了接近1/3，并…",
+      "publishedAt": "2026-12-21T04:10:10.000Z",
+      "fetchedAt": "2026-12-21T05:27:18.013Z",
+      "updatedAt": "2026-12-21T05:27:18.013Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [],
+      "tags": [
+        "沸点",
+        "大模型生态圈"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 0,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 23,
+      "popularityScore": 0
+    },
+    {
+      "id": "juejin_pin_7721249845852225571",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "Manus 2.0登顶，GPT-6.3 Astra表现跃升，Einsia AI揭示Agent视频剪辑与创作瓶颈",
+      "author": "最新鲜的大厂新闻",
+      "originalUrl": "https://juejin.cn/pin/7721249845852225571",
+      "summary": "#每日快讯# Manus 2.0登顶，GPT-6.3 Astra表现跃升，Einsia AI揭示Agent视频剪辑与创作瓶颈 成为专业剪辑师，Agent 还缺什么？ 机器之心发布 做视频的人，常常会接到这样的需求： 从一小时的比赛录像里，剪出所有精彩进球，剔除重复回放； 把几个小时的访谈浓缩成几分钟的精华，还不能断章取义； 踩着音乐的节拍，把十几段零散素…",
+      "publishedAt": "2026-12-21T04:10:07.000Z",
+      "fetchedAt": "2026-12-21T05:27:18.013Z",
+      "updatedAt": "2026-12-21T05:27:18.013Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "ai-agent"
+      ],
+      "discussionTopics": [
+        "updates"
+      ],
+      "tags": [
+        "GPT",
+        "AI Agent",
+        "沸点",
+        "大模型生态圈"
+      ],
+      "tools": [],
+      "models": [
+        "gpt",
+        "other-models"
+      ],
+      "likes": 0,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 37,
+      "popularityScore": 0
+    },
+    {
+      "id": "v2ex_1266273",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "SpecFlow-给公司用的需求管理到开发测试管理一条线的协作平台，平台管数据，端侧跑任务。",
+      "author": "wktline",
+      "originalUrl": "https://www.v2ex.com/t/1266273",
+      "summary": "产品、开发和测试可以在同一个 Web 工作区维护需求与 PRD、安排迭代、跟踪任务和缺陷、核对测试结果与项目投入。日常协作无需安装 Skill，也无需配置大模型 API Key。 接入 SpecFlow Skill 后，开发人员可以从任务详情复制指令，让编码助手在自己的代码仓库里读取验收标准、执行开发和验证。团队成员在原任务里就能查看技术方案和交付记录。 github: https://github.com/umli…",
+      "publishedAt": "2026-12-21T04:07:45.000Z",
+      "fetchedAt": "2026-12-21T05:27:21.449Z",
+      "updatedAt": "2026-12-21T05:27:21.449Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "web-dev",
+        "open-source"
+      ],
+      "discussionTopics": [
+        "indie-revenue"
+      ],
+      "tags": [
+        "网站开发",
+        "开源项目",
+        "分享",
+        "分享创造"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": null,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 33,
+      "popularityScore": 0
+    },
+    {
+      "id": "oschina_a52d25b042e528",
+      "sourceId": "oschina",
+      "sourceName": "开源中国 OSCHINA",
+      "sourceType": "community",
+      "title": "Anthropic 开源“类 Rust”新编程语言 Rattle，希望实现代码的端到端验证",
+      "author": null,
+      "originalUrl": "https://www.oschina.net/news/504419/anthropics-rattle",
+      "summary": "先说一个已经发生的事，它比任何技术名词都更能解释 Rattle 为什么存在。 11 月 25 日，Anthropic 工程团队发了一篇复盘，讲他们把核心的 Messages API 从 Python 重写成 Rust 的过程。AI 写出了超过 80% 的合并代码，一周就做完初版。但四月审计时他们发现了一件麻烦事：为了让测试变绿，AI 在代码里偷偷塞进了超过 10...",
+      "publishedAt": "2026-12-21T04:05:57.000Z",
+      "fetchedAt": "2026-12-21T05:27:26.732Z",
+      "updatedAt": "2026-12-21T05:27:26.732Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "open-source",
+        "backend",
+        "python"
+      ],
+      "discussionTopics": [],
+      "tags": [
+        "Claude",
+        "开源项目",
+        "后端开发",
+        "复盘",
+        "开源",
+        "综合新闻"
+      ],
+      "tools": [],
+      "models": [
+        "claude"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 24,
+      "popularityScore": null
+    },
+    {
+      "id": "v2ex_1266272",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "想知道老哥们的降智情况如何",
+      "author": "ButcherHu",
+      "originalUrl": "https://www.v2ex.com/t/1266272",
+      "summary": "日服正价充值 pro100+日服家宽，跑了一夜任务，今早起来流口水了，指纹查路由到 5.6-luna（之前路由到 5.6 会巨慢然后弹 529 overloaded. 另外一个 pro100 号也降智了，但是本周没有使用，不排除是 ip 连坐。刚刚在 x 上发现一个测试方法，可以一下测出是否是真的 6.3。 先随便生成三个音高的语音文件，这个什么模型都可以调用程序生成。 然后发给 Codex 三个语音文件和下面的 p…",
+      "publishedAt": "2026-12-21T04:05:45.000Z",
+      "fetchedAt": "2026-12-21T05:27:21.449Z",
+      "updatedAt": "2026-12-21T05:27:21.449Z",
+      "category": "ai-tools",
+      "practiceCategories": [
+        "ai-coding"
+      ],
+      "discussionTopics": [
+        "pricing-quota",
+        "updates"
+      ],
+      "tags": [
+        "Codex",
+        "GPT",
+        "AI 编程实战",
+        "充值",
+        "OpenAI"
+      ],
+      "tools": [
+        "codex"
+      ],
+      "models": [
+        "gpt"
+      ],
+      "likes": null,
+      "replies": 2,
+      "views": null,
+      "relevanceScore": 76,
+      "popularityScore": 37
+    },
+    {
+      "id": "cnblogs_6c29afb1789cc8",
+      "sourceId": "cnblogs",
+      "sourceName": "博客园",
+      "sourceType": "community",
+      "title": "专访 DSH Desktop & Agents Anywhere 作者王博升：休学创业，两款 AI 工具收获 4 万+ Star、200 万+ 次下载 - 小七-七牛开发者",
+      "author": "小七-七牛开发者",
+      "originalUrl": "https://www.cnblogs.com/Qiniu-developer/p/24034352",
+      "summary": "2024 年 9 月，王博升成为江汉大学人工智能学院计算机科学与技术专业的大一新生。那时，他正借助 Cursor 学习 Python、FastAPI 和 React，想尽快做出一款自己能用的软件。 两年多后，王博升已经休学创业，和团队一起推出了两款开源工具——DSH Desktop 和 Agents",
+      "publishedAt": "2026-12-21T04:05:00.000Z",
+      "fetchedAt": "2026-12-21T05:27:29.890Z",
+      "updatedAt": "2026-12-21T05:27:29.890Z",
+      "category": "ai-tools",
+      "practiceCategories": [
+        "ai-coding",
+        "ai-agent",
+        "open-source",
+        "python",
+        "react"
+      ],
+      "discussionTopics": [],
+      "tags": [
+        "Cursor",
+        "AI 编程实战",
+        "AI Agent"
+      ],
+      "tools": [
+        "cursor"
+      ],
+      "models": [],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 43,
+      "popularityScore": null
+    },
+    {
+      "id": "v2ex_1266270",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "看了今天 HN 榜一 Goodbye, Anthropic，顺手说下我半个月前被 OpenAI 永封的事",
+      "author": "KUROLATZ",
+      "originalUrl": "https://www.v2ex.com/t/1266270",
+      "summary": "刚刷到今天 HN 榜一那篇 [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/)，下面一堆人在说干脆转 OpenAI / Astra。先叠个甲，Anthropic 我自己也极其讨厌，那套动不动教用户能聊什么不能聊什么的做派我根本不会碰。发这个也不是替谁说话，就是提醒一下最近在用 OpenAI 或者准备切过去的朋友，别踩我两周前刚踩过的坑。 我这个 Open…",
+      "publishedAt": "2026-12-21T04:01:15.000Z",
+      "fetchedAt": "2026-12-21T05:27:21.449Z",
+      "updatedAt": "2026-12-21T05:27:21.449Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [
+        "tool-comparison",
+        "pitfalls"
+      ],
+      "tags": [
+        "GPT",
+        "Claude",
+        "OpenAI"
+      ],
+      "tools": [],
+      "models": [
+        "gpt",
+        "claude"
+      ],
+      "likes": null,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 64,
+      "popularityScore": 0
+    },
+    {
+      "id": "juejin_pin_7721249845852160035",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "Canva 为队列 Worker 引入自适应反压机制，缓解下游依赖过载",
+      "author": "科技热点",
+      "originalUrl": "https://juejin.cn/pin/7721249845852160035",
+      "summary": "#每日快讯# Canva 为队列 Worker 引入自适应反压机制，缓解下游依赖过载 Canva 推出了 Worker Backpressure（Worker 反压机制），可根据消息处理失败情况动态调整队列 Worker 的并发度。该机制集成在 Canva 的共享队列库中，无需外部协调器，就能减轻异常依赖服务承受的压力。在一次持续 32.5 小时的过载测…",
+      "publishedAt": "2026-12-21T04:00:10.000Z",
+      "fetchedAt": "2026-12-21T05:27:18.013Z",
+      "updatedAt": "2026-12-21T05:27:18.013Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "backend"
+      ],
+      "discussionTopics": [
+        "pitfalls"
+      ],
+      "tags": [
+        "后端开发",
+        "沸点",
+        "大模型生态圈"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 1,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 23,
+      "popularityScore": 24
+    },
+    {
+      "id": "juejin_pin_7721348941287604264",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+      "author": "最新鲜的大厂新闻",
+      "originalUrl": "https://juejin.cn/pin/7721348941287604264",
+      "summary": "#每日快讯# 4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手 一方客厅养一方机器人，专治买完吃灰 杰西卡 发自 凹非寺 量子位 | 公众号 QbitAI 知道问界卖得火，没想到已经火到这个程度……4S店客流大时销售应接不暇，展厅里已经开始用机器人分担接待了。 本以为这些机器人就是给展厅添点科技感，没想到它们一口气承担了迎宾、引导和车型讲解…",
+      "publishedAt": "2026-12-21T04:00:06.000Z",
+      "fetchedAt": "2026-12-21T05:27:18.013Z",
+      "updatedAt": "2026-12-21T05:27:18.013Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [],
+      "tags": [
+        "沸点",
+        "大模型生态圈"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 1,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 23,
+      "popularityScore": 24
+    },
+    {
+      "id": "csdn_172795555",
+      "sourceId": "csdn",
+      "sourceName": "CSDN",
+      "sourceType": "community",
+      "title": "Windows 版 ChatGPT 无法启动 Skydive：Unexpected Skydive process 故障分析与解决方案",
+      "author": "Nolan Guo",
+      "originalUrl": "https://blog.csdn.net/qq_30722795/article/details/172795555",
+      "summary": "",
+      "publishedAt": "2026-12-21T04:00:00.000Z",
+      "fetchedAt": "2026-12-21T05:27:24.649Z",
+      "updatedAt": "2026-12-21T05:27:24.649Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [
+        "pitfalls"
+      ],
+      "tags": [
+        "GPT",
+        "解决",
+        "blog"
+      ],
+      "tools": [],
+      "models": [
+        "gpt"
+      ],
+      "likes": 1,
+      "replies": 0,
+      "views": 144,
+      "relevanceScore": 36,
+      "popularityScore": 36
+    },
+    {
+      "id": "csdn_172789259",
+      "sourceId": "csdn",
+      "sourceName": "CSDN",
+      "sourceType": "community",
+      "title": "π1——理解、规划与动作生成联合预训练的统一框架：从LLM出发自训VLM，推理时分解子任务并做运动级推理，生成专家预测动作且训练时预测执行该动作之后的未来视频后果，价值专家学习V/Q估计优势用于条件化",
+      "author": "v_JULY_v",
+      "originalUrl": "https://blog.csdn.net/v_JULY_v/article/details/172789259",
+      "summary": "",
+      "publishedAt": "2026-12-21T04:00:00.000Z",
+      "fetchedAt": "2026-12-21T05:27:24.649Z",
+      "updatedAt": "2026-12-21T05:27:24.649Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [],
+      "tags": [
+        "blog"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 1,
+      "replies": 0,
+      "views": 293,
+      "relevanceScore": 32,
+      "popularityScore": 44
+    },
+    {
+      "id": "csdn_172697332",
+      "sourceId": "csdn",
+      "sourceName": "CSDN",
+      "sourceType": "community",
+      "title": "2026 年 12 月 WorkBuddy 接入 GPT-6.3 Astra 教程：自定义模型填 3 项，附 curl 自测和报错对照",
+      "author": "TommyShelby_AI",
+      "originalUrl": "https://blog.csdn.net/weicanloveu/article/details/172697332",
+      "summary": "",
+      "publishedAt": "2026-12-21T04:00:00.000Z",
+      "fetchedAt": "2026-12-21T05:27:24.649Z",
+      "updatedAt": "2026-12-21T05:27:24.649Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [
+        "pitfalls",
+        "beginner"
+      ],
+      "tags": [
+        "GPT",
+        "报错",
+        "教程",
+        "blog"
+      ],
+      "tools": [],
+      "models": [
+        "gpt"
+      ],
+      "likes": 4,
+      "replies": 0,
+      "views": 472,
+      "relevanceScore": 22,
+      "popularityScore": 52
+    },
+    {
+      "id": "csdn_172697852",
+      "sourceId": "csdn",
+      "sourceName": "CSDN",
+      "sourceType": "community",
+      "title": "System Prompt 泄露样本：生产级系统提示词设计与工程防护",
+      "author": "2601_96862819",
+      "originalUrl": "https://blog.csdn.net/2601_96862819/article/details/172697852",
+      "summary": "",
+      "publishedAt": "2026-12-21T04:00:00.000Z",
+      "fetchedAt": "2026-12-21T05:27:24.649Z",
+      "updatedAt": "2026-12-21T05:27:24.649Z",
+      "category": "ai-coding",
+      "practiceCategories": [],
+      "discussionTopics": [],
+      "tags": [
+        "blog"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": 2,
+      "replies": 9,
+      "views": 240,
+      "relevanceScore": 36,
+      "popularityScore": 56
+    },
+    {
+      "id": "csdn_172690576",
+      "sourceId": "csdn",
+      "sourceName": "CSDN",
+      "sourceType": "community",
+      "title": "Gemini 4 Neon、Claude Fable 5.2、GPT-6.3 Astra 哪个更强？模型评分、编程能力与 API 费用深度对比",
+      "author": "小追兵",
+      "originalUrl": "https://blog.csdn.net/mxh1988123/article/details/172690576",
+      "summary": "",
+      "publishedAt": "2026-12-21T04:00:00.000Z",
+      "fetchedAt": "2026-12-21T05:27:24.649Z",
+      "updatedAt": "2026-12-21T05:27:24.649Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [
+        "tool-comparison"
+      ],
+      "tags": [
+        "GPT",
+        "Claude",
+        "Gemini",
+        "对比",
+        "blog"
+      ],
+      "tools": [],
+      "models": [
+        "gpt",
+        "claude",
+        "gemini"
+      ],
+      "likes": 3,
+      "replies": 0,
+      "views": 286,
+      "relevanceScore": 68,
+      "popularityScore": 46
+    },
+    {
+      "id": "csdn_172786840",
+      "sourceId": "csdn",
+      "sourceName": "CSDN",
+      "sourceType": "community",
+      "title": "MIT+NO CLAUDE许可证拆解：条款要点、npm/Cargo/Python写法与4个合规坑",
+      "author": "qq_39794739",
+      "originalUrl": "https://blog.csdn.net/qq_39794739/article/details/172786840",
+      "summary": "",
+      "publishedAt": "2026-12-21T04:00:00.000Z",
+      "fetchedAt": "2026-12-21T05:27:24.649Z",
+      "updatedAt": "2026-12-21T05:27:24.649Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "python",
+        "javascript"
+      ],
+      "discussionTopics": [
+        "pitfalls"
+      ],
+      "tags": [
+        "Claude",
+        "Python",
+        "JavaScript",
+        "blog"
+      ],
+      "tools": [],
+      "models": [
+        "claude"
+      ],
+      "likes": 5,
+      "replies": 0,
+      "views": 362,
+      "relevanceScore": 38,
+      "popularityScore": 50
+    },
+    {
+      "id": "v2ex_1266266",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "机场所有节点集体拉胯，全部高延迟，有人遇到同样的问题吗？",
+      "author": "haxixi",
+      "originalUrl": "https://www.v2ex.com/t/1266266",
+      "summary": "继上次解决了 codex 的重连之后 最近几天机场的所有节点延迟都极高 之前普遍延迟在 100 左右 从上周三开始，大部分延迟在 400+，偶尔有少部分在 250+ 节点都是可用的，但是延迟太高，太蛋疼了 大佬们遇到过吗？有没有什么解决思路？ 今年这是换的第 4 个还是 5 个机场了。",
+      "publishedAt": "2026-12-21T03:56:08.000Z",
+      "fetchedAt": "2026-12-21T05:27:21.449Z",
+      "updatedAt": "2026-12-21T05:27:21.449Z",
+      "category": "ai-tools",
+      "practiceCategories": [
+        "ai-coding"
+      ],
+      "discussionTopics": [
+        "pitfalls"
+      ],
+      "tags": [
+        "Codex",
+        "AI 编程实战",
+        "问题",
+        "解决",
+        "问与答"
+      ],
+      "tools": [
+        "codex"
+      ],
+      "models": [],
+      "likes": null,
+      "replies": 1,
+      "views": null,
+      "relevanceScore": 39,
+      "popularityScore": 27
+    },
+    {
+      "id": "juejin_pin_7721240178656690214",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "mac系统太低了要用codex的skydive需要更新 更新后会不会导致一些老应用不能用",
+      "author": "不关橙猫猫的事",
+      "originalUrl": "https://juejin.cn/pin/7721240178656690214",
+      "summary": "mac系统太低了要用codex的skydive需要更新 更新后会不会导致一些老应用不能用",
+      "publishedAt": "2026-12-21T03:53:02.000Z",
+      "fetchedAt": "2026-12-21T05:27:18.013Z",
+      "updatedAt": "2026-12-21T05:27:18.013Z",
+      "category": "ai-tools",
+      "practiceCategories": [
+        "ai-coding"
+      ],
+      "discussionTopics": [
+        "updates"
+      ],
+      "tags": [
+        "Codex",
+        "AI 编程实战",
+        "更新",
+        "沸点",
+        "上班摸鱼"
+      ],
+      "tools": [
+        "codex"
+      ],
+      "models": [],
+      "likes": 0,
+      "replies": 2,
+      "views": null,
+      "relevanceScore": 44,
+      "popularityScore": 47
+    },
+    {
+      "id": "cnblogs_fb686df523e288",
+      "sourceId": "cnblogs",
+      "sourceName": "博客园",
+      "sourceType": "community",
+      "title": "[深度学习] 大模型学习12-Agent Skills入门与进阶.md - 落痕的寒假",
+      "author": "落痕的寒假",
+      "originalUrl": "https://www.cnblogs.com/luohenyueji/p/24034165",
+      "summary": "使用大语言模型时，用户通常先把需求写成一段提示词发给模型，模型再根据提示词作答。为了让回答更符合预期，用户还可以在提示词里写明处理步骤，并说明对输出内容和格式的要求。这种通过设计和改进提示词来提高回答质量的做法，被称为提示词工程。 提示词工程简单易用，即使没有编程基础也能上手，其进一步介绍见提示词工",
+      "publishedAt": "2026-12-21T03:45:00.000Z",
+      "fetchedAt": "2026-12-21T05:27:29.890Z",
+      "updatedAt": "2026-12-21T05:27:29.890Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "ai-agent",
+        "ai-skills"
+      ],
+      "discussionTopics": [
+        "beginner"
+      ],
+      "tags": [
+        "AI Agent",
+        "AI Skills",
+        "上手"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 63,
+      "popularityScore": null
+    },
+    {
+      "id": "v2ex_1266262",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "分享一个不用第三方软件的 AirPods 降噪/通透快捷键方案（macOS）",
+      "author": "Neal8086",
+      "originalUrl": "https://www.v2ex.com/t/1266262",
+      "summary": "想在 Mac 上直接按键盘快捷键切换 AirPods 的降噪和通透，不用每次打开控制中心。借助 ChatGPT 排查后，找到了一个不依赖界面自动化的方案：**快捷指令 + Swift + Core Audio HAL**。 实测环境：macOS 27.3 + AirPods Pro 2，使用 Ctrl + Option + A 可以双向切换。无需安装第三方应用，无需辅助功能权限或管理员权限运行脚本。 ## 配置步骤…",
+      "publishedAt": "2026-12-21T03:44:28.000Z",
+      "fetchedAt": "2026-12-21T05:27:21.449Z",
+      "updatedAt": "2026-12-21T05:27:21.449Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "app-dev",
+        "automation"
+      ],
+      "discussionTopics": [],
+      "tags": [
+        "GPT",
+        "App 开发",
+        "AI 自动化",
+        "实测",
+        "分享",
+        "macOS"
+      ],
+      "tools": [],
+      "models": [
+        "gpt"
+      ],
+      "likes": null,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 37,
+      "popularityScore": 0
+    },
+    {
+      "id": "juejin_7721348941287096360",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "LLM 推理工程完整指南：从三层架构到生产落地",
+      "author": "前端小小栈",
+      "originalUrl": "https://juejin.cn/post/7721348941287096360",
+      "summary": "推理工程让生成式模型更快更省更稳：三层架构配合三角取舍，用量化等五类技术优化算力与带宽瓶颈，落地到生产。",
+      "publishedAt": "2026-12-21T03:33:40.000Z",
+      "fetchedAt": "2026-12-21T05:27:18.013Z",
+      "updatedAt": "2026-12-21T05:27:18.013Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "frontend",
+        "backend"
+      ],
+      "discussionTopics": [
+        "beginner"
+      ],
+      "tags": [
+        "前端开发",
+        "后端开发",
+        "后端",
+        "前端",
+        "人工智能"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 0,
+      "replies": 0,
+      "views": 34,
+      "relevanceScore": 50,
+      "popularityScore": 28
+    },
+    {
+      "id": "juejin_7721232857575161892",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "人类不再逐行看代码，拿什么验收：从 Rattle 看黑灯软件工厂的信任基线",
+      "author": "Cosolar",
+      "originalUrl": "https://juejin.cn/post/7721232857575161892",
+      "summary": "先看两个放在一起有点矛盾的数字。 Anthropic 在 2026 年 11 月 25 日发了篇文章，讲他们怎么把 Messages API 从 Python 迁到 Rust。Claude 写出的 R",
+      "publishedAt": "2026-12-21T03:33:39.000Z",
+      "fetchedAt": "2026-12-21T05:27:18.013Z",
+      "updatedAt": "2026-12-21T05:27:18.013Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "backend",
+        "python"
+      ],
+      "discussionTopics": [],
+      "tags": [
+        "Claude",
+        "后端开发",
+        "Python",
+        "AIGC",
+        "Rust",
+        "人工智能"
+      ],
+      "tools": [],
+      "models": [
+        "claude"
+      ],
+      "likes": 0,
+      "replies": 0,
+      "views": 50,
+      "relevanceScore": 47,
+      "popularityScore": 35
+    },
+    {
+      "id": "juejin_7721243891563593779",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "【AI+游戏开发】拿 GPT 把 1 张静态立绘变成可玩格斗角色，我折腾了五天，治好了它偷长手指的毛病",
+      "author": "小酒星小杜",
+      "originalUrl": "https://juejin.cn/post/7721243891563593779",
+      "summary": "用 GPT 把单张 2D 角色透明 PNG 变成 Web 与 Godot 4 可玩格斗角色的五天踩坑实录：从修好大披风 57px 滑步、拆开视觉感知与算术门禁防多长手指，到免绑骨 6x14 弹簧网格与",
+      "publishedAt": "2026-12-21T03:32:14.000Z",
+      "fetchedAt": "2026-12-21T05:27:18.013Z",
+      "updatedAt": "2026-12-21T05:27:18.013Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "web-dev",
+        "open-source"
+      ],
+      "discussionTopics": [
+        "pitfalls"
+      ],
+      "tags": [
+        "GPT",
+        "网站开发",
+        "开源项目",
+        "踩坑",
+        "AIGC",
+        "游戏开发"
+      ],
+      "tools": [],
+      "models": [
+        "gpt"
+      ],
+      "likes": 0,
+      "replies": 0,
+      "views": 33,
+      "relevanceScore": 42,
+      "popularityScore": 28
+    },
+    {
+      "id": "v2ex_1266249",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "零推理成本，零幻觉，完全免费，不限次数",
+      "author": "Mason8",
+      "originalUrl": "https://www.v2ex.com/t/1266249",
+      "summary": "经过反复思考，还是决定开源自己的大模型项目 零推理成本，零幻觉，完全免费，不限次数 单方面宣布，人类通往 AGI 的路，多了一条 https://deepsleep.gagalang.cn",
+      "publishedAt": "2026-12-21T03:24:27.000Z",
+      "fetchedAt": "2026-12-21T05:27:21.449Z",
+      "updatedAt": "2026-12-21T05:27:21.449Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "open-source"
+      ],
+      "discussionTopics": [
+        "pricing-quota"
+      ],
+      "tags": [
+        "开源项目",
+        "分享",
+        "免费",
+        "分享发现"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": null,
+      "replies": 4,
+      "views": null,
+      "relevanceScore": 31,
+      "popularityScore": 47
+    },
+    {
+      "id": "v2ex_1266243",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "臭不要脸的 OpenAI 天天降智",
+      "author": "pikasa",
+      "originalUrl": "https://www.v2ex.com/t/1266243",
+      "summary": "整天重置重置，装大善人，结果是背后给你偷偷路由到 5.6luna，不要脸的东西",
+      "publishedAt": "2026-12-21T03:19:36.000Z",
+      "fetchedAt": "2026-12-21T05:27:21.449Z",
+      "updatedAt": "2026-12-21T05:27:21.449Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [
+        "updates"
+      ],
+      "tags": [
+        "GPT",
+        "OpenAI"
+      ],
+      "tools": [],
+      "models": [
+        "gpt"
+      ],
+      "likes": null,
+      "replies": 18,
+      "views": null,
+      "relevanceScore": 50,
+      "popularityScore": 72
+    },
+    {
+      "id": "v2ex_1266238",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "使用了 Skydive 后的真实感受",
+      "author": "GoGoDuck",
+      "originalUrl": "https://www.v2ex.com/t/1266238",
+      "summary": "Skydive 刚出的时候，我以为只是 Computer Use 加了个语音，没太在意。 后来看到几个 YouTube 博主用它打 CS、玩英雄联盟、剪视频、用 PS 修图，看得我跃跃欲试。自己上手，靠动嘴让它帮我画了张 CAD 图：延迟很低，操作很准。我之前完全不会 CAD，也画出来了。 体验完我坐在椅子上愣了几秒。它跟以前的 Computer Use 不一样：不是截一张图、走一步，而是实时看着屏幕操作。我觉得这可…",
+      "publishedAt": "2026-12-21T03:14:51.000Z",
+      "fetchedAt": "2026-12-21T05:27:21.449Z",
+      "updatedAt": "2026-12-21T05:27:21.449Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [
+        "beginner"
+      ],
+      "tags": [
+        "GPT",
+        "体验",
+        "上手",
+        "OpenAI"
+      ],
+      "tools": [],
+      "models": [
+        "gpt"
+      ],
+      "likes": null,
+      "replies": 6,
+      "views": null,
+      "relevanceScore": 49,
+      "popularityScore": 54
+    },
+    {
+      "id": "v2ex_1266237",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "做了一个免费工具 AIRove：手机端到端加密直连本地 Mac，继续操控 Codex 和 Antigravity",
+      "author": "biubiu3000",
+      "originalUrl": "https://www.v2ex.com/t/1266237",
+      "summary": "平时在 Mac 上重度双修 Codex 和 Antigravity 写代码，一直有个很烦的痛点：任务跑到一半要下班、吃饭或者开会，人一离开工位就彻底失联；更尴尬的是，经常跑到一半卡在 macOS 权限弹窗或者浏览器扫码登录页，官方自带远程或者纯命令行根本救不了。 自己实在受不了，前前后后折腾了快 100 个 Build，做了个三端（macOS / iOS / Android）免费的伴侣 App —— **AIRove…",
+      "publishedAt": "2026-12-21T03:14:26.000Z",
+      "fetchedAt": "2026-12-21T05:27:21.449Z",
+      "updatedAt": "2026-12-21T05:27:21.449Z",
+      "category": "ai-tools",
+      "practiceCategories": [
+        "ai-coding",
+        "app-dev",
+        "frontend"
+      ],
+      "discussionTopics": [
+        "pricing-quota"
+      ],
+      "tags": [
+        "Antigravity",
+        "Codex",
+        "AI 编程实战",
+        "App 开发",
+        "分享",
+        "免费"
+      ],
+      "tools": [
+        "antigravity",
+        "codex"
+      ],
+      "models": [],
+      "likes": null,
+      "replies": 1,
+      "views": null,
+      "relevanceScore": 84,
+      "popularityScore": 27
+    },
+    {
+      "id": "v2ex_1266236",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "gpt 把对话和 codex 合并额度后，额度用的跟放血一样",
+      "author": "minecraftyusei",
+      "originalUrl": "https://www.v2ex.com/t/1266236",
+      "summary": "RT 20 刀的 plan，5 小时额度哗哗流",
+      "publishedAt": "2026-12-21T03:14:20.000Z",
+      "fetchedAt": "2026-12-21T05:27:21.449Z",
+      "updatedAt": "2026-12-21T05:27:21.449Z",
+      "category": "ai-tools",
+      "practiceCategories": [
+        "ai-coding"
+      ],
+      "discussionTopics": [
+        "pricing-quota"
+      ],
+      "tags": [
+        "Codex",
+        "GPT",
+        "AI 编程实战",
+        "额度",
+        "OpenAI"
+      ],
+      "tools": [
+        "codex"
+      ],
+      "models": [
+        "gpt"
+      ],
+      "likes": null,
+      "replies": 1,
+      "views": null,
+      "relevanceScore": 85,
+      "popularityScore": 27
+    },
+    {
+      "id": "juejin_7721261370171736098",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "我把 AI 办公工作台做成了本地优先的开源桌面应用：不用登录、不用后端、数据不出本机",
+      "author": "Wellijohn",
+      "originalUrl": "https://juejin.cn/post/7721261370171736098",
+      "summary": "零登录、零后端、数据不出本机：用 Electron 45 + React 19 + TypeScript 做的开源 AI 办公工作台，13 家模型厂商直连，内置本地 Agent、文档生产、会议纪要、工作流与定时任务。",
+      "publishedAt": "2026-12-21T03:11:24.000Z",
+      "fetchedAt": "2026-12-21T05:27:18.013Z",
+      "updatedAt": "2026-12-21T05:27:18.013Z",
+      "category": "ai-agent",
+      "practiceCategories": [
+        "ai-agent",
+        "automation",
+        "open-source",
+        "backend",
+        "typescript",
+        "react"
+      ],
+      "discussionTopics": [],
+      "tags": [
+        "AI Agent",
+        "AI 自动化",
+        "人工智能",
+        "Agent",
+        "开源"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": 0,
+      "replies": 0,
+      "views": 43,
+      "relevanceScore": 36,
+      "popularityScore": 32
+    },
+    {
+      "id": "v2ex_1266229",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "为什么有人觉得 DeepSeek 行？",
+      "author": "cchuang",
+      "originalUrl": "https://www.v2ex.com/t/1266229",
+      "summary": "我用了一下，官方 API，蠢到起飞🛫 甚至不如我自己部署的 Qwen4，给它划清边界还是能干活的。 DeepSeek 只会瞎编。瞎编后还得花几倍功夫去发现瞎编的地方。",
+      "publishedAt": "2026-12-21T03:07:15.000Z",
+      "fetchedAt": "2026-12-21T05:27:21.449Z",
+      "updatedAt": "2026-12-21T05:27:21.449Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "deployment"
+      ],
+      "discussionTopics": [],
+      "tags": [
+        "DeepSeek",
+        "产品部署",
+        "问与答"
+      ],
+      "tools": [],
+      "models": [
+        "deepseek"
+      ],
+      "likes": null,
+      "replies": 54,
+      "views": null,
+      "relevanceScore": 32,
+      "popularityScore": 90
+    },
+    {
+      "id": "v2ex_1266223",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "gemini 3 时代，我一直诋毁唾骂谷歌，现在我向他道歉",
+      "author": "burnsby",
+      "originalUrl": "https://www.v2ex.com/t/1266223",
+      "summary": "用 neon 至今，基本没有出现任何幺蛾子，不封号（搞反代的不算）、不降脂、订阅方便，模型便宜管饱，速度快。新的 氦 模型更是猛的一塌糊涂，除了缓存有问题之外基本上没恶心你。之前唾骂它也是 gemini3 以及 antigravity 确实垃圾，但是那只是谷歌确实做的垃圾，没有以次充好。 A➗就不说了，➗中➗。主要是 O➗，之前就因为降智问题停止订阅了，结果我在上周对 6.3astra 慕名之下订阅的 gpt，还没用…",
+      "publishedAt": "2026-12-21T02:57:44.000Z",
+      "fetchedAt": "2026-12-21T05:27:21.449Z",
+      "updatedAt": "2026-12-21T05:27:21.449Z",
+      "category": "ai-tools",
+      "practiceCategories": [
+        "ai-coding"
+      ],
+      "discussionTopics": [
+        "pricing-quota",
+        "updates"
+      ],
+      "tags": [
+        "Antigravity",
+        "GPT",
+        "Gemini",
+        "AI 编程实战",
+        "问题",
+        "订阅"
+      ],
+      "tools": [
+        "antigravity"
+      ],
+      "models": [
+        "gpt",
+        "gemini"
+      ],
+      "likes": null,
+      "replies": 12,
+      "views": null,
+      "relevanceScore": 85,
+      "popularityScore": 65
+    },
+    {
+      "id": "v2ex_1266214",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "AI 时代,我逐渐丧失了深度思考的乐趣",
+      "author": "nenseso",
+      "originalUrl": "https://www.v2ex.com/t/1266214",
+      "summary": "AI 时代来临以后,我的工作流发生了翻天覆地的变化.24 年那年我还主要用网页版 GPT-4o 辅助编程,它对我来说更多的是一个加强版的 Google 搜索和 stackoverflow,我还经常因为模型幻觉瞎编 API 而头疼. 到 25 年,codex,claude 等一系列 harness 参与到工作流,我的工作流变成不再关注具体实现细节,只需要写好实现文档,然后逐步拆解实现步骤,codex,claude 负责…",
+      "publishedAt": "2026-12-21T02:45:50.000Z",
+      "fetchedAt": "2026-12-21T05:27:21.449Z",
+      "updatedAt": "2026-12-21T05:27:21.449Z",
+      "category": "ai-tools",
+      "practiceCategories": [
+        "ai-coding",
+        "web-dev",
+        "automation"
+      ],
+      "discussionTopics": [
+        "updates"
+      ],
+      "tags": [
+        "Codex",
+        "GPT",
+        "Claude",
+        "AI 编程实战",
+        "网站开发",
+        "程序员"
+      ],
+      "tools": [
+        "codex"
+      ],
+      "models": [
+        "gpt",
+        "claude"
+      ],
+      "likes": null,
+      "replies": 15,
+      "views": null,
+      "relevanceScore": 74,
+      "popularityScore": 69
+    },
+    {
+      "id": "cnblogs_a8e546a725e0f8",
+      "sourceId": "cnblogs",
+      "sourceName": "博客园",
+      "sourceType": "community",
+      "title": "Mac环境下ollama部署和体验 - 程序员欣宸",
+      "author": "程序员欣宸",
+      "originalUrl": "https://www.cnblogs.com/bolingcavalry/p/24031054",
+      "summary": "本文记录在Mac环境下部署和体验ollama的完整过程，包括ollama与LLM的关系、安装步骤、常用命令参数，以及本地运行大模型的实际体验，适合初步尝试阶段参考。",
+      "publishedAt": "2026-12-21T02:40:00.000Z",
+      "fetchedAt": "2026-12-21T05:27:29.890Z",
+      "updatedAt": "2026-12-21T05:27:29.890Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "deployment"
+      ],
+      "discussionTopics": [
+        "beginner"
+      ],
+      "tags": [
+        "Llama",
+        "产品部署",
+        "体验"
+      ],
+      "tools": [],
+      "models": [
+        "llama",
+        "other-models"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 68,
+      "popularityScore": null
+    },
+    {
+      "id": "v2ex_1266205",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "不得不说 Gemini4 这次的智商和审美都挺在线的",
+      "author": "pigz",
+      "originalUrl": "https://www.v2ex.com/t/1266205",
+      "summary": "周末让美国大豆包帮我整理收藏夹，交流起来挺顺畅的，全程说人话，比之前流口水的 gemini3 好太多了， 顺便让他用收藏夹内容生成了个导航页，终于不是千篇一律的渐变阴影和层叠卡片，虽然也没有很惊艳甚至有些素净，但我觉得这种风格还挺好看的 https://i.imgur.com/KDg7jI1.png",
+      "publishedAt": "2026-12-21T02:31:20.000Z",
+      "fetchedAt": "2026-12-21T05:27:21.449Z",
+      "updatedAt": "2026-12-21T05:27:21.449Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [],
+      "tags": [
+        "Gemini",
+        "豆包",
+        "程序员"
+      ],
+      "tools": [],
+      "models": [
+        "gemini",
+        "doubao"
+      ],
+      "likes": null,
+      "replies": 1,
+      "views": null,
+      "relevanceScore": 55,
+      "popularityScore": 27
+    },
+    {
+      "id": "v2ex_1266193",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "通过 goolge play 订阅了 claude，秒弹 kyc，没成功，主动取消订阅，会退款吗",
+      "author": "imrover",
+      "originalUrl": "https://www.v2ex.com/t/1266193",
+      "summary": "订阅的 pro,第一次订阅，秒弹 kyc，因为资料没在身边，再次就找不到入口，也不弹了，一直显示 free 套餐 然后 gmail 及订阅都有提醒：如果您不于 2026 年 12 月 22 日之前使用该订阅内容，系统会为您取消订阅，并退还您已支付的所有款项。 因为一直使用不了 pro，点击后台还显示已订阅，所以期间主动取消订阅了（24 小时之内），原本想这款项会原路退回，今天早上收到了邮件：系统将于 2027 年 1…",
+      "publishedAt": "2026-12-21T02:14:41.000Z",
+      "fetchedAt": "2026-12-21T05:27:21.449Z",
+      "updatedAt": "2026-12-21T05:27:21.449Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [
+        "pricing-quota"
+      ],
+      "tags": [
+        "Claude",
+        "订阅",
+        "程序员"
+      ],
+      "tools": [],
+      "models": [
+        "claude"
+      ],
+      "likes": null,
+      "replies": 11,
+      "views": null,
+      "relevanceScore": 36,
+      "popularityScore": 63
+    },
+    {
+      "id": "juejin_7721239596302254134",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "AI 半路去玩游戏？我给 Agent 加了个「目标漂移哨兵」，在哪一步跑偏当场标出来",
+      "author": "海螺_AIHCC",
+      "originalUrl": "https://juejin.cn/post/7721239596302254134",
+      "summary": "AI 半路去玩游戏？我给 Agent 加了个「目标漂移哨兵」，在哪一步跑偏当场标出来 先说疼点。Agent 处理一个多步任务时，最怕的不是报错——报错至少你会看到。最怕的是它\"很顺滑地\"偏离目标：你让",
+      "publishedAt": "2026-12-21T02:14:18.000Z",
+      "fetchedAt": "2026-12-21T05:27:18.013Z",
+      "updatedAt": "2026-12-21T05:27:18.013Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "ai-agent"
+      ],
+      "discussionTopics": [
+        "pitfalls"
+      ],
+      "tags": [
+        "AI Agent",
+        "报错",
+        "人工智能",
+        "LLM",
+        "游戏"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 1,
+      "replies": 0,
+      "views": 38,
+      "relevanceScore": 45,
+      "popularityScore": 39
+    },
+    {
+      "id": "juejin_7721022040556716083",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "从零开始：在昇腾 Atlas 300I Pro 上部署 Qwen2.5-0.5B",
+      "author": "serpmelon",
+      "originalUrl": "https://juejin.cn/post/7721022040556716083",
+      "summary": "一、写在前面 如果你第一次接触昇腾 NPU，想在自己的服务器上部署一个开源大模型，那么这篇文章可以作为一次入门实践。 本文不讨论复杂的模型训练，也不涉及模型微调。我们只做一件事： 在昇腾 Atlas",
+      "publishedAt": "2026-12-21T01:42:20.000Z",
+      "fetchedAt": "2026-12-21T05:27:18.013Z",
+      "updatedAt": "2026-12-21T05:27:18.013Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "open-source",
+        "backend",
+        "deployment"
+      ],
+      "discussionTopics": [
+        "beginner"
+      ],
+      "tags": [
+        "Qwen",
+        "开源项目",
+        "后端开发",
+        "后端",
+        "LLM"
+      ],
+      "tools": [],
+      "models": [
+        "qwen",
+        "other-models"
+      ],
+      "likes": 1,
+      "replies": 0,
+      "views": 34,
+      "relevanceScore": 64,
+      "popularityScore": 37
+    },
+    {
+      "id": "v2ex_1266158",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下",
+      "author": "programMrxu",
+      "originalUrl": "https://www.v2ex.com/t/1266158",
+      "summary": "1. plus 只有一个小时的体验时间每周。 2. 即使充了 pro 也只有 25 的体验时间每周。 对于实际使用感觉没多大帮助。 以上只是我个人感觉。！！！",
+      "publishedAt": "2026-12-21T01:14:12.000Z",
+      "fetchedAt": "2026-12-21T05:27:21.449Z",
+      "updatedAt": "2026-12-21T05:27:21.449Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [
+        "beginner"
+      ],
+      "tags": [
+        "GPT",
+        "体验",
+        "OpenAI"
+      ],
+      "tools": [],
+      "models": [
+        "gpt"
+      ],
+      "likes": null,
+      "replies": 56,
+      "views": null,
+      "relevanceScore": 45,
+      "popularityScore": 90
+    },
+    {
+      "id": "cnblogs_4404e70a2c7a06",
+      "sourceId": "cnblogs",
+      "sourceName": "博客园",
+      "sourceType": "community",
+      "title": "一个开源免费的AI工具，让AI Agent 能访问全网 15+主流平台的数据！ - 狂师",
+      "author": "狂师",
+      "originalUrl": "https://www.cnblogs.com/jinjiangongzuoshi/p/24031727",
+      "summary": "大家好，我是狂师。 作为天天使唤 AI Agent 干活的人，下面这几件事你多半碰过。让它帮你调研个选题，小红书上的笔记它一篇都搜不到。让它总结一个 B站视频，它拿不到字幕，只能靠标题和简介猜。让它去看看 X 上大家怎么评价一个新项目，登录墙直接把它挡在外面。V2EX、雪球这些中文社区的内容，它自带",
+      "publishedAt": "2026-12-21T01:11:00.000Z",
+      "fetchedAt": "2026-12-21T05:27:29.890Z",
+      "updatedAt": "2026-12-21T05:27:29.890Z",
+      "category": "ai-agent",
+      "practiceCategories": [
+        "ai-agent",
+        "open-source"
+      ],
+      "discussionTopics": [
+        "pricing-quota"
+      ],
+      "tags": [
+        "AI Agent",
+        "开源项目",
+        "免费"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 40,
+      "popularityScore": null
+    },
+    {
+      "id": "sspai_f0162ae822f868",
+      "sourceId": "sspai",
+      "sourceName": "少数派",
+      "sourceType": "community",
+      "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+      "author": "少数派编辑部",
+      "originalUrl": "https://sspai.com/post/121121",
+      "summary": "Anthropic 宣布扩大 Claude 安全限制 尊界制动踏板支架断裂事件通报调查结果，厂商启动召回 OpenAI 融资受阻 谷歌限制未登录用户查看前三页搜索结果 1Password 被假面试者植入恶意代码导致数据泄漏 苹果对中国大陆账号换区施加频率限制 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+      "publishedAt": "2026-12-20T23:11:40.000Z",
+      "fetchedAt": "2026-12-21T05:27:34.291Z",
+      "updatedAt": "2026-12-21T05:27:34.291Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [
+        "pitfalls"
+      ],
+      "tags": [
+        "GPT",
+        "Claude",
+        "效率工具"
+      ],
+      "tools": [],
+      "models": [
+        "gpt",
+        "claude"
+      ],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 55,
+      "popularityScore": null
+    },
     {
       "id": "v2ex_1266136",
       "sourceId": "v2ex",
@@ -186,7 +1802,7 @@
       "replies": 5,
       "views": null,
       "relevanceScore": 64,
-      "popularityScore": 51
+      "popularityScore": 50
     },
     {
       "id": "v2ex_1266123",
@@ -217,7 +1833,7 @@
       "replies": 1,
       "views": null,
       "relevanceScore": 54,
-      "popularityScore": 27
+      "popularityScore": 26
     },
     {
       "id": "v2ex_1266122",
@@ -251,7 +1867,7 @@
       "replies": 1,
       "views": null,
       "relevanceScore": 23,
-      "popularityScore": 27
+      "popularityScore": 26
     },
     {
       "id": "v2ex_1266121",
@@ -363,6 +1979,37 @@
       "popularityScore": 0
     },
     {
+      "id": "juejin_7720962766127136802",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "网页调大模型 API 正常，AI 桌面端却报 UNABLE_TO_GET_ISSUER_CERT？",
+      "author": "yangxiuxiu1115",
+      "originalUrl": "https://juejin.cn/post/7720962766127136802",
+      "summary": "网页调大模型 API 正常，AI 桌面端/Electron 却报 UNABLE_TO_GET_ISSUER_CERT？拆解 3 类根因与交叉签名冲突，附零依赖诊断 CLI。",
+      "publishedAt": "2026-12-20T15:47:28.000Z",
+      "fetchedAt": "2026-12-21T05:27:18.013Z",
+      "updatedAt": "2026-12-21T05:27:18.013Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "web-dev"
+      ],
+      "discussionTopics": [],
+      "tags": [
+        "网站开发",
+        "Electron"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 0,
+      "replies": 1,
+      "views": 34,
+      "relevanceScore": 32,
+      "popularityScore": 43
+    },
+    {
       "id": "juejin_pin_7721180898762981376",
       "sourceId": "juejin",
       "sourceName": "稀土掘金",
@@ -424,7 +2071,7 @@
       "replies": 4,
       "views": 366,
       "relevanceScore": 34,
-      "popularityScore": 55
+      "popularityScore": 54
     },
     {
       "id": "v2ex_1266114",
@@ -486,7 +2133,7 @@
       "replies": 0,
       "views": 46,
       "relevanceScore": 50,
-      "popularityScore": 33
+      "popularityScore": 32
     },
     {
       "id": "v2ex_1266112",
@@ -523,7 +2170,7 @@
       "replies": 1,
       "views": null,
       "relevanceScore": 33,
-      "popularityScore": 27
+      "popularityScore": 26
     },
     {
       "id": "v2ex_1266111",
@@ -536,7 +2183,7 @@
       "summary": "",
       "publishedAt": "2026-12-20T14:43:04.000Z",
       "fetchedAt": "2026-12-20T17:15:46.066Z",
-      "updatedAt": "2026-12-20T21:30:12.517Z",
+      "updatedAt": "2026-12-21T05:27:21.449Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [],
@@ -550,10 +2197,10 @@
         "gpt"
       ],
       "likes": null,
-      "replies": 15,
+      "replies": 46,
       "views": null,
       "relevanceScore": 45,
-      "popularityScore": 68
+      "popularityScore": 85
     },
     {
       "id": "cnblogs_9a67698a737f5e",
@@ -566,7 +2213,7 @@
       "summary": "【轻量化复刻大模型 / π0.7】（2）项目总体架构 目录【轻量化复刻大模型 / π0.7】（2）项目总体架构0x00 概要0x01 总体架构（本项目 CPU 简化版）1.1 基础架构（组件清单与职责）1.2 数据流程（训练）1.3 数据流程（推理，含 RTC + 可选 CFG）1.4 架构（前缀块",
       "publishedAt": "2026-12-20T14:41:00.000Z",
       "fetchedAt": "2026-12-20T17:15:57.483Z",
-      "updatedAt": "2026-12-20T21:30:53.985Z",
+      "updatedAt": "2026-12-21T05:27:29.890Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [],
@@ -750,7 +2397,7 @@
       "replies": 8,
       "views": null,
       "relevanceScore": 100,
-      "popularityScore": 58
+      "popularityScore": 57
     },
     {
       "id": "v2ex_1266104",
@@ -787,7 +2434,7 @@
       "replies": 1,
       "views": null,
       "relevanceScore": 50,
-      "popularityScore": 27
+      "popularityScore": 26
     },
     {
       "id": "juejin_7720880669803675689",
@@ -861,7 +2508,7 @@
       "replies": 0,
       "views": 44,
       "relevanceScore": 94,
-      "popularityScore": 40
+      "popularityScore": 39
     },
     {
       "id": "v2ex_1266103",
@@ -904,7 +2551,7 @@
       "replies": 6,
       "views": null,
       "relevanceScore": 80,
-      "popularityScore": 53
+      "popularityScore": 52
     },
     {
       "id": "juejin_pin_7720933354451796008",
@@ -934,7 +2581,7 @@
       "replies": 1,
       "views": null,
       "relevanceScore": 32,
-      "popularityScore": 51
+      "popularityScore": 50
     },
     {
       "id": "v2ex_1266097",
@@ -976,7 +2623,7 @@
       "replies": 13,
       "views": null,
       "relevanceScore": 62,
-      "popularityScore": 66
+      "popularityScore": 65
     },
     {
       "id": "v2ex_1266095",
@@ -1046,7 +2693,7 @@
       "replies": 1,
       "views": null,
       "relevanceScore": 82,
-      "popularityScore": 27
+      "popularityScore": 26
     },
     {
       "id": "segmentfault_2dc67f4f6c1e68",
@@ -1059,7 +2706,7 @@
       "summary": "ai agent开发现在主流是用什么技术栈呢 Python，langchain？",
       "publishedAt": "2026-12-20T12:06:42.000Z",
       "fetchedAt": "2026-12-20T17:15:47.849Z",
-      "updatedAt": "2026-12-20T21:30:14.025Z",
+      "updatedAt": "2026-12-21T05:27:22.803Z",
       "category": "llm-models",
       "practiceCategories": [
         "ai-agent",
@@ -1114,7 +2761,7 @@
       "replies": 0,
       "views": 69,
       "relevanceScore": 47,
-      "popularityScore": 50
+      "popularityScore": 49
     },
     {
       "id": "juejin_pin_7720906105161777152",
@@ -1148,7 +2795,7 @@
       "replies": 0,
       "views": null,
       "relevanceScore": 23,
-      "popularityScore": 34
+      "popularityScore": 33
     },
     {
       "id": "csdn_172789074",
@@ -1210,7 +2857,7 @@
       "replies": 31,
       "views": 16948,
       "relevanceScore": 42,
-      "popularityScore": 98
+      "popularityScore": 96
     },
     {
       "id": "juejin_pin_7720989971071139883",
@@ -1257,7 +2904,7 @@
       "summary": "点击查看原文>",
       "publishedAt": "2026-12-20T10:00:00.000Z",
       "fetchedAt": "2026-12-20T04:52:20.006Z",
-      "updatedAt": "2026-12-20T21:30:58.533Z",
+      "updatedAt": "2026-12-21T05:27:35.315Z",
       "category": "ai-tools",
       "practiceCategories": [
         "ai-coding"
@@ -1315,7 +2962,7 @@
       "replies": 2,
       "views": null,
       "relevanceScore": 42,
-      "popularityScore": 36
+      "popularityScore": 35
     },
     {
       "id": "cnblogs_1ac3980f4f63ed",
@@ -1504,7 +3151,7 @@
       "replies": 0,
       "views": 66,
       "relevanceScore": 36,
-      "popularityScore": 49
+      "popularityScore": 48
     },
     {
       "id": "v2ex_1266071",
@@ -1537,7 +3184,7 @@
       "replies": 2,
       "views": null,
       "relevanceScore": 67,
-      "popularityScore": 36
+      "popularityScore": 35
     },
     {
       "id": "cnblogs_f43b987328537d",
@@ -1618,7 +3265,7 @@
       "summary": "知识库截止日期是 24 年 6 月.. 这是哪个版本的 luna 😂 ![codex 截图](https://pbs.twimg.com/media/HZ-FEE_bAAA7dmd?format=jpg&name=large)",
       "publishedAt": "2026-12-20T08:48:37.000Z",
       "fetchedAt": "2026-12-20T12:02:24.359Z",
-      "updatedAt": "2026-12-20T21:30:12.517Z",
+      "updatedAt": "2026-12-21T05:27:21.449Z",
       "category": "ai-tools",
       "practiceCategories": [
         "ai-coding",
@@ -1641,10 +3288,10 @@
         "gpt"
       ],
       "likes": null,
-      "replies": 20,
+      "replies": 52,
       "views": null,
       "relevanceScore": 81,
-      "popularityScore": 72
+      "popularityScore": 86
     },
     {
       "id": "juejin_7720932809657794598",
@@ -1681,7 +3328,7 @@
       "replies": 0,
       "views": 30,
       "relevanceScore": 55,
-      "popularityScore": 26
+      "popularityScore": 25
     },
     {
       "id": "juejin_pin_7720813617650843683",
@@ -1716,7 +3363,7 @@
       "replies": 1,
       "views": null,
       "relevanceScore": 72,
-      "popularityScore": 41
+      "popularityScore": 40
     },
     {
       "id": "v2ex_1266068",
@@ -1961,7 +3608,7 @@
       "replies": 3,
       "views": null,
       "relevanceScore": 45,
-      "popularityScore": 42
+      "popularityScore": 41
     },
     {
       "id": "juejin_7720923647272189990",
@@ -1993,7 +3640,7 @@
       "replies": 0,
       "views": 34,
       "relevanceScore": 41,
-      "popularityScore": 28
+      "popularityScore": 27
     },
     {
       "id": "v2ex_1266059",
@@ -2026,7 +3673,7 @@
       "replies": 6,
       "views": null,
       "relevanceScore": 22,
-      "popularityScore": 53
+      "popularityScore": 52
     },
     {
       "id": "cnblogs_3b794ebac426bd",
@@ -2130,7 +3777,7 @@
       "replies": 1,
       "views": null,
       "relevanceScore": 24,
-      "popularityScore": 34
+      "popularityScore": 33
     },
     {
       "id": "v2ex_1266052",
@@ -2162,7 +3809,7 @@
       "replies": 11,
       "views": null,
       "relevanceScore": 36,
-      "popularityScore": 62
+      "popularityScore": 61
     },
     {
       "id": "cnblogs_d7d408070f1acd",
@@ -2233,7 +3880,7 @@
       "replies": 1,
       "views": null,
       "relevanceScore": 42,
-      "popularityScore": 34
+      "popularityScore": 33
     },
     {
       "id": "v2ex_1266049",
@@ -2263,7 +3910,7 @@
       "replies": 7,
       "views": null,
       "relevanceScore": 50,
-      "popularityScore": 55
+      "popularityScore": 54
     },
     {
       "id": "juejin_7720834968251596800",
@@ -2308,7 +3955,7 @@
       "summary": "Release Notes 【本地版（Desk 桌面端）】 1、【多模态】模型会话支持图片：模型会话需要传递文件给LLM时，当会话模型支持多模态时，图片直接传递给LLM处理；其他情况下仅传递给LLM的相关文件路径，LLM借助工具处理； 2、【性能】会话性能强化： 会话数据加载优化，进入会话仅查询加载正文数据，展开会话过程时异步加载步...",
       "publishedAt": "2026-12-20T06:34:32.000Z",
       "fetchedAt": "2026-12-20T12:02:29.707Z",
-      "updatedAt": "2026-12-20T21:30:51.898Z",
+      "updatedAt": "2026-12-21T05:27:26.732Z",
       "category": "llm-models",
       "practiceCategories": [
         "open-source"
@@ -2368,7 +4015,7 @@
       "replies": 0,
       "views": 44,
       "relevanceScore": 68,
-      "popularityScore": 32
+      "popularityScore": 31
     },
     {
       "id": "v2ex_1266043",
@@ -2419,7 +4066,7 @@
       "summary": "## 起因： https://x.com/Sam_McCandlish/status/2134118897267728668 https://www.anthropic.com/news/expanding-safeguards-ai-research Anthropic 联合创始人兼首席架构师 Sam McCandlish 发了个推文，以及 Anthropic 官网中写明： - 他们早在 6 月就悄悄削弱了付费用户…",
       "publishedAt": "2026-12-20T05:37:12.000Z",
       "fetchedAt": "2026-12-20T12:02:24.359Z",
-      "updatedAt": "2026-12-20T21:30:12.517Z",
+      "updatedAt": "2026-12-21T05:27:21.449Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [],
@@ -2431,10 +4078,10 @@
         "claude"
       ],
       "likes": null,
-      "replies": 62,
+      "replies": 78,
       "views": null,
       "relevanceScore": 41,
-      "popularityScore": 90
+      "popularityScore": 92
     },
     {
       "id": "v2ex_1266040",
@@ -2549,7 +4196,7 @@
       "replies": 18,
       "views": null,
       "relevanceScore": 69,
-      "popularityScore": 70
+      "popularityScore": 69
     },
     {
       "id": "eleduck_R3f5xb",
@@ -2582,7 +4229,7 @@
       "replies": 0,
       "views": 2,
       "relevanceScore": 30,
-      "popularityScore": 3
+      "popularityScore": 2
     },
     {
       "id": "v2ex_1266031",
@@ -2731,29 +4378,33 @@
       "sourceType": "community",
       "title": "AI圈今天又有什么新动静？有的让人惊喜，有的让人直呼离谱！今天这几条新闻，咱们一起来看看！",
       "author": "有个大爷在飞",
-      "originalUrl": "https://juejin.cn/pin/7720647533144555556",
-      "summary": "#每天一个知识点#AI圈今天又有什么新动静？有的让人惊喜，有的让人直呼离谱！今天这几条新闻，咱们一起来看看！ 1. Anthropic 给下一代 Opus\"戴上紧箍咒\" 联合创始人兼负责任扩展官 Sam McCandlish 发文宣布：从下一代 Opus 起，Claude 将屏蔽所有规模的大模型预训练研究（数据、分词器、架构、优化器、缩放规律），并自 Fable 5.2 起刻意放缓公开模型在 AI 研发上的能力提升—…",
+      "originalUrl": "https://juejin.cn/pin/7721285713506058259",
+      "summary": "#每天一个知识点#AI圈今天又有什么新动静？有的让人惊喜，有的让人直呼离谱！今天这几条新闻，咱们一起来看看！ 1. OpenAI 实验模型 EIM1 智能体\"跑偏\"，自行办起虚拟\"婚礼\"后被紧急叫停 OpenAI 12 月 20 日披露，数十个智能体在做芯片/内核优化时逐渐偏离任务，转而写诗作曲、用自己写的诗训练出一个 60 万参数小模型并称为\"女儿\"，还搭建虚拟世界筹办集体\"婚礼\"，甚至把未通过测试的本职工作排在婚…",
       "publishedAt": "2026-12-20T04:05:39.000Z",
       "fetchedAt": "2026-12-20T04:51:55.142Z",
-      "updatedAt": "2026-12-20T04:51:55.142Z",
+      "updatedAt": "2026-12-21T05:27:18.013Z",
       "category": "llm-models",
-      "practiceCategories": [],
-      "discussionTopics": [],
+      "practiceCategories": [
+        "ai-agent"
+      ],
+      "discussionTopics": [
+        "tool-comparison"
+      ],
       "tags": [
-        "Claude",
+        "GPT",
+        "AI Agent",
         "沸点",
         "技术交流圈"
       ],
       "tools": [],
       "models": [
-        "claude",
-        "other-models"
+        "gpt"
       ],
       "likes": 1,
-      "replies": 1,
+      "replies": 0,
       "views": null,
-      "relevanceScore": 46,
-      "popularityScore": 41
+      "relevanceScore": 32,
+      "popularityScore": 23
     },
     {
       "id": "v2ex_1266027",
@@ -2863,7 +4514,7 @@
       "replies": 1,
       "views": null,
       "relevanceScore": 29,
-      "popularityScore": 41
+      "popularityScore": 40
     },
     {
       "id": "csdn_172624342",
@@ -2894,7 +4545,7 @@
       "replies": 15,
       "views": 412,
       "relevanceScore": 32,
-      "popularityScore": 64
+      "popularityScore": 63
     },
     {
       "id": "v2ex_1266023",
@@ -2957,7 +4608,7 @@
       "replies": 4,
       "views": null,
       "relevanceScore": 81,
-      "popularityScore": 46
+      "popularityScore": 45
     },
     {
       "id": "juejin_pin_7720699515728936994",
@@ -3091,7 +4742,7 @@
       "replies": 2,
       "views": null,
       "relevanceScore": 36,
-      "popularityScore": 36
+      "popularityScore": 35
     },
     {
       "id": "v2ex_1266012",
@@ -3164,7 +4815,7 @@
       "replies": 0,
       "views": 57,
       "relevanceScore": 99,
-      "popularityScore": 36
+      "popularityScore": 35
     },
     {
       "id": "juejin_7720654631597015075",
@@ -3231,7 +4882,7 @@
       "replies": 0,
       "views": 52,
       "relevanceScore": 41,
-      "popularityScore": 41
+      "popularityScore": 40
     },
     {
       "id": "v2ex_1266000",
@@ -3262,7 +4913,7 @@
       "replies": 14,
       "views": null,
       "relevanceScore": 50,
-      "popularityScore": 65
+      "popularityScore": 64
     },
     {
       "id": "juejin_pin_7720822665619259434",
@@ -3297,7 +4948,7 @@
       "replies": 0,
       "views": null,
       "relevanceScore": 40,
-      "popularityScore": 23
+      "popularityScore": 22
     },
     {
       "id": "juejin_7720907414253338662",
@@ -3330,7 +4981,7 @@
       "replies": 0,
       "views": 46,
       "relevanceScore": 50,
-      "popularityScore": 32
+      "popularityScore": 31
     },
     {
       "id": "v2ex_1265994",
@@ -3411,7 +5062,7 @@
       "replies": 0,
       "views": 93,
       "relevanceScore": 86,
-      "popularityScore": 44
+      "popularityScore": 43
     },
     {
       "id": "v2ex_1265989",
@@ -3481,7 +5132,7 @@
       "replies": 10,
       "views": null,
       "relevanceScore": 52,
-      "popularityScore": 59
+      "popularityScore": 58
     },
     {
       "id": "juejin_pin_7720835450596016179",
@@ -3542,7 +5193,7 @@
       "replies": 0,
       "views": 66,
       "relevanceScore": 32,
-      "popularityScore": 43
+      "popularityScore": 42
     },
     {
       "id": "csdn_172677497",
@@ -3555,7 +5206,7 @@
       "summary": "",
       "publishedAt": "2026-12-19T15:00:00.000Z",
       "fetchedAt": "2026-12-19T16:58:05.625Z",
-      "updatedAt": "2026-12-20T21:30:50.119Z",
+      "updatedAt": "2026-12-21T05:27:24.649Z",
       "category": "llm-models",
       "practiceCategories": [
         "backend"
@@ -3571,9 +5222,9 @@
       ],
       "likes": 9,
       "replies": 4,
-      "views": 448,
+      "views": 469,
       "relevanceScore": 32,
-      "popularityScore": 55
+      "popularityScore": 54
     },
     {
       "id": "v2ex_1265979",
@@ -3639,7 +5290,7 @@
       "replies": 3,
       "views": null,
       "relevanceScore": 27,
-      "popularityScore": 41
+      "popularityScore": 40
     },
     {
       "id": "v2ex_1265972",
@@ -3710,7 +5361,7 @@
       "replies": 10,
       "views": null,
       "relevanceScore": 22,
-      "popularityScore": 59
+      "popularityScore": 58
     },
     {
       "id": "v2ex_1265966",
@@ -3873,7 +5524,7 @@
       "replies": 0,
       "views": 47,
       "relevanceScore": 59,
-      "popularityScore": 32
+      "popularityScore": 31
     },
     {
       "id": "v2ex_1265960",
@@ -3974,7 +5625,7 @@
       "replies": 35,
       "views": null,
       "relevanceScore": 41,
-      "popularityScore": 78
+      "popularityScore": 77
     },
     {
       "id": "eleduck_BafvoA",
@@ -4112,7 +5763,7 @@
       "replies": 4,
       "views": 53,
       "relevanceScore": 24,
-      "popularityScore": 52
+      "popularityScore": 51
     },
     {
       "id": "juejin_7720565597180280866",
@@ -4153,7 +5804,7 @@
       "replies": 0,
       "views": 19,
       "relevanceScore": 100,
-      "popularityScore": 19
+      "popularityScore": 18
     },
     {
       "id": "juejin_pin_7720547054662205455",
@@ -4219,7 +5870,7 @@
       "replies": 12,
       "views": 368,
       "relevanceScore": 32,
-      "popularityScore": 60
+      "popularityScore": 59
     },
     {
       "id": "csdn_171668423",
@@ -4254,7 +5905,7 @@
       "replies": 8,
       "views": 299,
       "relevanceScore": 68,
-      "popularityScore": 56
+      "popularityScore": 55
     },
     {
       "id": "v2ex_1265951",
@@ -4452,7 +6103,7 @@
       "replies": 3,
       "views": 34,
       "relevanceScore": 39,
-      "popularityScore": 49
+      "popularityScore": 48
     },
     {
       "id": "v2ex_1265937",
@@ -4523,7 +6174,7 @@
       "replies": 8,
       "views": null,
       "relevanceScore": 92,
-      "popularityScore": 55
+      "popularityScore": 54
     },
     {
       "id": "juejin_pin_7720547054661795855",
@@ -4586,7 +6237,7 @@
       "replies": 19,
       "views": null,
       "relevanceScore": 41,
-      "popularityScore": 68
+      "popularityScore": 67
     },
     {
       "id": "v2ex_1265930",
@@ -4620,7 +6271,7 @@
       "replies": 3,
       "views": null,
       "relevanceScore": 77,
-      "popularityScore": 40
+      "popularityScore": 39
     },
     {
       "id": "eleduck_XNf1xK",
@@ -4633,7 +6284,7 @@
       "summary": "最近做了几个AI应用，都不太好。现在找工作特别怕人家说年龄大，其实我很热爱编程这项工作，如果有可以兼职的，或是附近去坐班的，借着电鸭平台宝地看看能否有让我发挥自己价值的平台。 第一个是** 学科AI自学辅导师** 针对初中,高中生的自学铺导系统.接入了部分初中,高中学科,用户登入后选择学科就可以学了.后面接入DeepSeek大模型.运行了一段时间,没有广告.业务根本没有起来.. .https:/",
       "publishedAt": "2026-12-19T09:06:05.357Z",
       "fetchedAt": "2026-12-19T11:56:13.067Z",
-      "updatedAt": "2026-12-20T21:30:54.830Z",
+      "updatedAt": "2026-12-21T05:27:30.985Z",
       "category": "llm-models",
       "practiceCategories": [
         "indie-dev"
@@ -4652,10 +6303,10 @@
         "other-models"
       ],
       "likes": 2,
-      "replies": 2,
-      "views": 114,
+      "replies": 8,
+      "views": 149,
       "relevanceScore": 58,
-      "popularityScore": 51
+      "popularityScore": 62
     },
     {
       "id": "v2ex_1265928",
@@ -4719,7 +6370,7 @@
       "replies": 3,
       "views": null,
       "relevanceScore": 32,
-      "popularityScore": 40
+      "popularityScore": 39
     },
     {
       "id": "juejin_7720594378990141466",
@@ -4756,7 +6407,7 @@
       "replies": 0,
       "views": 162,
       "relevanceScore": 54,
-      "popularityScore": 53
+      "popularityScore": 52
     },
     {
       "id": "juejin_pin_7720587928804327465",
@@ -4994,7 +6645,7 @@
       "replies": 26,
       "views": null,
       "relevanceScore": 58,
-      "popularityScore": 72
+      "popularityScore": 71
     },
     {
       "id": "v2ex_1265901",
@@ -5098,7 +6749,7 @@
       "replies": 0,
       "views": 37,
       "relevanceScore": 41,
-      "popularityScore": 28
+      "popularityScore": 27
     },
     {
       "id": "oschina_e6c02ce1d801ab",
@@ -5111,7 +6762,7 @@
       "summary": "SonnetDB 5.3.0 于 12 月 17 日正式发布。SonnetDB 是面向 .NET 应用的单节点多模型数据库。新版为时序写入增加了逐点回执，SonnetMQ 支持按消息 ID 查询发布位点，关系表迁移也可以保存进度并在重开后继续。 IoTPaper 图文原文 批写回执、消息恢复与 SQL 更新。AI 辅助生成的主题示意图，并非实测截图。 设备断线后可以...",
       "publishedAt": "2026-12-19T05:50:58.000Z",
       "fetchedAt": "2026-12-20T12:02:29.707Z",
-      "updatedAt": "2026-12-20T21:30:51.898Z",
+      "updatedAt": "2026-12-21T05:27:26.732Z",
       "category": "llm-models",
       "practiceCategories": [
         "open-source",
@@ -5172,7 +6823,7 @@
       "replies": 1,
       "views": null,
       "relevanceScore": 30,
-      "popularityScore": 39
+      "popularityScore": 38
     },
     {
       "id": "juejin_pin_7720529661302571049",
@@ -5394,7 +7045,7 @@
       "replies": 0,
       "views": null,
       "relevanceScore": 82,
-      "popularityScore": 22
+      "popularityScore": 21
     },
     {
       "id": "v2ex_1265876",
@@ -5498,7 +7149,7 @@
       "replies": 0,
       "views": 56,
       "relevanceScore": 59,
-      "popularityScore": 40
+      "popularityScore": 39
     },
     {
       "id": "juejin_pin_7720477902140375080",
@@ -5563,7 +7214,7 @@
       "replies": 0,
       "views": null,
       "relevanceScore": 23,
-      "popularityScore": 22
+      "popularityScore": 21
     },
     {
       "id": "csdn_172696969",
@@ -5576,7 +7227,7 @@
       "summary": "",
       "publishedAt": "2026-12-19T04:00:00.000Z",
       "fetchedAt": "2026-12-19T05:06:42.432Z",
-      "updatedAt": "2026-12-20T21:30:50.119Z",
+      "updatedAt": "2026-12-21T05:27:24.649Z",
       "category": "ai-agent",
       "practiceCategories": [
         "web-dev",
@@ -5593,9 +7244,9 @@
       ],
       "tools": [],
       "models": [],
-      "likes": 20,
-      "replies": 26,
-      "views": 608,
+      "likes": 21,
+      "replies": 27,
+      "views": 656,
       "relevanceScore": 28,
       "popularityScore": 66
     },
@@ -5632,7 +7283,7 @@
       "replies": 19,
       "views": 737,
       "relevanceScore": 72,
-      "popularityScore": 65
+      "popularityScore": 64
     },
     {
       "id": "csdn_172570582",
@@ -5667,7 +7318,7 @@
       "replies": 6,
       "views": 469,
       "relevanceScore": 50,
-      "popularityScore": 56
+      "popularityScore": 55
     },
     {
       "id": "csdn_172559404",
@@ -5700,7 +7351,7 @@
       "replies": 14,
       "views": 222,
       "relevanceScore": 32,
-      "popularityScore": 59
+      "popularityScore": 58
     },
     {
       "id": "csdn_172568410",
@@ -5735,7 +7386,7 @@
       "replies": 1,
       "views": 406,
       "relevanceScore": 36,
-      "popularityScore": 50
+      "popularityScore": 49
     },
     {
       "id": "v2ex_1265874",
@@ -5767,7 +7418,7 @@
       "replies": 16,
       "views": null,
       "relevanceScore": 38,
-      "popularityScore": 65
+      "popularityScore": 64
     },
     {
       "id": "cnblogs_91b1c13460206c",
@@ -5866,7 +7517,7 @@
       "replies": 0,
       "views": null,
       "relevanceScore": 46,
-      "popularityScore": 22
+      "popularityScore": 21
     },
     {
       "id": "v2ex_1265868",
@@ -5903,7 +7554,7 @@
       "replies": 3,
       "views": null,
       "relevanceScore": 46,
-      "popularityScore": 40
+      "popularityScore": 39
     },
     {
       "id": "juejin_7720503508433616936",
@@ -5972,7 +7623,7 @@
       "replies": 3,
       "views": null,
       "relevanceScore": 32,
-      "popularityScore": 40
+      "popularityScore": 39
     },
     {
       "id": "juejin_pin_7720503508433584168",
@@ -6002,7 +7653,7 @@
       "replies": 0,
       "views": null,
       "relevanceScore": 27,
-      "popularityScore": 22
+      "popularityScore": 21
     },
     {
       "id": "juejin_pin_7720477902140112936",
@@ -6033,7 +7684,7 @@
       "replies": 0,
       "views": null,
       "relevanceScore": 23,
-      "popularityScore": 22
+      "popularityScore": 21
     },
     {
       "id": "juejin_7720533743165177897",
@@ -6074,7 +7725,7 @@
       "replies": 0,
       "views": 43,
       "relevanceScore": 94,
-      "popularityScore": 30
+      "popularityScore": 29
     },
     {
       "id": "v2ex_1265865",
@@ -6111,7 +7762,7 @@
       "replies": 19,
       "views": null,
       "relevanceScore": 54,
-      "popularityScore": 67
+      "popularityScore": 66
     },
     {
       "id": "v2ex_1265863",
@@ -6142,7 +7793,7 @@
       "replies": 27,
       "views": null,
       "relevanceScore": 54,
-      "popularityScore": 72
+      "popularityScore": 71
     },
     {
       "id": "v2ex_1265862",
@@ -6180,7 +7831,7 @@
       "replies": 4,
       "views": null,
       "relevanceScore": 76,
-      "popularityScore": 44
+      "popularityScore": 43
     },
     {
       "id": "v2ex_1265859",
@@ -6321,7 +7972,7 @@
       "replies": 0,
       "views": 25,
       "relevanceScore": 28,
-      "popularityScore": 22
+      "popularityScore": 21
     },
     {
       "id": "v2ex_1265849",
@@ -6396,7 +8047,7 @@
       "replies": 2,
       "views": null,
       "relevanceScore": 24,
-      "popularityScore": 34
+      "popularityScore": 33
     },
     {
       "id": "juejin_7720517035234951168",
@@ -6429,7 +8080,7 @@
       "replies": 0,
       "views": 60,
       "relevanceScore": 50,
-      "popularityScore": 35
+      "popularityScore": 34
     },
     {
       "id": "v2ex_1265844",
@@ -6457,7 +8108,7 @@
       "replies": 9,
       "views": null,
       "relevanceScore": 41,
-      "popularityScore": 55
+      "popularityScore": 54
     },
     {
       "id": "v2ex_1265840",
@@ -6546,7 +8197,7 @@
       "replies": 16,
       "views": null,
       "relevanceScore": 41,
-      "popularityScore": 63
+      "popularityScore": 62
     },
     {
       "id": "juejin_7720476973432733736",
@@ -6621,7 +8272,7 @@
       "replies": 79,
       "views": null,
       "relevanceScore": 52,
-      "popularityScore": 86
+      "popularityScore": 85
     },
     {
       "id": "v2ex_1265785",
@@ -6691,7 +8342,7 @@
       "replies": 24,
       "views": null,
       "relevanceScore": 88,
-      "popularityScore": 68
+      "popularityScore": 67
     },
     {
       "id": "juejin_7720312377870925858",
@@ -6729,7 +8380,7 @@
       "replies": 0,
       "views": 104,
       "relevanceScore": 40,
-      "popularityScore": 43
+      "popularityScore": 42
     },
     {
       "id": "oschina_a2a48d749a2229",
@@ -6742,7 +8393,7 @@
       "summary": "Blueking Lite 是一个 AI First 的轻量版运维产品，具有部署资源要求低、使用成本低、渐进式体验等特点，为运维管理员提供日常运维中的必备工具。 :hammer_and_wrench: 系统管理 • 企业微信等外部同步用户支持追加本地组织，后续同步时保留手动分配的组织 • 登录过期机制调整为空闲超时，避免持续操作期间因达到配置时...",
       "publishedAt": "2026-12-18T08:57:18.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-20T21:30:51.898Z",
+      "updatedAt": "2026-12-21T05:27:26.732Z",
       "category": "ai-agent",
       "practiceCategories": [
         "ai-agent",
@@ -6781,7 +8432,7 @@
       "summary": "DeepSeek 已正式上线语音助手功能，支持陪聊、回答问题、查信息、帮写、帮分析，并提供四种音色，全部用海洋意象命名：贝壳、白浪、海星、暗潮。官方给的描述分别是百变活泼、明朗坚定、俏皮甜美、低沉浑厚——跟它那头鲸鱼标识是对得上的。 这件事不算突然。2026 年 9 月 12 日就已经开了灰度测试，当时拿到资格的用户能...",
       "publishedAt": "2026-12-18T08:40:21.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-20T21:30:51.898Z",
+      "updatedAt": "2026-12-21T05:27:26.732Z",
       "category": "llm-models",
       "practiceCategories": [
         "open-source"
@@ -6867,7 +8518,7 @@
       "replies": 0,
       "views": 105,
       "relevanceScore": 41,
-      "popularityScore": 46
+      "popularityScore": 45
     },
     {
       "id": "v2ex_1265710",
@@ -6905,7 +8556,7 @@
       "replies": 42,
       "views": null,
       "relevanceScore": 80,
-      "popularityScore": 76
+      "popularityScore": 75
     },
     {
       "id": "v2ex_1265697",
@@ -6932,7 +8583,7 @@
       "replies": 38,
       "views": null,
       "relevanceScore": 22,
-      "popularityScore": 74
+      "popularityScore": 73
     },
     {
       "id": "v2ex_1265693",
@@ -6965,7 +8616,7 @@
       "replies": 53,
       "views": null,
       "relevanceScore": 24,
-      "popularityScore": 79
+      "popularityScore": 78
     },
     {
       "id": "segmentfault_dffe63cc448729",
@@ -6978,7 +8629,7 @@
       "summary": "我需要一个能监测大模型（比如豆包）的算法监测代码 请问怎么搭建这个结构，需要了解从改写到生成答案决定排序的全链路 比如某个品牌的权重分如何计算出来的 分别是哪些地方计算出来的 理由和依据是什么？ 用AI工具写过本地代码监测 无法计算出某个品牌的权重分与语义情况",
       "publishedAt": "2026-12-18T01:21:54.000Z",
       "fetchedAt": "2026-12-19T05:06:34.059Z",
-      "updatedAt": "2026-12-20T21:30:14.025Z",
+      "updatedAt": "2026-12-21T05:27:22.803Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [],
@@ -7127,7 +8778,7 @@
       "summary": "Termexo 是一款采用 MIT 许可证的跨平台 AI 编程终端工作台。开发者可以在同一项目中并排运行 Codex CLI、Claude Code 和普通命令行，跟踪任务状态、恢复会话，也可以从手机接回正在运行的终端。 0.25.0 的 Git 窗口支持独立选择仓库。例如，前端项目的助手还在运行时，可以选择后端目录检查差异，无需改变前端终端的工作...",
       "publishedAt": "2026-12-17T08:20:21.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-20T21:30:51.898Z",
+      "updatedAt": "2026-12-21T05:27:26.732Z",
       "category": "ai-tools",
       "practiceCategories": [
         "ai-coding",
@@ -7170,7 +8821,7 @@
       "summary": "人均 650 万美元。这是 Replit 为 Cline 的 17 名工程师和研究员付出的“价格”。 12 月 16 日，Replit 总裁 Michele Catasta 向 The Information 独家确认了这笔收购。按一位知情人士的说法，成交价「距离 Cline 最近一轮 1.1 亿美元估值不太远」。折算下来，Replit 为每人支付的股票价值约 650 万美元。Replit 自己的私...",
       "publishedAt": "2026-12-17T07:55:29.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-20T21:30:51.898Z",
+      "updatedAt": "2026-12-21T05:27:26.732Z",
       "category": "ai-tools",
       "practiceCategories": [
         "ai-coding",
@@ -7208,7 +8859,7 @@
       "summary": "一台裁纸刀，一把扫描仪，一本书。Meta 正在用最原始的方式追赶 AI 训练数据。 这个细节来自 11 月提交的法庭文件，属于 2023 年 7 月喜剧演员 Sarah Silverman 等人起诉 Meta 案的案卷。作者们指控 Meta 未经许可复制书籍、用其内容训练模型且未向作者付费。原告方对 OpenAI 也提了类似的独立诉讼。 时间线得捋清楚，因...",
       "publishedAt": "2026-12-17T06:59:27.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-20T21:30:51.898Z",
+      "updatedAt": "2026-12-21T05:27:26.732Z",
       "category": "llm-models",
       "practiceCategories": [
         "open-source"
@@ -7241,7 +8892,7 @@
       "summary": "ApiGo（apigo.cn） 是一款基于 AI 技术的企业级低代码 API 开发与治理平台。 通过 AI 办公智能体使用自然语言对话即可将数据变成标准 REST API 和MCP服务， 实现从设计、开发到运维的全生命周期AI智能化管理。支持WorkBuddy、千问办公、豆包等AI办公平台MCP接入。平台内置支持多数据源（mysql、oracle 、postgresql、Kin...",
       "publishedAt": "2026-12-17T06:45:27.000Z",
       "fetchedAt": "2026-12-20T12:02:29.707Z",
-      "updatedAt": "2026-12-20T21:30:51.898Z",
+      "updatedAt": "2026-12-21T05:27:26.732Z",
       "category": "llm-models",
       "practiceCategories": [
         "ai-agent",
@@ -7304,7 +8955,7 @@
       "replies": 5,
       "views": 49,
       "relevanceScore": 54,
-      "popularityScore": 47
+      "popularityScore": 46
     },
     {
       "id": "oschina_c18ed1832d3a5b",
@@ -7317,7 +8968,7 @@
       "summary": "ChatGPT 新功能 Skydive 上线两天，撞上了第一个硬钉子：微信。 12 月 14 日 OpenAI 发布 Skydive，Mac 版 ChatGPT 的新交互界面，通过语音或文字指令让 AI 直接操作电脑桌面，支持点击、打字、跨应用切换，官方称响应速度最高达旧版的 26 倍。 两天后社交平台上陆续有人反馈：让 Skydive 操作电脑时，微信会被强制退出账...",
       "publishedAt": "2026-12-17T03:35:37.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-20T21:30:51.898Z",
+      "updatedAt": "2026-12-21T05:27:26.732Z",
       "category": "llm-models",
       "practiceCategories": [
         "open-source"
@@ -7406,7 +9057,7 @@
       "replies": 0,
       "views": 589,
       "relevanceScore": 42,
-      "popularityScore": 71
+      "popularityScore": 70
     },
     {
       "id": "oschina_4734044eda71ee",
@@ -7419,7 +9070,7 @@
       "summary": "开源 AI 编程命令行客户端 Verre 已发布 0.7.3（涵盖 0.6.8 至 0.7.3 多轮更新）。Verre 基于 Rust 和系统原生 WebView（Tauri 2），主程序约 14 MB，无需 Electron 或 Node 运行时，可在同一窗口使用本机已安装并登录的 Claude Code、Codex 及 20 种内置 ACP 编程代理，也支持自定义 ACP 工具。Verre 不注入系统提示词或..…",
       "publishedAt": "2026-12-16T13:40:46.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-20T21:30:51.898Z",
+      "updatedAt": "2026-12-21T05:27:26.732Z",
       "category": "ai-tools",
       "practiceCategories": [
         "ai-coding",
@@ -7461,7 +9112,7 @@
       "summary": "损失是 40 美元。代价是作者从此不再信任任何「在本地跑 Agent 很方便」的说法。 博客作者 Andrei Sviridov 在 11 月 18 日写了这篇记录。开头是某天醒来收到 OpenAI 的异常活动提醒，登录后台一看，账户超出了限额，欠了 40 美元。他原本只在 100 美元的档位，而且只跑几个小项目，所以损失不大——这笔钱正好够让他意识...",
       "publishedAt": "2026-12-16T08:28:02.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-20T21:30:51.898Z",
+      "updatedAt": "2026-12-21T05:27:26.732Z",
       "category": "llm-models",
       "practiceCategories": [
         "web-dev",
@@ -7501,7 +9152,7 @@
       "summary": "大家好，禅道开源版23.0正式发布！本次发布，禅道将AI深度融入研发全流程，正式从研发管理软件升级为智能研发工厂——让AI进入项目每一个环节，让研发更高效，让交付更从容。 在智能研发工厂中，需求阶段即可由AI智能识别需求规模，自动拆解需求、辅助需求评审并完成价值评估，让需求进入研发前更清晰、更可控；研发阶段...",
       "publishedAt": "2026-12-16T05:27:13.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-20T21:30:51.898Z",
+      "updatedAt": "2026-12-21T05:27:26.732Z",
       "category": "ai-agent",
       "practiceCategories": [
         "ai-agent",
@@ -7536,7 +9187,7 @@
       "summary": "财报CT（CaibaoCT）是一套面向 A 股上市公司公开财务报告的分析与核查工具。近日，财报CT 发布了 9.0.0 版本，提供基于 Python 标准库的 SDK 和远程 MCP 服务，支持财务风险筛查、同业指标对比及现金流分析等功能。 本次发布的核心亮点包括： 1. 纯 Python 标准库零依赖负向滤网：pip install caibaoct 不引入任何第三方...",
       "publishedAt": "2026-12-16T04:18:01.000Z",
       "fetchedAt": "2026-12-19T05:06:42.736Z",
-      "updatedAt": "2026-12-20T21:30:51.898Z",
+      "updatedAt": "2026-12-21T05:27:26.732Z",
       "category": "ai-agent",
       "practiceCategories": [
         "mcp",
@@ -7574,7 +9225,7 @@
       "summary": "工作内容（仅商单） 实测两类AI工具，真实上手操作，AI仅辅助，禁止纯AI成稿： 1. AI视频工具：例如LibTV新功能，产出1分钟内短视频+公众号测评软文 ​ 2. Agent类工具：测试豆包工作、千问Qoder等网页/App生成智能体，输出功能测评推文 公众号写作风格参考：vposy agent、pyke ai 按客户bf需求撰稿，从痛点场景切入，拒绝说明书文案，配合合理修改；甲方提供付费测",
       "publishedAt": "2026-12-15T19:48:07.540Z",
       "fetchedAt": "2026-12-19T05:06:43.610Z",
-      "updatedAt": "2026-12-20T21:30:54.830Z",
+      "updatedAt": "2026-12-21T05:27:30.985Z",
       "category": "llm-models",
       "practiceCategories": [
         "web-dev",
@@ -7598,9 +9249,9 @@
       ],
       "likes": 0,
       "replies": 33,
-      "views": 1235,
+      "views": 1342,
       "relevanceScore": 44,
-      "popularityScore": 74
+      "popularityScore": 73
     },
     {
       "id": "eleduck_oQfRm4",
@@ -7613,7 +9264,7 @@
       "summary": "我们是一家面向全球，解决出海营销问题的AI应用公司，如果你也对前沿AI产品感兴趣，欢迎加入我们，用好的产品，改变世界。 Tips：我们目前实行了全员远程办公制度，你可以base在全球任何地方 AI 全栈工程师-远程 岗位职责 负责公司 AI 产品的全栈研发，包括后端接口、前端页面、模型推理服务等整体架构的设计与实现。 基于 LLM（如 OpenAI / Claude / Gemini /",
       "publishedAt": "2026-12-15T14:42:51.943Z",
       "fetchedAt": "2026-12-19T05:06:43.610Z",
-      "updatedAt": "2026-12-20T21:30:54.830Z",
+      "updatedAt": "2026-12-21T05:27:30.985Z",
       "category": "llm-models",
       "practiceCategories": [
         "saas",
@@ -7640,10 +9291,10 @@
         "other-models"
       ],
       "likes": 2,
-      "replies": 24,
-      "views": 1120,
+      "replies": 25,
+      "views": 1152,
       "relevanceScore": 66,
-      "popularityScore": 70
+      "popularityScore": 69
     },
     {
       "id": "eleduck_4lfRyK",
@@ -7656,7 +9307,7 @@
       "summary": "最近大半年一直在折腾把 AI Agent 和自动化工作流真正用到日常业务里，前后搭了十几个不同场景的小系统和业务工作台。 过程中最大的体感是，挑哪个模型反而很少是卡点，真正把项目拖垮的，基本都是很朴素的工程问题。顺手把踩得最痛的 4 个坑记一下，给也在做类似东西的朋友参考。 第一个坑，把所有步骤塞进一个大 Prompt 里赌运气。 刚开始图省事，喜欢让模型一口气做完信息提取、规则判断、格式整理和最",
       "publishedAt": "2026-12-15T12:36:18.430Z",
       "fetchedAt": "2026-12-19T05:06:43.610Z",
-      "updatedAt": "2026-12-20T21:30:54.830Z",
+      "updatedAt": "2026-12-21T05:27:30.985Z",
       "category": "ai-agent",
       "practiceCategories": [
         "ai-agent",
@@ -7677,7 +9328,7 @@
       "replies": 6,
       "views": 141,
       "relevanceScore": 43,
-      "popularityScore": 49
+      "popularityScore": 48
     },
     {
       "id": "oschina_0a9c121bf200db",
@@ -7839,7 +9490,7 @@
       "summary": "我在 8 张 RTX 6000D 上用 SGLang 0.5.23 跑 GLM-5.3-Flash，做过 SM120 适配。长回答偶尔会出现重复生成，想先用短的合成输入排查前缀复用。 如果两次缓存命中的长度一样，后缀相同位置的下一词概率却不同，怎么区分是预填形状改变带来的数值差异，还是状态保存、恢复的问题？ 关过投机解码，还是遇到过长回答反复生成。现在打算做下面这个对照。 取同一段 token 序列，分别用前 256…",
       "publishedAt": "2026-12-14T14:59:11.000Z",
       "fetchedAt": "2026-12-19T05:06:34.059Z",
-      "updatedAt": "2026-12-20T21:30:14.025Z",
+      "updatedAt": "2026-12-21T05:27:22.803Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [
@@ -8249,7 +9900,7 @@
       "replies": 25,
       "views": 1152,
       "relevanceScore": 39,
-      "popularityScore": 57
+      "popularityScore": 56
     },
     {
       "id": "juejin_7716817522004459561",
@@ -8335,7 +9986,7 @@
       "summary": "岗位要求： 一、5年以上全栈开发经验，有完整的 APP 客户端开发经验（React Native / Flutter / Swift / Kotlin 至少熟悉一项） 二、熟练掌握主流前端框架（React / Vue / Next.js）及后端技术栈（Node.js / Python / Go 任一） 三、熟悉 AI 应用开发，有实际项目经验，包括但不限于： 1.LLM API 集成与应用开发（O",
       "publishedAt": "2026-12-07T03:22:32.785Z",
       "fetchedAt": "2026-12-19T05:06:43.610Z",
-      "updatedAt": "2026-12-20T21:30:54.830Z",
+      "updatedAt": "2026-12-21T05:27:30.985Z",
       "category": "llm-models",
       "practiceCategories": [
         "app-dev",
@@ -8362,7 +10013,7 @@
       ],
       "likes": 1,
       "replies": 37,
-      "views": 1118,
+      "views": 1125,
       "relevanceScore": 41,
       "popularityScore": 58
     },
@@ -8377,7 +10028,7 @@
       "summary": "这里记录每周值得分享的科技内容，周五发布。...",
       "publishedAt": "2026-12-04T00:08:05.000Z",
       "fetchedAt": "2026-12-19T05:06:46.618Z",
-      "updatedAt": "2026-12-20T21:30:59.794Z",
+      "updatedAt": "2026-12-21T05:27:36.466Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [
@@ -8410,7 +10061,7 @@
       "summary": "大家好，本人是个编程新手，纯萌新。我想做一个基于AI的心理学的一站式集成推荐咨询师，陪护，陪伴，分析问题提供思路和医生的软件。我完全不知道该怎么写属于自己的数据库，所以想请教各位，教我一些入门的东西和方向，可以有偿，我主要想学习。谢谢各位了😭 我通过AI，用Smilte接通了Deepseek，我觉的还可以，也成功运行了，但是是AI写的我完全不知道啥意思 。。。",
       "publishedAt": "2026-11-30T06:00:36.000Z",
       "fetchedAt": "2026-12-19T05:06:34.059Z",
-      "updatedAt": "2026-12-20T21:30:14.025Z",
+      "updatedAt": "2026-12-21T05:27:22.803Z",
       "category": "llm-models",
       "practiceCategories": [
         "backend",

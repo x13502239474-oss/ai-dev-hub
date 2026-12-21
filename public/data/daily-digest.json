@@ -1,21 +1,41 @@
 {
-  "updatedAt": "2026-12-20T21:31:12.586Z",
+  "updatedAt": "2026-12-21T05:27:50.585Z",
   "latestDate": "2026-12-21",
   "digests": [
     {
       "date": "2026-12-21",
-      "generatedAt": "2026-12-20T21:31:12.586Z",
+      "generatedAt": "2026-12-21T05:27:50.585Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 186 条真实社区帖子与 51 个开源项目自动汇总生成。",
+      "notice": "基于 195 条真实社区帖子与 51 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 186,
-        "recent48hCount": 186,
-        "sourcesCount": 8,
+        "totalPostsEvaluated": 195,
+        "recent48hCount": 195,
+        "sourcesCount": 9,
         "projectsCount": 5
       },
       "sections": {
         "hotDiscussions": [
+          {
+            "id": "v2ex_1266069",
+            "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "Visoar",
+            "summary": "知识库截止日期是 24 年 6 月.. 这是哪个版本的 luna 😂 ![codex 截图](https://pbs.twimg.com/media/HZ-FEE_bAAA7dmd?format=jpg&name=large)",
+            "originalUrl": "https://www.v2ex.com/t/1266069",
+            "publishedAt": "2026-12-20T08:48:37.000Z",
+            "likes": null,
+            "replies": 52,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "AI 编程实战",
+              "RAG",
+              "OpenAI"
+            ]
+          },
           {
             "id": "csdn_172624397",
             "title": "AstrBot 安卓版实战：手机部署DeepSeek大肥鱼、QQ人设与表情包插件",
@@ -45,90 +65,64 @@
             "originalUrl": "https://www.v2ex.com/t/1266041",
             "publishedAt": "2026-12-20T05:37:12.000Z",
             "likes": null,
-            "replies": 62,
+            "replies": 78,
             "views": null,
             "tags": [
               "Claude"
             ]
           },
           {
-            "id": "v2ex_1266069",
-            "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
+            "id": "v2ex_1266158",
+            "title": "v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下",
             "sourceId": "v2ex",
             "sourceName": "V2EX",
-            "author": "Visoar",
-            "summary": "知识库截止日期是 24 年 6 月.. 这是哪个版本的 luna 😂 ![codex 截图](https://pbs.twimg.com/media/HZ-FEE_bAAA7dmd?format=jpg&name=large)",
-            "originalUrl": "https://www.v2ex.com/t/1266069",
-            "publishedAt": "2026-12-20T08:48:37.000Z",
+            "author": "programMrxu",
+            "summary": "1. plus 只有一个小时的体验时间每周。 2. 即使充了 pro 也只有 25 的体验时间每周。 对于实际使用感觉没多大帮助。 以上只是我个人感觉。！！！",
+            "originalUrl": "https://www.v2ex.com/t/1266158",
+            "publishedAt": "2026-12-21T01:14:12.000Z",
             "likes": null,
-            "replies": 20,
+            "replies": 56,
             "views": null,
             "tags": [
-              "Codex",
               "GPT",
-              "AI 编程实战",
-              "RAG",
+              "体验",
               "OpenAI"
             ]
           },
           {
-            "id": "v2ex_1266105",
-            "title": "今天对比了一下 gpt-6.3-astra 和 gemini 4 neon",
+            "id": "v2ex_1266111",
+            "title": "让 Astra 审核一个大型代码库，每一轮都可以找出新的 P2 P3 问题，你遇到这种情况你怎么办？",
             "sourceId": "v2ex",
             "sourceName": "V2EX",
-            "author": "jinweijie",
-            "summary": "目标是重写 RustDesk，环境是 Codex 和 Gemini 的 cli 完全是一样的条件，我把 RustDesk 代码全部下载让它们参考，然后再告诉它们其他已有 rust 项目的位置，让他们按照之前 rust 项目的风格、实践实现。 以下是第一版出来的对比: neon 写的第一版就能跑通，astra 写的什么都不是。 ![对比](https://i.imgur.com/9r8rwYP.png) 差距太大了。",
-            "originalUrl": "https://www.v2ex.com/t/1266105",
-            "publishedAt": "2026-12-20T13:57:45.000Z",
-            "likes": null,
-            "replies": 8,
-            "views": null,
-            "tags": [
-              "Codex",
-              "GPT",
-              "Gemini",
-              "AI 编程实战",
-              "后端开发",
-              "对比"
-            ]
-          },
-          {
-            "id": "v2ex_1266032",
-            "title": "为了充分利用 Gemini Ultra 订阅，做了个工具利用 Google Drive 给电脑扩容 30T 的磁盘空间，性能极其强悍",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "plqws",
-            "summary": "分享一下最近用 Go 写的一个开源工具 **Hollow**。 仓库地址：https://github.com/wspl/hollow 协议采用 MIT + NO CLAUDE License (MITNC-1.0)，支持 macOS / Linux / Windows。 ### 背景 手上持有的 Gemini Ultra 20x 订阅附带了 30TB 的 Google Drive 空间，平日里基本上用不完。而 Ma…",
-            "originalUrl": "https://www.v2ex.com/t/1266032",
-            "publishedAt": "2026-12-20T04:27:21.000Z",
-            "likes": null,
-            "replies": 18,
-            "views": null,
-            "tags": [
-              "Claude",
-              "Gemini",
-              "开源项目",
-              "后端开发",
-              "分享",
-              "订阅"
-            ]
-          },
-          {
-            "id": "v2ex_1265904",
-            "title": "有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "dylanyht",
+            "author": "Capcom",
             "summary": "",
-            "originalUrl": "https://www.v2ex.com/t/1265904",
-            "publishedAt": "2026-12-19T07:02:41.000Z",
+            "originalUrl": "https://www.v2ex.com/t/1266111",
+            "publishedAt": "2026-12-20T14:43:04.000Z",
             "likes": null,
-            "replies": 26,
+            "replies": 46,
             "views": null,
             "tags": [
-              "Claude",
-              "订阅",
-              "充值"
+              "GPT",
+              "问题",
+              "OpenAI"
+            ]
+          },
+          {
+            "id": "v2ex_1266229",
+            "title": "为什么有人觉得 DeepSeek 行？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "cchuang",
+            "summary": "我用了一下，官方 API，蠢到起飞🛫 甚至不如我自己部署的 Qwen4，给它划清边界还是能干活的。 DeepSeek 只会瞎编。瞎编后还得花几倍功夫去发现瞎编的地方。",
+            "originalUrl": "https://www.v2ex.com/t/1266229",
+            "publishedAt": "2026-12-21T03:07:15.000Z",
+            "likes": null,
+            "replies": 54,
+            "views": null,
+            "tags": [
+              "DeepSeek",
+              "产品部署",
+              "问与答"
             ]
           }
         ],
@@ -281,25 +275,6 @@
             ]
           },
           {
-            "id": "infoq_5861ee39a4f8ec",
-            "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
-            "sourceId": "infoq",
-            "sourceName": "InfoQ 中文",
-            "author": "作者：Daniel Curtis",
-            "summary": "点击查看原文>",
-            "originalUrl": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r",
-            "publishedAt": "2026-12-20T10:00:00.000Z",
-            "likes": null,
-            "replies": null,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Codex",
-              "Claude",
-              "AI 编程实战"
-            ]
-          },
-          {
             "id": "v2ex_1266041",
             "title": "Anthropic 一出事，站里都静悄悄？",
             "sourceId": "v2ex",
@@ -309,31 +284,46 @@
             "originalUrl": "https://www.v2ex.com/t/1266041",
             "publishedAt": "2026-12-20T05:37:12.000Z",
             "likes": null,
-            "replies": 62,
+            "replies": 78,
             "views": null,
             "tags": [
               "Claude"
             ]
           },
           {
-            "id": "cnblogs_1ac3980f4f63ed",
-            "title": "为什么越来越多人用Orca？ - 苏三说技术",
-            "sourceId": "cnblogs",
-            "sourceName": "博客园",
-            "author": "苏三说技术",
-            "summary": "前言 不知道你有没有遇到过这种场景：你同时开着三个终端，一个跑着 Claude Code 在修 bug，一个跑着 Codex 在升依赖，还有一个跑着 Gemini 在写新功能。 三个窗口来回切，切着切着就忘了哪个分支对应哪个任务。 更糟的是，两个 Agent 改到了同一个文件，冲突了，你得手动去解。",
-            "originalUrl": "https://www.cnblogs.com/12lisu/p/24028220",
-            "publishedAt": "2026-12-20T09:12:00.000Z",
+            "id": "v2ex_1266229",
+            "title": "为什么有人觉得 DeepSeek 行？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "cchuang",
+            "summary": "我用了一下，官方 API，蠢到起飞🛫 甚至不如我自己部署的 Qwen4，给它划清边界还是能干活的。 DeepSeek 只会瞎编。瞎编后还得花几倍功夫去发现瞎编的地方。",
+            "originalUrl": "https://www.v2ex.com/t/1266229",
+            "publishedAt": "2026-12-21T03:07:15.000Z",
             "likes": null,
-            "replies": null,
+            "replies": 54,
             "views": null,
             "tags": [
-              "Claude Code",
-              "Codex",
-              "Claude",
-              "Gemini",
-              "AI 编程实战",
-              "AI Agent"
+              "DeepSeek",
+              "产品部署",
+              "问与答"
+            ]
+          },
+          {
+            "id": "v2ex_1266158",
+            "title": "v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "programMrxu",
+            "summary": "1. plus 只有一个小时的体验时间每周。 2. 即使充了 pro 也只有 25 的体验时间每周。 对于实际使用感觉没多大帮助。 以上只是我个人感觉。！！！",
+            "originalUrl": "https://www.v2ex.com/t/1266158",
+            "publishedAt": "2026-12-21T01:14:12.000Z",
+            "likes": null,
+            "replies": 56,
+            "views": null,
+            "tags": [
+              "GPT",
+              "体验",
+              "OpenAI"
             ]
           }
         ],
@@ -446,44 +436,24 @@
         ],
         "openSourceProjects": [
           {
-            "id": "github_openclaw_openclaw",
-            "name": "openclaw/openclaw",
-            "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
-            "url": "https://github.com/openclaw/openclaw",
-            "language": "TypeScript",
-            "stars": 396530,
-            "latestVersion": "v2026.12.16",
-            "category": "AI Agent"
-          },
-          {
-            "id": "github_openai_codex",
-            "name": "openai/codex",
-            "description": "Coding agent that runs in your terminal",
-            "url": "https://github.com/openai/codex",
-            "language": "Rust",
-            "stars": 139340,
-            "latestVersion": "rust-v0.179.0",
-            "category": "AI 编程工具"
-          },
-          {
-            "id": "github_vercel_ai",
-            "name": "vercel/ai",
-            "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
-            "url": "https://github.com/vercel/ai",
-            "language": "TypeScript",
-            "stars": 28663,
-            "latestVersion": "@ai-sdk/vue@3.0.351",
-            "category": "AI 编程框架"
-          },
-          {
             "id": "github_anomalyco_opencode",
             "name": "anomalyco/opencode",
             "description": "The open source coding agent.",
             "url": "https://github.com/anomalyco/opencode",
             "language": "Rust",
-            "stars": 234777,
+            "stars": 234861,
             "latestVersion": "v2.6.6",
             "category": "AI 编程工具"
+          },
+          {
+            "id": "github_openclaw_openclaw",
+            "name": "openclaw/openclaw",
+            "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+            "url": "https://github.com/openclaw/openclaw",
+            "language": "TypeScript",
+            "stars": 396540,
+            "latestVersion": "v2026.12.16",
+            "category": "AI Agent"
           },
           {
             "id": "github_langgenius_dify",
@@ -491,9 +461,29 @@
             "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
             "url": "https://github.com/langgenius/dify",
             "language": "Python",
-            "stars": 163405,
+            "stars": 163429,
             "latestVersion": "1.21.0",
             "category": "AI 自动化工具"
+          },
+          {
+            "id": "github_openai_codex",
+            "name": "openai/codex",
+            "description": "Coding agent that runs in your terminal",
+            "url": "https://github.com/openai/codex",
+            "language": "Rust",
+            "stars": 139398,
+            "latestVersion": "rust-v0.179.0",
+            "category": "AI 编程工具"
+          },
+          {
+            "id": "github_anthropics_claude-code",
+            "name": "anthropics/claude-code",
+            "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows…",
+            "url": "https://github.com/anthropics/claude-code",
+            "language": "TypeScript",
+            "stars": 159924,
+            "latestVersion": "v2.1.353",
+            "category": "AI 编程工具"
           }
         ],
         "worthReading": [
@@ -516,6 +506,27 @@
               "开源项目",
               "后端开发",
               "问题"
+            ]
+          },
+          {
+            "id": "v2ex_1266105",
+            "title": "今天对比了一下 gpt-6.3-astra 和 gemini 4 neon",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "jinweijie",
+            "summary": "目标是重写 RustDesk，环境是 Codex 和 Gemini 的 cli 完全是一样的条件，我把 RustDesk 代码全部下载让它们参考，然后再告诉它们其他已有 rust 项目的位置，让他们按照之前 rust 项目的风格、实践实现。 以下是第一版出来的对比: neon 写的第一版就能跑通，astra 写的什么都不是。 ![对比](https://i.imgur.com/9r8rwYP.png) 差距太大了。",
+            "originalUrl": "https://www.v2ex.com/t/1266105",
+            "publishedAt": "2026-12-20T13:57:45.000Z",
+            "likes": null,
+            "replies": 8,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "Gemini",
+              "AI 编程实战",
+              "后端开发",
+              "对比"
             ]
           },
           {
@@ -579,27 +590,6 @@
               "AI 编程实战",
               "实测",
               "体验"
-            ]
-          },
-          {
-            "id": "cnblogs_61c35fac762886",
-            "title": "Go (Kratos) + React 单镜像自托管 AI API 网关实战：一套 Docker 统一接管 Claude Code、Cursor 与 OpenAI SDK 的双协议转换、Key 池容灾与额度治理 - 风清扬 No.1",
-            "sourceId": "cnblogs",
-            "sourceName": "博客园",
-            "author": "风清扬 No.1",
-            "summary": "团队里同时用 Claude Code、Cursor、Codex 和 OpenAI SDK 之后，很快会出现几个绕不开的问题： 上游 API Key 被复制到每个人的电脑和配置文件里，谁泄露了都很难追查； 每个工具说的协议不一样，Claude Code 走 Anthropic Messages，Cur",
-            "originalUrl": "https://www.cnblogs.com/fengqingyangNo1/p/24022897",
-            "publishedAt": "2026-12-19T10:17:00.000Z",
-            "likes": null,
-            "replies": null,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Codex",
-              "Cursor",
-              "GPT",
-              "Claude",
-              "AI 编程实战"
             ]
           }
         ]

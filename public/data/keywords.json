@@ -1,101 +1,101 @@
 {
-  "updatedAt": "2026-12-20T21:31:12.587Z",
+  "updatedAt": "2026-12-21T05:27:50.585Z",
   "trending": [
     {
       "keyword": "GPT",
-      "count": 62
-    },
-    {
-      "keyword": "Claude",
-      "count": 56
+      "count": 78
     },
     {
       "keyword": "AI 编程实战",
-      "count": 56
+      "count": 69
+    },
+    {
+      "keyword": "Claude",
+      "count": 66
     },
     {
       "keyword": "AI Agent",
-      "count": 56
+      "count": 65
     },
     {
       "keyword": "开源项目",
-      "count": 42
+      "count": 52
     },
     {
       "keyword": "沸点",
-      "count": 33
-    },
-    {
-      "keyword": "分享",
-      "count": 31
+      "count": 40
     },
     {
       "keyword": "Codex",
-      "count": 31
+      "count": 39
+    },
+    {
+      "keyword": "分享",
+      "count": 35
     },
     {
       "keyword": "Gemini",
-      "count": 29
-    },
-    {
-      "keyword": "问题",
-      "count": 25
-    },
-    {
-      "keyword": "Claude Code",
-      "count": 22
-    },
-    {
-      "keyword": "开源",
-      "count": 22
+      "count": 32
     },
     {
       "keyword": "后端开发",
-      "count": 21
+      "count": 27
     },
     {
-      "keyword": "更新",
-      "count": 20
+      "keyword": "问题",
+      "count": 27
     },
     {
       "keyword": "大模型生态圈",
-      "count": 19
+      "count": 24
     },
     {
-      "keyword": "分享创造",
-      "count": 19
+      "keyword": "Claude Code",
+      "count": 24
     },
     {
-      "keyword": "网站开发",
-      "count": 18
+      "keyword": "开源",
+      "count": 24
+    },
+    {
+      "keyword": "更新",
+      "count": 23
     },
     {
       "keyword": "人工智能",
-      "count": 18
+      "count": 23
     },
     {
-      "keyword": "额度",
-      "count": 18
-    },
-    {
-      "keyword": "订阅",
-      "count": 16
+      "keyword": "网站开发",
+      "count": 22
     },
     {
       "keyword": "OpenAI",
+      "count": 21
+    },
+    {
+      "keyword": "分享创造",
+      "count": 20
+    },
+    {
+      "keyword": "订阅",
+      "count": 19
+    },
+    {
+      "keyword": "额度",
+      "count": 19
+    },
+    {
+      "keyword": "blog",
+      "count": 18
+    },
+    {
+      "keyword": "AIGC",
       "count": 15
     },
     {
-      "keyword": "推广",
-      "count": 13
-    },
-    {
       "keyword": "DeepSeek",
-      "count": 13
-    },
-    {
-      "keyword": "Agent",
-      "count": 13
+      "count": 15
     }
   ],
   "suggestedKeywords": [
