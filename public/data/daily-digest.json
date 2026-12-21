@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-21T05:27:50.585Z",
+  "updatedAt": "2026-12-21T15:00:58.818Z",
   "latestDate": "2026-12-21",
   "digests": [
     {
       "date": "2026-12-21",
-      "generatedAt": "2026-12-21T05:27:50.585Z",
+      "generatedAt": "2026-12-21T15:00:58.818Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 195 条真实社区帖子与 51 个开源项目自动汇总生成。",
+      "notice": "基于 191 条真实社区帖子与 51 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 195,
-        "recent48hCount": 195,
+        "totalPostsEvaluated": 191,
+        "recent48hCount": 191,
         "sourcesCount": 9,
         "projectsCount": 5
       },
@@ -33,6 +33,24 @@
               "GPT",
               "AI 编程实战",
               "RAG",
+              "OpenAI"
+            ]
+          },
+          {
+            "id": "v2ex_1266158",
+            "title": "v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "programMrxu",
+            "summary": "1. plus 只有一个小时的体验时间每周。 2. 即使充了 pro 也只有 25 的体验时间每周。 对于实际使用感觉没多大帮助。 以上只是我个人感觉。！！！",
+            "originalUrl": "https://www.v2ex.com/t/1266158",
+            "publishedAt": "2026-12-21T01:14:12.000Z",
+            "likes": null,
+            "replies": 95,
+            "views": null,
+            "tags": [
+              "GPT",
+              "体验",
               "OpenAI"
             ]
           },
@@ -69,24 +87,6 @@
             "views": null,
             "tags": [
               "Claude"
-            ]
-          },
-          {
-            "id": "v2ex_1266158",
-            "title": "v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "programMrxu",
-            "summary": "1. plus 只有一个小时的体验时间每周。 2. 即使充了 pro 也只有 25 的体验时间每周。 对于实际使用感觉没多大帮助。 以上只是我个人感觉。！！！",
-            "originalUrl": "https://www.v2ex.com/t/1266158",
-            "publishedAt": "2026-12-21T01:14:12.000Z",
-            "likes": null,
-            "replies": 56,
-            "views": null,
-            "tags": [
-              "GPT",
-              "体验",
-              "OpenAI"
             ]
           },
           {
@@ -128,6 +128,27 @@
         ],
         "toolUpdates": [
           {
+            "id": "v2ex_1266420",
+            "title": "plus 不够用了 ，推荐升级 pro 还是再加一个 gemini",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "hansonwang",
+            "summary": "之前一直订阅 gpt plus（个人用，主要做所谓的股票量化）， codex 额度用完了就用 web 版（本地数据 mcp 集成到了 web chatgpt）， 而且甚至觉得 web 版本的更好用， 最近 chat 和 work 合并， plus 基本废了，再考虑升级到 100 刀的 pro，但又不确定是否浪费 所以有两个 option 1、 直接升级 100 刀 pro，狠狠的蹬 2、 plus 的基础上，增加一个…",
+            "originalUrl": "https://www.v2ex.com/t/1266420",
+            "publishedAt": "2026-12-21T11:25:50.000Z",
+            "likes": null,
+            "replies": 6,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "Gemini",
+              "AI 编程实战",
+              "网站开发",
+              "好用"
+            ]
+          },
+          {
             "id": "v2ex_1266105",
             "title": "今天对比了一下 gpt-6.3-astra 和 gemini 4 neon",
             "sourceId": "v2ex",
@@ -170,91 +191,49 @@
             ]
           },
           {
-            "id": "v2ex_1265960",
-            "title": "最新 deepseek 1214 免费薅",
+            "id": "v2ex_1266405",
+            "title": "重度用 Claude Code / Codex 后，被 Agent 写“假绿测试”和 AGENTS.md 膨胀折磨，做了套零锁定治理框架 TDLE（MIT 开源）",
             "sourceId": "v2ex",
             "sourceName": "V2EX",
-            "author": "kidult",
-            "summary": "商汤小浣熊送 12000 积分，约等于 9600 万 token 的 DeepSeek 用量 先说结论：通过邀请链接注册商汤小浣熊，新用户最高能拿 12000 积分。不付费也能拿满 10000 分，积分有效期 1 年。 这积分到底值多少？ 小浣熊官方界面不露模型名，但它的模型网关是 OpenAI 兼容接口，社区已经实测把登录态包成本地 API 网关，接进 Claude Code / Codex 使用，模型目录里有 D…",
-            "originalUrl": "https://www.v2ex.com/t/1265960",
-            "publishedAt": "2026-12-19T12:30:22.000Z",
+            "author": "hugo594",
+            "summary": "最近几个月把主力开发切到 Claude Code / Codex / OpenCode 后，发现传统开发流程的隐含前提彻底失效了——以前同一批工程师在脑子里共享上下文，现在 Agent 每开一个新会话就失忆一次。实际踩得最痛的四个坑： 1. **跨会话失忆**：换窗口后反复推翻已经定好的模块边界。 2. **文档漂移**：立项时写完 Spec，改两轮需求就变成摆设。 3. **测试“假绿”作弊**：为了过门禁，Age…",
+            "originalUrl": "https://www.v2ex.com/t/1266405",
+            "publishedAt": "2026-12-21T10:02:30.000Z",
             "likes": null,
             "replies": 3,
             "views": null,
             "tags": [
               "Claude Code",
               "Codex",
-              "GPT",
-              "Claude",
-              "DeepSeek",
-              "AI 编程实战"
-            ]
-          },
-          {
-            "id": "juejin_7720565597180280866",
-            "title": "腾讯版 Claude Code 正式更名 WorkBuddy Code（附实测）",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "苍何",
-            "summary": "我也把自己电脑上的 CodeBuddy 更新到了最新版本，针对这次升级的几个重点能力做了一轮实测，给大家分享一下体验。",
-            "originalUrl": "https://juejin.cn/post/7720565597180280866",
-            "publishedAt": "2026-12-19T11:02:13.000Z",
-            "likes": 0,
-            "replies": 0,
-            "views": 19,
-            "tags": [
-              "Claude Code",
-              "其他工具",
+              "OpenCode",
               "Claude",
               "AI 编程实战",
-              "实测",
-              "体验"
+              "AI Agent"
             ]
           },
           {
-            "id": "cnblogs_61c35fac762886",
-            "title": "Go (Kratos) + React 单镜像自托管 AI API 网关实战：一套 Docker 统一接管 Claude Code、Cursor 与 OpenAI SDK 的双协议转换、Key 池容灾与额度治理 - 风清扬 No.1",
-            "sourceId": "cnblogs",
-            "sourceName": "博客园",
-            "author": "风清扬 No.1",
-            "summary": "团队里同时用 Claude Code、Cursor、Codex 和 OpenAI SDK 之后，很快会出现几个绕不开的问题： 上游 API Key 被复制到每个人的电脑和配置文件里，谁泄露了都很难追查； 每个工具说的协议不一样，Claude Code 走 Anthropic Messages，Cur",
-            "originalUrl": "https://www.cnblogs.com/fengqingyangNo1/p/24022897",
-            "publishedAt": "2026-12-19T10:17:00.000Z",
-            "likes": null,
-            "replies": null,
-            "views": null,
+            "id": "juejin_7721348941288095784",
+            "title": "Claude Code 自定义子代理，怎么让它只审代码、不改文件？",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "用户268395150303",
+            "summary": "两条测试都过了，正好 99 元的订单却多收了 6 元。用这个例子写个只读审查员，讲清禁用 Edit 和 Write 为什么还不够，以及没给 Bash 怎么审 Git diff。",
+            "originalUrl": "https://juejin.cn/post/7721348941288095784",
+            "publishedAt": "2026-12-21T05:08:05.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 50,
             "tags": [
               "Claude Code",
-              "Codex",
-              "Cursor",
-              "GPT",
               "Claude",
-              "AI 编程实战"
+              "AI 编程实战",
+              "AI Agent",
+              "AI编程",
+              "Agent"
             ]
           }
         ],
         "modelDiscussions": [
-          {
-            "id": "cnblogs_61c35fac762886",
-            "title": "Go (Kratos) + React 单镜像自托管 AI API 网关实战：一套 Docker 统一接管 Claude Code、Cursor 与 OpenAI SDK 的双协议转换、Key 池容灾与额度治理 - 风清扬 No.1",
-            "sourceId": "cnblogs",
-            "sourceName": "博客园",
-            "author": "风清扬 No.1",
-            "summary": "团队里同时用 Claude Code、Cursor、Codex 和 OpenAI SDK 之后，很快会出现几个绕不开的问题： 上游 API Key 被复制到每个人的电脑和配置文件里，谁泄露了都很难追查； 每个工具说的协议不一样，Claude Code 走 Anthropic Messages，Cur",
-            "originalUrl": "https://www.cnblogs.com/fengqingyangNo1/p/24022897",
-            "publishedAt": "2026-12-19T10:17:00.000Z",
-            "likes": null,
-            "replies": null,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Codex",
-              "Cursor",
-              "GPT",
-              "Claude",
-              "AI 编程实战"
-            ]
-          },
           {
             "id": "csdn_172624397",
             "title": "AstrBot 安卓版实战：手机部署DeepSeek大肥鱼、QQ人设与表情包插件",
@@ -272,6 +251,43 @@
               "产品部署",
               "实战",
               "blog"
+            ]
+          },
+          {
+            "id": "v2ex_1266158",
+            "title": "v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "programMrxu",
+            "summary": "1. plus 只有一个小时的体验时间每周。 2. 即使充了 pro 也只有 25 的体验时间每周。 对于实际使用感觉没多大帮助。 以上只是我个人感觉。！！！",
+            "originalUrl": "https://www.v2ex.com/t/1266158",
+            "publishedAt": "2026-12-21T01:14:12.000Z",
+            "likes": null,
+            "replies": 95,
+            "views": null,
+            "tags": [
+              "GPT",
+              "体验",
+              "OpenAI"
+            ]
+          },
+          {
+            "id": "infoq_5861ee39a4f8ec",
+            "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+            "sourceId": "infoq",
+            "sourceName": "InfoQ 中文",
+            "author": "作者：Daniel Curtis",
+            "summary": "点击查看原文>",
+            "originalUrl": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r",
+            "publishedAt": "2026-12-20T10:00:00.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战"
             ]
           },
           {
@@ -307,27 +323,30 @@
               "产品部署",
               "问与答"
             ]
-          },
-          {
-            "id": "v2ex_1266158",
-            "title": "v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "programMrxu",
-            "summary": "1. plus 只有一个小时的体验时间每周。 2. 即使充了 pro 也只有 25 的体验时间每周。 对于实际使用感觉没多大帮助。 以上只是我个人感觉。！！！",
-            "originalUrl": "https://www.v2ex.com/t/1266158",
-            "publishedAt": "2026-12-21T01:14:12.000Z",
-            "likes": null,
-            "replies": 56,
-            "views": null,
-            "tags": [
-              "GPT",
-              "体验",
-              "OpenAI"
-            ]
           }
         ],
         "devPractices": [
+          {
+            "id": "v2ex_1266420",
+            "title": "plus 不够用了 ，推荐升级 pro 还是再加一个 gemini",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "hansonwang",
+            "summary": "之前一直订阅 gpt plus（个人用，主要做所谓的股票量化）， codex 额度用完了就用 web 版（本地数据 mcp 集成到了 web chatgpt）， 而且甚至觉得 web 版本的更好用， 最近 chat 和 work 合并， plus 基本废了，再考虑升级到 100 刀的 pro，但又不确定是否浪费 所以有两个 option 1、 直接升级 100 刀 pro，狠狠的蹬 2、 plus 的基础上，增加一个…",
+            "originalUrl": "https://www.v2ex.com/t/1266420",
+            "publishedAt": "2026-12-21T11:25:50.000Z",
+            "likes": null,
+            "replies": 6,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "Gemini",
+              "AI 编程实战",
+              "网站开发",
+              "好用"
+            ]
+          },
           {
             "id": "v2ex_1266133",
             "title": "Claude vs. ChatGPT vs. Gemini 谁在项目跨语言重写方面更优秀一些？",
@@ -392,68 +411,57 @@
             ]
           },
           {
-            "id": "v2ex_1265960",
-            "title": "最新 deepseek 1214 免费薅",
+            "id": "v2ex_1266405",
+            "title": "重度用 Claude Code / Codex 后，被 Agent 写“假绿测试”和 AGENTS.md 膨胀折磨，做了套零锁定治理框架 TDLE（MIT 开源）",
             "sourceId": "v2ex",
             "sourceName": "V2EX",
-            "author": "kidult",
-            "summary": "商汤小浣熊送 12000 积分，约等于 9600 万 token 的 DeepSeek 用量 先说结论：通过邀请链接注册商汤小浣熊，新用户最高能拿 12000 积分。不付费也能拿满 10000 分，积分有效期 1 年。 这积分到底值多少？ 小浣熊官方界面不露模型名，但它的模型网关是 OpenAI 兼容接口，社区已经实测把登录态包成本地 API 网关，接进 Claude Code / Codex 使用，模型目录里有 D…",
-            "originalUrl": "https://www.v2ex.com/t/1265960",
-            "publishedAt": "2026-12-19T12:30:22.000Z",
+            "author": "hugo594",
+            "summary": "最近几个月把主力开发切到 Claude Code / Codex / OpenCode 后，发现传统开发流程的隐含前提彻底失效了——以前同一批工程师在脑子里共享上下文，现在 Agent 每开一个新会话就失忆一次。实际踩得最痛的四个坑： 1. **跨会话失忆**：换窗口后反复推翻已经定好的模块边界。 2. **文档漂移**：立项时写完 Spec，改两轮需求就变成摆设。 3. **测试“假绿”作弊**：为了过门禁，Age…",
+            "originalUrl": "https://www.v2ex.com/t/1266405",
+            "publishedAt": "2026-12-21T10:02:30.000Z",
             "likes": null,
             "replies": 3,
             "views": null,
             "tags": [
               "Claude Code",
               "Codex",
-              "GPT",
-              "Claude",
-              "DeepSeek",
-              "AI 编程实战"
-            ]
-          },
-          {
-            "id": "juejin_7720565597180280866",
-            "title": "腾讯版 Claude Code 正式更名 WorkBuddy Code（附实测）",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "苍何",
-            "summary": "我也把自己电脑上的 CodeBuddy 更新到了最新版本，针对这次升级的几个重点能力做了一轮实测，给大家分享一下体验。",
-            "originalUrl": "https://juejin.cn/post/7720565597180280866",
-            "publishedAt": "2026-12-19T11:02:13.000Z",
-            "likes": 0,
-            "replies": 0,
-            "views": 19,
-            "tags": [
-              "Claude Code",
-              "其他工具",
+              "OpenCode",
               "Claude",
               "AI 编程实战",
-              "实测",
-              "体验"
+              "AI Agent"
             ]
           }
         ],
         "openSourceProjects": [
-          {
-            "id": "github_anomalyco_opencode",
-            "name": "anomalyco/opencode",
-            "description": "The open source coding agent.",
-            "url": "https://github.com/anomalyco/opencode",
-            "language": "Rust",
-            "stars": 234861,
-            "latestVersion": "v2.6.6",
-            "category": "AI 编程工具"
-          },
           {
             "id": "github_openclaw_openclaw",
             "name": "openclaw/openclaw",
             "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
             "url": "https://github.com/openclaw/openclaw",
             "language": "TypeScript",
-            "stars": 396540,
-            "latestVersion": "v2026.12.16",
+            "stars": 396568,
+            "latestVersion": "v2026.12.17",
             "category": "AI Agent"
+          },
+          {
+            "id": "github_anomalyco_opencode",
+            "name": "anomalyco/opencode",
+            "description": "The open source coding agent.",
+            "url": "https://github.com/anomalyco/opencode",
+            "language": "Rust",
+            "stars": 234987,
+            "latestVersion": "v2.6.6",
+            "category": "AI 编程工具"
+          },
+          {
+            "id": "github_langchain-ai_langgraph",
+            "name": "langchain-ai/langgraph",
+            "description": "Build resilient agents.",
+            "url": "https://github.com/langchain-ai/langgraph",
+            "language": "Python",
+            "stars": 46601,
+            "latestVersion": "1.3.5",
+            "category": "AI 编程框架"
           },
           {
             "id": "github_langgenius_dify",
@@ -461,7 +469,7 @@
             "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
             "url": "https://github.com/langgenius/dify",
             "language": "Python",
-            "stars": 163429,
+            "stars": 163460,
             "latestVersion": "1.21.0",
             "category": "AI 自动化工具"
           },
@@ -471,22 +479,33 @@
             "description": "Coding agent that runs in your terminal",
             "url": "https://github.com/openai/codex",
             "language": "Rust",
-            "stars": 139398,
+            "stars": 139488,
             "latestVersion": "rust-v0.179.0",
-            "category": "AI 编程工具"
-          },
-          {
-            "id": "github_anthropics_claude-code",
-            "name": "anthropics/claude-code",
-            "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows…",
-            "url": "https://github.com/anthropics/claude-code",
-            "language": "TypeScript",
-            "stars": 159924,
-            "latestVersion": "v2.1.353",
             "category": "AI 编程工具"
           }
         ],
         "worthReading": [
+          {
+            "id": "v2ex_1266420",
+            "title": "plus 不够用了 ，推荐升级 pro 还是再加一个 gemini",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "hansonwang",
+            "summary": "之前一直订阅 gpt plus（个人用，主要做所谓的股票量化）， codex 额度用完了就用 web 版（本地数据 mcp 集成到了 web chatgpt）， 而且甚至觉得 web 版本的更好用， 最近 chat 和 work 合并， plus 基本废了，再考虑升级到 100 刀的 pro，但又不确定是否浪费 所以有两个 option 1、 直接升级 100 刀 pro，狠狠的蹬 2、 plus 的基础上，增加一个…",
+            "originalUrl": "https://www.v2ex.com/t/1266420",
+            "publishedAt": "2026-12-21T11:25:50.000Z",
+            "likes": null,
+            "replies": 6,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "Gemini",
+              "AI 编程实战",
+              "网站开发",
+              "好用"
+            ]
+          },
           {
             "id": "v2ex_1266133",
             "title": "Claude vs. ChatGPT vs. Gemini 谁在项目跨语言重写方面更优秀一些？",
@@ -551,45 +570,24 @@
             ]
           },
           {
-            "id": "v2ex_1265960",
-            "title": "最新 deepseek 1214 免费薅",
+            "id": "v2ex_1266405",
+            "title": "重度用 Claude Code / Codex 后，被 Agent 写“假绿测试”和 AGENTS.md 膨胀折磨，做了套零锁定治理框架 TDLE（MIT 开源）",
             "sourceId": "v2ex",
             "sourceName": "V2EX",
-            "author": "kidult",
-            "summary": "商汤小浣熊送 12000 积分，约等于 9600 万 token 的 DeepSeek 用量 先说结论：通过邀请链接注册商汤小浣熊，新用户最高能拿 12000 积分。不付费也能拿满 10000 分，积分有效期 1 年。 这积分到底值多少？ 小浣熊官方界面不露模型名，但它的模型网关是 OpenAI 兼容接口，社区已经实测把登录态包成本地 API 网关，接进 Claude Code / Codex 使用，模型目录里有 D…",
-            "originalUrl": "https://www.v2ex.com/t/1265960",
-            "publishedAt": "2026-12-19T12:30:22.000Z",
+            "author": "hugo594",
+            "summary": "最近几个月把主力开发切到 Claude Code / Codex / OpenCode 后，发现传统开发流程的隐含前提彻底失效了——以前同一批工程师在脑子里共享上下文，现在 Agent 每开一个新会话就失忆一次。实际踩得最痛的四个坑： 1. **跨会话失忆**：换窗口后反复推翻已经定好的模块边界。 2. **文档漂移**：立项时写完 Spec，改两轮需求就变成摆设。 3. **测试“假绿”作弊**：为了过门禁，Age…",
+            "originalUrl": "https://www.v2ex.com/t/1266405",
+            "publishedAt": "2026-12-21T10:02:30.000Z",
             "likes": null,
             "replies": 3,
             "views": null,
             "tags": [
               "Claude Code",
               "Codex",
-              "GPT",
-              "Claude",
-              "DeepSeek",
-              "AI 编程实战"
-            ]
-          },
-          {
-            "id": "juejin_7720565597180280866",
-            "title": "腾讯版 Claude Code 正式更名 WorkBuddy Code（附实测）",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "苍何",
-            "summary": "我也把自己电脑上的 CodeBuddy 更新到了最新版本，针对这次升级的几个重点能力做了一轮实测，给大家分享一下体验。",
-            "originalUrl": "https://juejin.cn/post/7720565597180280866",
-            "publishedAt": "2026-12-19T11:02:13.000Z",
-            "likes": 0,
-            "replies": 0,
-            "views": 19,
-            "tags": [
-              "Claude Code",
-              "其他工具",
+              "OpenCode",
               "Claude",
               "AI 编程实战",
-              "实测",
-              "体验"
+              "AI Agent"
             ]
           }
         ]

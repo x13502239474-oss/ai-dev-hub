@@ -1,60 +1,68 @@
 {
-  "updatedAt": "2026-12-21T05:27:50.585Z",
+  "updatedAt": "2026-12-21T15:00:58.818Z",
   "trending": [
     {
-      "keyword": "GPT",
-      "count": 78
-    },
-    {
       "keyword": "AI 编程实战",
-      "count": 69
+      "count": 87
     },
     {
-      "keyword": "Claude",
-      "count": 66
+      "keyword": "GPT",
+      "count": 86
     },
     {
       "keyword": "AI Agent",
-      "count": 65
+      "count": 78
+    },
+    {
+      "keyword": "Claude",
+      "count": 76
     },
     {
       "keyword": "开源项目",
-      "count": 52
-    },
-    {
-      "keyword": "沸点",
-      "count": 40
+      "count": 59
     },
     {
       "keyword": "Codex",
-      "count": 39
+      "count": 49
     },
     {
-      "keyword": "分享",
-      "count": 35
+      "keyword": "沸点",
+      "count": 42
     },
     {
       "keyword": "Gemini",
-      "count": 32
+      "count": 40
     },
     {
-      "keyword": "后端开发",
-      "count": 27
+      "keyword": "分享",
+      "count": 40
     },
     {
       "keyword": "问题",
-      "count": 27
+      "count": 31
     },
     {
-      "keyword": "大模型生态圈",
-      "count": 24
+      "keyword": "后端开发",
+      "count": 30
     },
     {
       "keyword": "Claude Code",
-      "count": 24
+      "count": 27
+    },
+    {
+      "keyword": "网站开发",
+      "count": 27
+    },
+    {
+      "keyword": "人工智能",
+      "count": 26
     },
     {
       "keyword": "开源",
+      "count": 26
+    },
+    {
+      "keyword": "大模型生态圈",
       "count": 24
     },
     {
@@ -62,40 +70,32 @@
       "count": 23
     },
     {
-      "keyword": "人工智能",
-      "count": 23
-    },
-    {
-      "keyword": "网站开发",
+      "keyword": "订阅",
       "count": 22
     },
     {
       "keyword": "OpenAI",
-      "count": 21
+      "count": 22
     },
     {
       "keyword": "分享创造",
-      "count": 20
-    },
-    {
-      "keyword": "订阅",
-      "count": 19
+      "count": 21
     },
     {
       "keyword": "额度",
+      "count": 20
+    },
+    {
+      "keyword": "Agent",
       "count": 19
     },
     {
       "keyword": "blog",
-      "count": 18
+      "count": 19
     },
     {
       "keyword": "AIGC",
-      "count": 15
-    },
-    {
-      "keyword": "DeepSeek",
-      "count": 15
+      "count": 17
     }
   ],
   "suggestedKeywords": [
