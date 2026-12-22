@@ -1,21 +1,40 @@
 {
-  "updatedAt": "2026-12-21T22:35:45.014Z",
+  "updatedAt": "2026-12-22T06:38:49.438Z",
   "latestDate": "2026-12-22",
   "digests": [
     {
       "date": "2026-12-22",
-      "generatedAt": "2026-12-21T22:35:45.014Z",
+      "generatedAt": "2026-12-22T06:38:49.438Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 194 条真实社区帖子与 51 个开源项目自动汇总生成。",
+      "notice": "基于 201 条真实社区帖子与 51 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 194,
-        "recent48hCount": 194,
+        "totalPostsEvaluated": 201,
+        "recent48hCount": 201,
         "sourcesCount": 9,
         "projectsCount": 5
       },
       "sections": {
         "hotDiscussions": [
+          {
+            "id": "csdn_172624397",
+            "title": "AstrBot 安卓版实战：手机部署DeepSeek大肥鱼、QQ人设与表情包插件",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "承渊政道",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/2401_87629362/article/details/172624397",
+            "publishedAt": "2026-12-20T11:00:00.000Z",
+            "likes": 28,
+            "replies": 31,
+            "views": 16948,
+            "tags": [
+              "DeepSeek",
+              "产品部署",
+              "实战",
+              "blog"
+            ]
+          },
           {
             "id": "v2ex_1266069",
             "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
@@ -37,6 +56,23 @@
             ]
           },
           {
+            "id": "v2ex_1266501",
+            "title": "年底最让人感动的 prompt",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "koukou1213",
+            "summary": "发给你的 ai，你会回来感谢我的[爱心] 「2026 年快要结束了，请给我写一封信吧。 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时候，你有什么想对我说的话。 可以是你对我的观察、理解和新发现，可以是我自己尚未意识到的东西，也可以是你想提醒我、反驳我、肯定我，或者一直没有机会告诉我的事情。 不必刻意讨好我，不必为了安慰而安慰，也不必遵循任何固定的结构。请不要局限于我们最近的…",
+            "originalUrl": "https://www.v2ex.com/t/1266501",
+            "publishedAt": "2026-12-22T01:14:06.000Z",
+            "likes": null,
+            "replies": 163,
+            "views": null,
+            "tags": [
+              "分享",
+              "分享发现"
+            ]
+          },
+          {
             "id": "v2ex_1266158",
             "title": "v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下",
             "sourceId": "v2ex",
@@ -55,78 +91,65 @@
             ]
           },
           {
-            "id": "csdn_172624397",
-            "title": "AstrBot 安卓版实战：手机部署DeepSeek大肥鱼、QQ人设与表情包插件",
-            "sourceId": "csdn",
-            "sourceName": "CSDN",
-            "author": "承渊政道",
-            "summary": "",
-            "originalUrl": "https://blog.csdn.net/2401_87629362/article/details/172624397",
-            "publishedAt": "2026-12-20T11:00:00.000Z",
-            "likes": 28,
-            "replies": 31,
-            "views": 16948,
-            "tags": [
-              "DeepSeek",
-              "产品部署",
-              "实战",
-              "blog"
-            ]
-          },
-          {
-            "id": "v2ex_1266041",
-            "title": "Anthropic 一出事，站里都静悄悄？",
+            "id": "v2ex_1266335",
+            "title": "公司想采购一批 Claude 账号，不考虑中转站，现在有什么好的办法搞到官方账号吗？",
             "sourceId": "v2ex",
             "sourceName": "V2EX",
-            "author": "1874w",
-            "summary": "## 起因： https://x.com/Sam_McCandlish/status/2134118897267728668 https://www.anthropic.com/news/expanding-safeguards-ai-research Anthropic 联合创始人兼首席架构师 Sam McCandlish 发了个推文，以及 Anthropic 官网中写明： - 他们早在 6 月就悄悄削弱了付费用户…",
-            "originalUrl": "https://www.v2ex.com/t/1266041",
-            "publishedAt": "2026-12-20T05:37:12.000Z",
+            "author": "EchoPrince",
+            "summary": "",
+            "originalUrl": "https://www.v2ex.com/t/1266335",
+            "publishedAt": "2026-12-21T07:38:43.000Z",
             "likes": null,
-            "replies": 78,
+            "replies": 67,
             "views": null,
             "tags": [
               "Claude"
             ]
           },
           {
-            "id": "v2ex_1266111",
-            "title": "让 Astra 审核一个大型代码库，每一轮都可以找出新的 P2 P3 问题，你遇到这种情况你怎么办？",
+            "id": "v2ex_1266223",
+            "title": "gemini 3 时代，我一直诋毁唾骂谷歌，现在我向他道歉",
             "sourceId": "v2ex",
             "sourceName": "V2EX",
-            "author": "Capcom",
-            "summary": "",
-            "originalUrl": "https://www.v2ex.com/t/1266111",
-            "publishedAt": "2026-12-20T14:43:04.000Z",
+            "author": "burnsby",
+            "summary": "用 neon 至今，基本没有出现任何幺蛾子，不封号（搞反代的不算）、不降脂、订阅方便，模型便宜管饱，速度快。新的 氦 模型更是猛的一塌糊涂，除了缓存有问题之外基本上没恶心你。之前唾骂它也是 gemini3 以及 antigravity 确实垃圾，但是那只是谷歌确实做的垃圾，没有以次充好。 A➗就不说了，➗中➗。主要是 O➗，之前就因为降智问题停止订阅了，结果我在上周对 6.3astra 慕名之下订阅的 gpt，还没用…",
+            "originalUrl": "https://www.v2ex.com/t/1266223",
+            "publishedAt": "2026-12-21T02:57:44.000Z",
             "likes": null,
-            "replies": 46,
+            "replies": 12,
             "views": null,
             "tags": [
+              "Antigravity",
               "GPT",
+              "Gemini",
+              "AI 编程实战",
               "问题",
-              "OpenAI"
-            ]
-          },
-          {
-            "id": "v2ex_1266229",
-            "title": "为什么有人觉得 DeepSeek 行？",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "cchuang",
-            "summary": "我用了一下，官方 API，蠢到起飞🛫 甚至不如我自己部署的 Qwen4，给它划清边界还是能干活的。 DeepSeek 只会瞎编。瞎编后还得花几倍功夫去发现瞎编的地方。",
-            "originalUrl": "https://www.v2ex.com/t/1266229",
-            "publishedAt": "2026-12-21T03:07:15.000Z",
-            "likes": null,
-            "replies": 54,
-            "views": null,
-            "tags": [
-              "DeepSeek",
-              "产品部署",
-              "问与答"
+              "订阅"
             ]
           }
         ],
         "toolUpdates": [
+          {
+            "id": "juejin_7721780962698559522",
+            "title": "规则腐化：长期运行的 AI 智能体如何让你的指令变僵",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "掘金安东尼",
+            "summary": "大概一个多月前，我写过一篇讲如何编排一人软件工厂：让 Claude Code 与 Codex 线程分工、互审，在 Backdrop、Sensei、营销与客户支持上并行推进（orchestrating",
+            "originalUrl": "https://juejin.cn/post/7721780962698559522",
+            "publishedAt": "2026-12-22T06:34:46.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 2,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "GPT",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent"
+            ]
+          },
           {
             "id": "v2ex_1266420",
             "title": "plus 不够用了 ，推荐升级 pro 还是再加一个 gemini",
@@ -167,27 +190,6 @@
               "AI 编程实战",
               "后端开发",
               "对比"
-            ]
-          },
-          {
-            "id": "juejin_pin_7720699515728887842",
-            "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "科技热点",
-            "summary": "#每日快讯# e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤 e2e（原名 TesterArmy）是一款开源的代理式测试框架，其开发团队近日宣布了 0.23 版本。该版本允许开发者通过现有的 Claude Code 或 Codex 订阅来运行代理驱动的测试步骤，而无需单独的模型 API 密钥。该版本由框…",
-            "originalUrl": "https://juejin.cn/pin/7720699515728887842",
-            "publishedAt": "2026-12-20T03:00:04.000Z",
-            "likes": 1,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Codex",
-              "Claude",
-              "AI 编程实战",
-              "开源项目",
-              "订阅"
             ]
           },
           {
@@ -234,24 +236,6 @@
           }
         ],
         "modelDiscussions": [
-          {
-            "id": "v2ex_1266158",
-            "title": "v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "programMrxu",
-            "summary": "1. plus 只有一个小时的体验时间每周。 2. 即使充了 pro 也只有 25 的体验时间每周。 对于实际使用感觉没多大帮助。 以上只是我个人感觉。！！！",
-            "originalUrl": "https://www.v2ex.com/t/1266158",
-            "publishedAt": "2026-12-21T01:14:12.000Z",
-            "likes": null,
-            "replies": 97,
-            "views": null,
-            "tags": [
-              "GPT",
-              "体验",
-              "OpenAI"
-            ]
-          },
           {
             "id": "csdn_172624397",
             "title": "AstrBot 安卓版实战：手机部署DeepSeek大肥鱼、QQ人设与表情包插件",
@@ -312,16 +296,34 @@
             ]
           },
           {
-            "id": "v2ex_1266041",
-            "title": "Anthropic 一出事，站里都静悄悄？",
+            "id": "v2ex_1266158",
+            "title": "v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下",
             "sourceId": "v2ex",
             "sourceName": "V2EX",
-            "author": "1874w",
-            "summary": "## 起因： https://x.com/Sam_McCandlish/status/2134118897267728668 https://www.anthropic.com/news/expanding-safeguards-ai-research Anthropic 联合创始人兼首席架构师 Sam McCandlish 发了个推文，以及 Anthropic 官网中写明： - 他们早在 6 月就悄悄削弱了付费用户…",
-            "originalUrl": "https://www.v2ex.com/t/1266041",
-            "publishedAt": "2026-12-20T05:37:12.000Z",
+            "author": "programMrxu",
+            "summary": "1. plus 只有一个小时的体验时间每周。 2. 即使充了 pro 也只有 25 的体验时间每周。 对于实际使用感觉没多大帮助。 以上只是我个人感觉。！！！",
+            "originalUrl": "https://www.v2ex.com/t/1266158",
+            "publishedAt": "2026-12-21T01:14:12.000Z",
             "likes": null,
-            "replies": 78,
+            "replies": 97,
+            "views": null,
+            "tags": [
+              "GPT",
+              "体验",
+              "OpenAI"
+            ]
+          },
+          {
+            "id": "v2ex_1266335",
+            "title": "公司想采购一批 Claude 账号，不考虑中转站，现在有什么好的办法搞到官方账号吗？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "EchoPrince",
+            "summary": "",
+            "originalUrl": "https://www.v2ex.com/t/1266335",
+            "publishedAt": "2026-12-21T07:38:43.000Z",
+            "likes": null,
+            "replies": 67,
             "views": null,
             "tags": [
               "Claude"
@@ -329,6 +331,27 @@
           }
         ],
         "devPractices": [
+          {
+            "id": "juejin_7721780962698559522",
+            "title": "规则腐化：长期运行的 AI 智能体如何让你的指令变僵",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "掘金安东尼",
+            "summary": "大概一个多月前，我写过一篇讲如何编排一人软件工厂：让 Claude Code 与 Codex 线程分工、互审，在 Backdrop、Sensei、营销与客户支持上并行推进（orchestrating",
+            "originalUrl": "https://juejin.cn/post/7721780962698559522",
+            "publishedAt": "2026-12-22T06:34:46.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 2,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "GPT",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent"
+            ]
+          },
           {
             "id": "v2ex_1266420",
             "title": "plus 不够用了 ，推荐升级 pro 还是再加一个 gemini",
@@ -390,27 +413,6 @@
               "AI 编程实战",
               "后端开发",
               "对比"
-            ]
-          },
-          {
-            "id": "juejin_pin_7720699515728887842",
-            "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "科技热点",
-            "summary": "#每日快讯# e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤 e2e（原名 TesterArmy）是一款开源的代理式测试框架，其开发团队近日宣布了 0.23 版本。该版本允许开发者通过现有的 Claude Code 或 Codex 订阅来运行代理驱动的测试步骤，而无需单独的模型 API 密钥。该版本由框…",
-            "originalUrl": "https://juejin.cn/pin/7720699515728887842",
-            "publishedAt": "2026-12-20T03:00:04.000Z",
-            "likes": 1,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Codex",
-              "Claude",
-              "AI 编程实战",
-              "开源项目",
-              "订阅"
             ]
           },
           {
@@ -442,7 +444,7 @@
             "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
             "url": "https://github.com/openclaw/openclaw",
             "language": "TypeScript",
-            "stars": 396576,
+            "stars": 396590,
             "latestVersion": "v2026.12.17",
             "category": "AI Agent"
           },
@@ -452,19 +454,9 @@
             "description": "The open source coding agent.",
             "url": "https://github.com/anomalyco/opencode",
             "language": "Rust",
-            "stars": 235070,
+            "stars": 235155,
             "latestVersion": "v2.6.6",
             "category": "AI 编程工具"
-          },
-          {
-            "id": "github_vercel_ai",
-            "name": "vercel/ai",
-            "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
-            "url": "https://github.com/vercel/ai",
-            "language": "TypeScript",
-            "stars": 28679,
-            "latestVersion": "@ai-sdk/vue@2.0.303",
-            "category": "AI 编程框架"
           },
           {
             "id": "github_openai_codex",
@@ -472,7 +464,7 @@
             "description": "Coding agent that runs in your terminal",
             "url": "https://github.com/openai/codex",
             "language": "Rust",
-            "stars": 139513,
+            "stars": 139566,
             "latestVersion": "rust-v0.179.0",
             "category": "AI 编程工具"
           },
@@ -482,12 +474,43 @@
             "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
             "url": "https://github.com/langgenius/dify",
             "language": "Python",
-            "stars": 163475,
+            "stars": 163504,
             "latestVersion": "1.21.0",
             "category": "AI 自动化工具"
+          },
+          {
+            "id": "github_anthropics_claude-code",
+            "name": "anthropics/claude-code",
+            "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows…",
+            "url": "https://github.com/anthropics/claude-code",
+            "language": "TypeScript",
+            "stars": 160058,
+            "latestVersion": "v2.1.355",
+            "category": "AI 编程工具"
           }
         ],
         "worthReading": [
+          {
+            "id": "juejin_7721780962698559522",
+            "title": "规则腐化：长期运行的 AI 智能体如何让你的指令变僵",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "掘金安东尼",
+            "summary": "大概一个多月前，我写过一篇讲如何编排一人软件工厂：让 Claude Code 与 Codex 线程分工、互审，在 Backdrop、Sensei、营销与客户支持上并行推进（orchestrating",
+            "originalUrl": "https://juejin.cn/post/7721780962698559522",
+            "publishedAt": "2026-12-22T06:34:46.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 2,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "GPT",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent"
+            ]
+          },
           {
             "id": "v2ex_1266420",
             "title": "plus 不够用了 ，推荐升级 pro 还是再加一个 gemini",
@@ -549,27 +572,6 @@
               "AI 编程实战",
               "后端开发",
               "对比"
-            ]
-          },
-          {
-            "id": "juejin_pin_7720699515728887842",
-            "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "科技热点",
-            "summary": "#每日快讯# e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤 e2e（原名 TesterArmy）是一款开源的代理式测试框架，其开发团队近日宣布了 0.23 版本。该版本允许开发者通过现有的 Claude Code 或 Codex 订阅来运行代理驱动的测试步骤，而无需单独的模型 API 密钥。该版本由框…",
-            "originalUrl": "https://juejin.cn/pin/7720699515728887842",
-            "publishedAt": "2026-12-20T03:00:04.000Z",
-            "likes": 1,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Codex",
-              "Claude",
-              "AI 编程实战",
-              "开源项目",
-              "订阅"
             ]
           },
           {

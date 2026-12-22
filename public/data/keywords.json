@@ -1,100 +1,100 @@
 {
-  "updatedAt": "2026-12-21T22:35:45.015Z",
+  "updatedAt": "2026-12-22T06:38:49.438Z",
   "trending": [
     {
-      "keyword": "AI 编程实战",
-      "count": 89
-    },
-    {
       "keyword": "GPT",
-      "count": 88
+      "count": 94
     },
     {
       "keyword": "Claude",
-      "count": 83
+      "count": 93
+    },
+    {
+      "keyword": "AI 编程实战",
+      "count": 93
     },
     {
       "keyword": "AI Agent",
-      "count": 79
+      "count": 92
     },
     {
       "keyword": "开源项目",
-      "count": 60
+      "count": 69
     },
     {
       "keyword": "Codex",
-      "count": 50
+      "count": 54
     },
     {
       "keyword": "分享",
-      "count": 43
+      "count": 49
     },
     {
       "keyword": "沸点",
-      "count": 42
+      "count": 45
     },
     {
       "keyword": "Gemini",
-      "count": 40
+      "count": 43
     },
     {
       "keyword": "问题",
+      "count": 35
+    },
+    {
+      "keyword": "Claude Code",
       "count": 32
     },
     {
       "keyword": "后端开发",
-      "count": 30
-    },
-    {
-      "keyword": "Claude Code",
-      "count": 29
-    },
-    {
-      "keyword": "网站开发",
-      "count": 27
+      "count": 32
     },
     {
       "keyword": "人工智能",
-      "count": 26
+      "count": 31
     },
     {
       "keyword": "开源",
+      "count": 30
+    },
+    {
+      "keyword": "网站开发",
+      "count": 28
+    },
+    {
+      "keyword": "分享创造",
       "count": 26
     },
     {
       "keyword": "大模型生态圈",
-      "count": 24
+      "count": 26
     },
     {
       "keyword": "OpenAI",
-      "count": 23
-    },
-    {
-      "keyword": "更新",
-      "count": 23
-    },
-    {
-      "keyword": "分享创造",
-      "count": 22
+      "count": 24
     },
     {
       "keyword": "订阅",
-      "count": 22
+      "count": 24
     },
     {
       "keyword": "额度",
-      "count": 20
+      "count": 24
+    },
+    {
+      "keyword": "更新",
+      "count": 24
     },
     {
       "keyword": "推广",
-      "count": 19
+      "count": 21
     },
     {
       "keyword": "Agent",
-      "count": 19
+      "count": 20
     },
     {
-      "keyword": "blog",
+      "keyword": "AIGC",
       "count": 19
     }
   ],
