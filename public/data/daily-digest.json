@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-22T16:42:25.073Z",
+  "updatedAt": "2026-12-22T22:59:59.869Z",
   "latestDate": "2026-12-23",
   "digests": [
     {
       "date": "2026-12-23",
-      "generatedAt": "2026-12-22T16:42:25.073Z",
+      "generatedAt": "2026-12-22T22:59:59.869Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
       "notice": "基于 180 条真实社区帖子与 51 个开源项目自动汇总生成。",
@@ -43,7 +43,7 @@
             "originalUrl": "https://www.v2ex.com/t/1266501",
             "publishedAt": "2026-12-22T01:14:06.000Z",
             "likes": null,
-            "replies": 309,
+            "replies": 311,
             "views": null,
             "tags": [
               "分享",
@@ -85,25 +85,6 @@
             ]
           },
           {
-            "id": "csdn_172847853",
-            "title": "Codex 记忆机制：记忆生成、更新与快捷命令",
-            "sourceId": "csdn",
-            "sourceName": "CSDN",
-            "author": "Brookty",
-            "summary": "",
-            "originalUrl": "https://blog.csdn.net/2401_86112610/article/details/172847853",
-            "publishedAt": "2026-12-22T15:00:00.000Z",
-            "likes": 18,
-            "replies": 31,
-            "views": 305,
-            "tags": [
-              "Codex",
-              "AI 编程实战",
-              "更新",
-              "blog"
-            ]
-          },
-          {
             "id": "v2ex_1266774",
             "title": "[XLLM 福利] 新人免费领 ￥6，国模自部署无限制无道德无审查模型!",
             "sourceId": "v2ex",
@@ -113,7 +94,7 @@
             "originalUrl": "https://www.v2ex.com/t/1266774",
             "publishedAt": "2026-12-22T13:39:17.000Z",
             "likes": null,
-            "replies": 24,
+            "replies": 28,
             "views": null,
             "tags": [
               "DeepSeek",
@@ -122,6 +103,25 @@
               "体验",
               "免费",
               "额度"
+            ]
+          },
+          {
+            "id": "csdn_172847853",
+            "title": "Codex 记忆机制：记忆生成、更新与快捷命令",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "Brookty",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/2401_86112610/article/details/172847853",
+            "publishedAt": "2026-12-22T15:00:00.000Z",
+            "likes": 20,
+            "replies": 31,
+            "views": 340,
+            "tags": [
+              "Codex",
+              "AI 编程实战",
+              "更新",
+              "blog"
             ]
           }
         ],
@@ -200,7 +200,7 @@
             "publishedAt": "2026-12-22T04:31:42.000Z",
             "likes": 0,
             "replies": 1,
-            "views": 38,
+            "views": 49,
             "tags": [
               "Claude Code",
               "Cursor",
@@ -295,24 +295,6 @@
             ]
           },
           {
-            "id": "v2ex_1266158",
-            "title": "v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "programMrxu",
-            "summary": "1. plus 只有一个小时的体验时间每周。 2. 即使充了 pro 也只有 25 的体验时间每周。 对于实际使用感觉没多大帮助。 以上只是我个人感觉。！！！",
-            "originalUrl": "https://www.v2ex.com/t/1266158",
-            "publishedAt": "2026-12-21T01:14:12.000Z",
-            "likes": null,
-            "replies": 97,
-            "views": null,
-            "tags": [
-              "GPT",
-              "体验",
-              "OpenAI"
-            ]
-          },
-          {
             "id": "oschina_3e051354e25436",
             "title": "Termexo 0.27.0 发布，远程编程助手可按需借用桌面端网络",
             "sourceId": "oschina",
@@ -331,6 +313,24 @@
               "AI 编程实战",
               "开源项目",
               "更新"
+            ]
+          },
+          {
+            "id": "v2ex_1266158",
+            "title": "v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "programMrxu",
+            "summary": "1. plus 只有一个小时的体验时间每周。 2. 即使充了 pro 也只有 25 的体验时间每周。 对于实际使用感觉没多大帮助。 以上只是我个人感觉。！！！",
+            "originalUrl": "https://www.v2ex.com/t/1266158",
+            "publishedAt": "2026-12-21T01:14:12.000Z",
+            "likes": null,
+            "replies": 97,
+            "views": null,
+            "tags": [
+              "GPT",
+              "体验",
+              "OpenAI"
             ]
           }
         ],
@@ -409,7 +409,7 @@
             "publishedAt": "2026-12-22T04:31:42.000Z",
             "likes": 0,
             "replies": 1,
-            "views": 38,
+            "views": 49,
             "tags": [
               "Claude Code",
               "Cursor",
@@ -443,23 +443,13 @@
         ],
         "openSourceProjects": [
           {
-            "id": "github_vercel_ai",
-            "name": "vercel/ai",
-            "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
-            "url": "https://github.com/vercel/ai",
-            "language": "TypeScript",
-            "stars": 28690,
-            "latestVersion": "@ai-sdk/workflow-harness@1.0.224",
-            "category": "AI 编程框架"
-          },
-          {
             "id": "github_openclaw_openclaw",
             "name": "openclaw/openclaw",
             "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
             "url": "https://github.com/openclaw/openclaw",
             "language": "TypeScript",
-            "stars": 396615,
-            "latestVersion": "v2026.12.17",
+            "stars": 396624,
+            "latestVersion": "v2026.12.18",
             "category": "AI Agent"
           },
           {
@@ -468,19 +458,9 @@
             "description": "The open source coding agent.",
             "url": "https://github.com/anomalyco/opencode",
             "language": "Rust",
-            "stars": 235302,
+            "stars": 235356,
             "latestVersion": "v2.6.7",
             "category": "AI 编程工具"
-          },
-          {
-            "id": "github_langgenius_dify",
-            "name": "langgenius/dify",
-            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
-            "url": "https://github.com/langgenius/dify",
-            "language": "Python",
-            "stars": 163547,
-            "latestVersion": "1.21.0",
-            "category": "AI 自动化工具"
           },
           {
             "id": "github_openai_codex",
@@ -488,8 +468,28 @@
             "description": "Coding agent that runs in your terminal",
             "url": "https://github.com/openai/codex",
             "language": "Rust",
-            "stars": 139649,
+            "stars": 139664,
             "latestVersion": "rust-v0.179.0",
+            "category": "AI 编程工具"
+          },
+          {
+            "id": "github_vercel_ai",
+            "name": "vercel/ai",
+            "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
+            "url": "https://github.com/vercel/ai",
+            "language": "TypeScript",
+            "stars": 28694,
+            "latestVersion": "@ai-sdk/workflow-harness@1.0.224",
+            "category": "AI 编程框架"
+          },
+          {
+            "id": "github_google-gemini_gemini-cli",
+            "name": "google-gemini/gemini-cli",
+            "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+            "url": "https://github.com/google-gemini/gemini-cli",
+            "language": "TypeScript",
+            "stars": 110195,
+            "latestVersion": "v0.74.1",
             "category": "AI 编程工具"
           }
         ],
@@ -568,7 +568,7 @@
             "publishedAt": "2026-12-22T04:31:42.000Z",
             "likes": 0,
             "replies": 1,
-            "views": 38,
+            "views": 49,
             "tags": [
               "Claude Code",
               "Cursor",

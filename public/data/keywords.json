@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-22T16:42:25.073Z",
+  "updatedAt": "2026-12-22T22:59:59.869Z",
   "trending": [
     {
-      "keyword": "Claude",
-      "count": 104
+      "keyword": "AI Agent",
+      "count": 106
     },
     {
       "keyword": "GPT",
-      "count": 104
+      "count": 105
+    },
+    {
+      "keyword": "Claude",
+      "count": 105
     },
     {
       "keyword": "AI 编程实战",
-      "count": 103
-    },
-    {
-      "keyword": "AI Agent",
       "count": 103
     },
     {
@@ -27,7 +27,7 @@
     },
     {
       "keyword": "分享",
-      "count": 56
+      "count": 58
     },
     {
       "keyword": "Gemini",
@@ -47,7 +47,7 @@
     },
     {
       "keyword": "人工智能",
-      "count": 35
+      "count": 36
     },
     {
       "keyword": "后端开发",
@@ -58,12 +58,12 @@
       "count": 34
     },
     {
-      "keyword": "网站开发",
+      "keyword": "分享创造",
       "count": 31
     },
     {
-      "keyword": "分享创造",
-      "count": 30
+      "keyword": "网站开发",
+      "count": 31
     },
     {
       "keyword": "更新",
@@ -82,12 +82,12 @@
       "count": 26
     },
     {
-      "keyword": "OpenAI",
+      "keyword": "blog",
       "count": 25
     },
     {
-      "keyword": "blog",
-      "count": 24
+      "keyword": "OpenAI",
+      "count": 25
     },
     {
       "keyword": "推广",
