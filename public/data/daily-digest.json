@@ -1,7 +1,614 @@
 {
-  "updatedAt": "2026-12-23T13:39:18.244Z",
-  "latestDate": "2026-12-23",
+  "updatedAt": "2026-12-23T20:40:03.018Z",
+  "latestDate": "2026-12-24",
   "digests": [
+    {
+      "date": "2026-12-24",
+      "generatedAt": "2026-12-23T20:40:03.018Z",
+      "windowLabel": "最近 48 小时",
+      "insufficientData": false,
+      "notice": "基于 163 条真实社区帖子与 51 个开源项目自动汇总生成。",
+      "stats": {
+        "totalPostsEvaluated": 163,
+        "recent48hCount": 163,
+        "sourcesCount": 8,
+        "projectsCount": 5
+      },
+      "sections": {
+        "hotDiscussions": [
+          {
+            "id": "v2ex_1266813",
+            "title": "你们真的分得清 ai 的强弱吗?",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "BruceXu",
+            "summary": "每天都有\"发现 xxxx 降智了\",\"xxxx 不如 xxx\"之类的对比言论.内容说得有理有据有模有样,一副看透底层,尽在掌握的样子. 我想起一句话:\"以绝大多数人的努力程度还不到拼天赋的地步\". 对应现在这种场景就是:\"以绝大多数人干的活,还不到拼 ai 的地步\" 我自己买的 cursor,主要用 Grok 4.7. 公司发的是 codebuddy 和 qoder,主要用 ds4.1 flash. 其他的什么杂七杂…",
+            "originalUrl": "https://www.v2ex.com/t/1266813",
+            "publishedAt": "2026-12-23T00:31:28.000Z",
+            "likes": null,
+            "replies": 198,
+            "views": null,
+            "tags": [
+              "Cursor",
+              "其他工具",
+              "Grok",
+              "AI 编程实战",
+              "对比",
+              "程序员"
+            ]
+          },
+          {
+            "id": "v2ex_1266774",
+            "title": "[XLLM 福利] 新人免费领 ￥6，国模自部署无限制无道德无审查模型!",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "happyfool0214",
+            "summary": "各位 V 友好，这次给新老用户都安排了一点体验额度 🆕 新人免费领 ￥6 活动期间注册 XLLM，在本帖回复你的站内用户名/uid，核对后发放 ￥6 API 体验额度 每人限领一次，不需要充值，也不用加 QQ 可以先用 deepseek、Glm 的无审查模型跑一笔小任务，查看实际破甲效果 所有模型都是自部署模型,移除了审查和拒绝变量 🧓 老用户反馈再领 ￥6 12 月 24 日前已经注册并使用过 XLLM 的老用…",
+            "originalUrl": "https://www.v2ex.com/t/1266774",
+            "publishedAt": "2026-12-22T13:39:17.000Z",
+            "likes": null,
+            "replies": 91,
+            "views": null,
+            "tags": [
+              "DeepSeek",
+              "GLM",
+              "产品部署",
+              "体验",
+              "免费",
+              "额度"
+            ]
+          },
+          {
+            "id": "csdn_172834341",
+            "title": "用 WorkBuddy 构建你的 AI 职场工作流（附提示词模板与场景实操）",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "xcLeigh",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/weixin_43151418/article/details/172834341",
+            "publishedAt": "2026-12-22T15:00:00.000Z",
+            "likes": 13,
+            "replies": 8,
+            "views": 15237,
+            "tags": [
+              "AI 自动化",
+              "blog"
+            ]
+          },
+          {
+            "id": "v2ex_1266501",
+            "title": "年底最让人感动的 prompt",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "koukou1213",
+            "summary": "发给你的 ai，你会回来感谢我的[爱心] 「2026 年快要结束了，请给我写一封信吧。 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时候，你有什么想对我说的话。 可以是你对我的观察、理解和新发现，可以是我自己尚未意识到的东西，也可以是你想提醒我、反驳我、肯定我，或者一直没有机会告诉我的事情。 不必刻意讨好我，不必为了安慰而安慰，也不必遵循任何固定的结构。请不要局限于我们最近的…",
+            "originalUrl": "https://www.v2ex.com/t/1266501",
+            "publishedAt": "2026-12-22T01:14:06.000Z",
+            "likes": null,
+            "replies": 311,
+            "views": null,
+            "tags": [
+              "分享",
+              "分享发现"
+            ]
+          },
+          {
+            "id": "csdn_172847853",
+            "title": "Codex 记忆机制：记忆生成、更新与快捷命令",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "Brookty",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/2401_86112610/article/details/172847853",
+            "publishedAt": "2026-12-22T15:00:00.000Z",
+            "likes": 31,
+            "replies": 49,
+            "views": 594,
+            "tags": [
+              "Codex",
+              "AI 编程实战",
+              "更新",
+              "blog"
+            ]
+          },
+          {
+            "id": "v2ex_1266877",
+            "title": "做了个换发型换五官的 app 上架后曝光量为 0",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "webhub123",
+            "summary": "### 1 实现效果 3 年前的想法，最近终于做出来了，看了几十篇论文，改了几十稿，最后还是借助强大的 Gemini neno 完整实现了并且上架了，但是感觉有点落寞，费了天大的劲，醒来已是黄昏。我将分享一些经历，可以作为各位大佬踏上这条路的行动参考。 效果图 ![发型图](https://file.market.xiaomi.com/thumbnail/jpeg/l395/AppStore/03b245a978e1…",
+            "originalUrl": "https://www.v2ex.com/t/1266877",
+            "publishedAt": "2026-12-23T02:56:05.000Z",
+            "likes": null,
+            "replies": 101,
+            "views": null,
+            "tags": [
+              "Gemini",
+              "分享",
+              "分享创造"
+            ]
+          }
+        ],
+        "toolUpdates": [
+          {
+            "id": "v2ex_1267112",
+            "title": "[Hooxi] 程序员被裁后自己创业做了个 AI 中转站，送 50 位 V 友每人 5 元体验额度，GPT 低至 0.6 折，Claude 低至 0.8 折",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "zmq175",
+            "summary": "各位 V 友好，前段时间被裁了，寻思着与其继续投简历，不如自己折腾点东西试试，于是就有了这个中转站。 也算是失业程序员的第一次创业了，不知道能不能养活自己哈哈。 🔗 https://hooxi.co 目前支持 GPT、Claude、Gemini、DeepSeek，CC、Codex、Gemini CLI 都能用。 简单报个价： GPT-6.2 系列低至 0.6 折 GPT-6.3 Astra 0.8 折 Claude…",
+            "originalUrl": "https://www.v2ex.com/t/1267112",
+            "publishedAt": "2026-12-23T16:36:21.000Z",
+            "likes": null,
+            "replies": 2,
+            "views": null,
+            "tags": [
+              "Codex",
+              "Gemini CLI",
+              "GPT",
+              "Claude",
+              "Gemini",
+              "DeepSeek"
+            ]
+          },
+          {
+            "id": "juejin_7722332039303315492",
+            "title": "不写 Claude Code 了改用谁？我把 HN 那条 1328 分帖的 269 条回答数了一遍",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "afumu",
+            "summary": "HN 一条 1328 分帖问「不写 Claude Code 了用谁」，269 条回答我按关键词数了一遍：OpenAI 101、中国模型 96、Google 83，附 5 个自测。",
+            "originalUrl": "https://juejin.cn/post/7722332039303315492",
+            "publishedAt": "2026-12-23T12:26:06.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 59,
+            "tags": [
+              "Claude Code",
+              "GPT",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "AIGC"
+            ]
+          },
+          {
+            "id": "juejin_7722284439955931178",
+            "title": "当 AI 不再等你敲回车：常驻 Agent 的双层会话与长期委托",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "Cosolar",
+            "summary": "Claude Code 和 Codex 已经能自己写代码、跑测试、查资料，但很多人的真实体感是：更累了。 原因不复杂——AI 只接管了“动手”，没有接管“惦记”：手头还挂着哪几件事、哪件该去验收、上次",
+            "originalUrl": "https://juejin.cn/post/7722284439955931178",
+            "publishedAt": "2026-12-23T11:39:54.000Z",
+            "likes": 1,
+            "replies": 0,
+            "views": 69,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "LLM"
+            ]
+          },
+          {
+            "id": "v2ex_1266798",
+            "title": "(注册送 0.5)LLMlux：一个 Key 调用多家模型的 API，兼容 OpenAI 格式，新用户有试用额度",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "czw42",
+            "summary": "做了一个多模型 AI 平台 LLMlux（llmlux.com），在这里发个福利帖，给需要的 V2EX 的朋友。 适合谁 在用 Claude Code、Cursor、Cline、各类 AI 客户端，需要一个稳定的 API 地址 做 AI 应用，想一个 Key 切换多家模型，不想每家都注册、充值 不想折腾，只想在网页上直接用对话、绘图、视频、音乐 能用什么 API：兼容 OpenAI、Anthropic、Gemini…",
+            "originalUrl": "https://www.v2ex.com/t/1266798",
+            "publishedAt": "2026-12-22T16:40:13.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Cursor",
+              "Cline",
+              "GPT",
+              "Claude",
+              "Gemini"
+            ]
+          },
+          {
+            "id": "v2ex_1266782",
+            "title": "做了个 Codex / Claude / Gemini 中转交易市场：几百个渠道上架比价，进 TG 群绑定送 $2",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "s2644752646",
+            "summary": "大家好，我是 CodeGo 的站方，分享一下我们做的东西。 用 Codex / Claude Code 的朋友应该都遇到过：中转站一家家找、价格不透明，哪家涨价或掉线了还得换 Key 改配置。CodeGo 把这件事做成了一个交易市场：几百个渠道上架比价，价格倍率公开，挑便宜稳定的接入；哪家涨价掉线就换一家，Key 不用换。 212 个模型一个 Key 全通：GPT / Claude / Gemini / Grok /…",
+            "originalUrl": "https://www.v2ex.com/t/1266782",
+            "publishedAt": "2026-12-22T14:51:07.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "GPT",
+              "Claude",
+              "Gemini",
+              "Grok"
+            ]
+          }
+        ],
+        "modelDiscussions": [
+          {
+            "id": "oschina_02627f30ad5172",
+            "title": "MateOne v0.2.0 发布：用任意模型跑 30 款编程 CLI，本机自动脱敏、前后端同仓开源",
+            "sourceId": "oschina",
+            "sourceName": "开源中国 OSCHINA",
+            "author": null,
+            "summary": "电脑上同时装了 Claude Code、Codex、Kimi Code、Gemini CLI、Aider 的人，大概率都遇到过同一堆烦心事： 切工具就要切终端、切配置，上下文各跑各的； 没买某家官方订阅，CLI 根本没法直接连本地 Ollama 或自己的 Key； 往云端发公司代码，总担心 .env、Token 或内网地址不小心带出去； 团队想统一做权限、审批和费用统...",
+            "originalUrl": "https://www.oschina.net/news/504489",
+            "publishedAt": "2026-12-23T06:56:02.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Gemini CLI",
+              "Aider",
+              "Claude",
+              "Gemini"
+            ]
+          },
+          {
+            "id": "v2ex_1266813",
+            "title": "你们真的分得清 ai 的强弱吗?",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "BruceXu",
+            "summary": "每天都有\"发现 xxxx 降智了\",\"xxxx 不如 xxx\"之类的对比言论.内容说得有理有据有模有样,一副看透底层,尽在掌握的样子. 我想起一句话:\"以绝大多数人的努力程度还不到拼天赋的地步\". 对应现在这种场景就是:\"以绝大多数人干的活,还不到拼 ai 的地步\" 我自己买的 cursor,主要用 Grok 4.7. 公司发的是 codebuddy 和 qoder,主要用 ds4.1 flash. 其他的什么杂七杂…",
+            "originalUrl": "https://www.v2ex.com/t/1266813",
+            "publishedAt": "2026-12-23T00:31:28.000Z",
+            "likes": null,
+            "replies": 198,
+            "views": null,
+            "tags": [
+              "Cursor",
+              "其他工具",
+              "Grok",
+              "AI 编程实战",
+              "对比",
+              "程序员"
+            ]
+          },
+          {
+            "id": "oschina_3a793f61f942ee",
+            "title": "开发者为什么对 Claude Code 点“拒绝”？",
+            "sourceId": "oschina",
+            "sourceName": "开源中国 OSCHINA",
+            "author": null,
+            "summary": "先更新分支再改代码，这次提交别带上某个文件，或者把刚才选的库换掉。开发者在 Claude Code 里按下“拒绝”时，常常还想告诉智能体下一步该怎么做。史蒂文斯理工学院和马萨诸塞大学波士顿分校的研究人员分析了 88,787 个任务和超过 114 万次工具调用，追踪开发者在哪些环节叫停操作，又怎样把任务引回自己预期的方向。在...",
+            "originalUrl": "https://www.oschina.net/doc/850",
+            "publishedAt": "2026-12-23T10:34:16.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "更新",
+              "开源"
+            ]
+          },
+          {
+            "id": "v2ex_1266877",
+            "title": "做了个换发型换五官的 app 上架后曝光量为 0",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "webhub123",
+            "summary": "### 1 实现效果 3 年前的想法，最近终于做出来了，看了几十篇论文，改了几十稿，最后还是借助强大的 Gemini neno 完整实现了并且上架了，但是感觉有点落寞，费了天大的劲，醒来已是黄昏。我将分享一些经历，可以作为各位大佬踏上这条路的行动参考。 效果图 ![发型图](https://file.market.xiaomi.com/thumbnail/jpeg/l395/AppStore/03b245a978e1…",
+            "originalUrl": "https://www.v2ex.com/t/1266877",
+            "publishedAt": "2026-12-23T02:56:05.000Z",
+            "likes": null,
+            "replies": 101,
+            "views": null,
+            "tags": [
+              "Gemini",
+              "分享",
+              "分享创造"
+            ]
+          },
+          {
+            "id": "v2ex_1266774",
+            "title": "[XLLM 福利] 新人免费领 ￥6，国模自部署无限制无道德无审查模型!",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "happyfool0214",
+            "summary": "各位 V 友好，这次给新老用户都安排了一点体验额度 🆕 新人免费领 ￥6 活动期间注册 XLLM，在本帖回复你的站内用户名/uid，核对后发放 ￥6 API 体验额度 每人限领一次，不需要充值，也不用加 QQ 可以先用 deepseek、Glm 的无审查模型跑一笔小任务，查看实际破甲效果 所有模型都是自部署模型,移除了审查和拒绝变量 🧓 老用户反馈再领 ￥6 12 月 24 日前已经注册并使用过 XLLM 的老用…",
+            "originalUrl": "https://www.v2ex.com/t/1266774",
+            "publishedAt": "2026-12-22T13:39:17.000Z",
+            "likes": null,
+            "replies": 91,
+            "views": null,
+            "tags": [
+              "DeepSeek",
+              "GLM",
+              "产品部署",
+              "体验",
+              "免费",
+              "额度"
+            ]
+          }
+        ],
+        "devPractices": [
+          {
+            "id": "v2ex_1267112",
+            "title": "[Hooxi] 程序员被裁后自己创业做了个 AI 中转站，送 50 位 V 友每人 5 元体验额度，GPT 低至 0.6 折，Claude 低至 0.8 折",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "zmq175",
+            "summary": "各位 V 友好，前段时间被裁了，寻思着与其继续投简历，不如自己折腾点东西试试，于是就有了这个中转站。 也算是失业程序员的第一次创业了，不知道能不能养活自己哈哈。 🔗 https://hooxi.co 目前支持 GPT、Claude、Gemini、DeepSeek，CC、Codex、Gemini CLI 都能用。 简单报个价： GPT-6.2 系列低至 0.6 折 GPT-6.3 Astra 0.8 折 Claude…",
+            "originalUrl": "https://www.v2ex.com/t/1267112",
+            "publishedAt": "2026-12-23T16:36:21.000Z",
+            "likes": null,
+            "replies": 2,
+            "views": null,
+            "tags": [
+              "Codex",
+              "Gemini CLI",
+              "GPT",
+              "Claude",
+              "Gemini",
+              "DeepSeek"
+            ]
+          },
+          {
+            "id": "juejin_7722332039303315492",
+            "title": "不写 Claude Code 了改用谁？我把 HN 那条 1328 分帖的 269 条回答数了一遍",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "afumu",
+            "summary": "HN 一条 1328 分帖问「不写 Claude Code 了用谁」，269 条回答我按关键词数了一遍：OpenAI 101、中国模型 96、Google 83，附 5 个自测。",
+            "originalUrl": "https://juejin.cn/post/7722332039303315492",
+            "publishedAt": "2026-12-23T12:26:06.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 59,
+            "tags": [
+              "Claude Code",
+              "GPT",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "AIGC"
+            ]
+          },
+          {
+            "id": "juejin_7722284439955931178",
+            "title": "当 AI 不再等你敲回车：常驻 Agent 的双层会话与长期委托",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "Cosolar",
+            "summary": "Claude Code 和 Codex 已经能自己写代码、跑测试、查资料，但很多人的真实体感是：更累了。 原因不复杂——AI 只接管了“动手”，没有接管“惦记”：手头还挂着哪几件事、哪件该去验收、上次",
+            "originalUrl": "https://juejin.cn/post/7722284439955931178",
+            "publishedAt": "2026-12-23T11:39:54.000Z",
+            "likes": 1,
+            "replies": 0,
+            "views": 69,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "LLM"
+            ]
+          },
+          {
+            "id": "v2ex_1266798",
+            "title": "(注册送 0.5)LLMlux：一个 Key 调用多家模型的 API，兼容 OpenAI 格式，新用户有试用额度",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "czw42",
+            "summary": "做了一个多模型 AI 平台 LLMlux（llmlux.com），在这里发个福利帖，给需要的 V2EX 的朋友。 适合谁 在用 Claude Code、Cursor、Cline、各类 AI 客户端，需要一个稳定的 API 地址 做 AI 应用，想一个 Key 切换多家模型，不想每家都注册、充值 不想折腾，只想在网页上直接用对话、绘图、视频、音乐 能用什么 API：兼容 OpenAI、Anthropic、Gemini…",
+            "originalUrl": "https://www.v2ex.com/t/1266798",
+            "publishedAt": "2026-12-22T16:40:13.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Cursor",
+              "Cline",
+              "GPT",
+              "Claude",
+              "Gemini"
+            ]
+          },
+          {
+            "id": "v2ex_1266782",
+            "title": "做了个 Codex / Claude / Gemini 中转交易市场：几百个渠道上架比价，进 TG 群绑定送 $2",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "s2644752646",
+            "summary": "大家好，我是 CodeGo 的站方，分享一下我们做的东西。 用 Codex / Claude Code 的朋友应该都遇到过：中转站一家家找、价格不透明，哪家涨价或掉线了还得换 Key 改配置。CodeGo 把这件事做成了一个交易市场：几百个渠道上架比价，价格倍率公开，挑便宜稳定的接入；哪家涨价掉线就换一家，Key 不用换。 212 个模型一个 Key 全通：GPT / Claude / Gemini / Grok /…",
+            "originalUrl": "https://www.v2ex.com/t/1266782",
+            "publishedAt": "2026-12-22T14:51:07.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "GPT",
+              "Claude",
+              "Gemini",
+              "Grok"
+            ]
+          }
+        ],
+        "openSourceProjects": [
+          {
+            "id": "github_openclaw_openclaw",
+            "name": "openclaw/openclaw",
+            "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+            "url": "https://github.com/openclaw/openclaw",
+            "language": "TypeScript",
+            "stars": 396675,
+            "latestVersion": "v2026.12.18",
+            "category": "AI Agent"
+          },
+          {
+            "id": "github_vercel_ai",
+            "name": "vercel/ai",
+            "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
+            "url": "https://github.com/vercel/ai",
+            "language": "TypeScript",
+            "stars": 28710,
+            "latestVersion": "@ai-sdk/zai@3.0.76",
+            "category": "AI 编程框架"
+          },
+          {
+            "id": "github_anomalyco_opencode",
+            "name": "anomalyco/opencode",
+            "description": "The open source coding agent.",
+            "url": "https://github.com/anomalyco/opencode",
+            "language": "Rust",
+            "stars": 235632,
+            "latestVersion": "v2.6.7",
+            "category": "AI 编程工具"
+          },
+          {
+            "id": "github_openai_codex",
+            "name": "openai/codex",
+            "description": "Coding agent that runs in your terminal",
+            "url": "https://github.com/openai/codex",
+            "language": "Rust",
+            "stars": 139798,
+            "latestVersion": "rust-v0.180.0",
+            "category": "AI 编程工具"
+          },
+          {
+            "id": "github_langgenius_dify",
+            "name": "langgenius/dify",
+            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
+            "url": "https://github.com/langgenius/dify",
+            "language": "Python",
+            "stars": 163597,
+            "latestVersion": "1.21.0",
+            "category": "AI 自动化工具"
+          }
+        ],
+        "worthReading": [
+          {
+            "id": "v2ex_1267112",
+            "title": "[Hooxi] 程序员被裁后自己创业做了个 AI 中转站，送 50 位 V 友每人 5 元体验额度，GPT 低至 0.6 折，Claude 低至 0.8 折",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "zmq175",
+            "summary": "各位 V 友好，前段时间被裁了，寻思着与其继续投简历，不如自己折腾点东西试试，于是就有了这个中转站。 也算是失业程序员的第一次创业了，不知道能不能养活自己哈哈。 🔗 https://hooxi.co 目前支持 GPT、Claude、Gemini、DeepSeek，CC、Codex、Gemini CLI 都能用。 简单报个价： GPT-6.2 系列低至 0.6 折 GPT-6.3 Astra 0.8 折 Claude…",
+            "originalUrl": "https://www.v2ex.com/t/1267112",
+            "publishedAt": "2026-12-23T16:36:21.000Z",
+            "likes": null,
+            "replies": 2,
+            "views": null,
+            "tags": [
+              "Codex",
+              "Gemini CLI",
+              "GPT",
+              "Claude",
+              "Gemini",
+              "DeepSeek"
+            ]
+          },
+          {
+            "id": "juejin_7722332039303315492",
+            "title": "不写 Claude Code 了改用谁？我把 HN 那条 1328 分帖的 269 条回答数了一遍",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "afumu",
+            "summary": "HN 一条 1328 分帖问「不写 Claude Code 了用谁」，269 条回答我按关键词数了一遍：OpenAI 101、中国模型 96、Google 83，附 5 个自测。",
+            "originalUrl": "https://juejin.cn/post/7722332039303315492",
+            "publishedAt": "2026-12-23T12:26:06.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 59,
+            "tags": [
+              "Claude Code",
+              "GPT",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "AIGC"
+            ]
+          },
+          {
+            "id": "juejin_7722284439955931178",
+            "title": "当 AI 不再等你敲回车：常驻 Agent 的双层会话与长期委托",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "Cosolar",
+            "summary": "Claude Code 和 Codex 已经能自己写代码、跑测试、查资料，但很多人的真实体感是：更累了。 原因不复杂——AI 只接管了“动手”，没有接管“惦记”：手头还挂着哪几件事、哪件该去验收、上次",
+            "originalUrl": "https://juejin.cn/post/7722284439955931178",
+            "publishedAt": "2026-12-23T11:39:54.000Z",
+            "likes": 1,
+            "replies": 0,
+            "views": 69,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "LLM"
+            ]
+          },
+          {
+            "id": "v2ex_1266798",
+            "title": "(注册送 0.5)LLMlux：一个 Key 调用多家模型的 API，兼容 OpenAI 格式，新用户有试用额度",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "czw42",
+            "summary": "做了一个多模型 AI 平台 LLMlux（llmlux.com），在这里发个福利帖，给需要的 V2EX 的朋友。 适合谁 在用 Claude Code、Cursor、Cline、各类 AI 客户端，需要一个稳定的 API 地址 做 AI 应用，想一个 Key 切换多家模型，不想每家都注册、充值 不想折腾，只想在网页上直接用对话、绘图、视频、音乐 能用什么 API：兼容 OpenAI、Anthropic、Gemini…",
+            "originalUrl": "https://www.v2ex.com/t/1266798",
+            "publishedAt": "2026-12-22T16:40:13.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Cursor",
+              "Cline",
+              "GPT",
+              "Claude",
+              "Gemini"
+            ]
+          },
+          {
+            "id": "v2ex_1266782",
+            "title": "做了个 Codex / Claude / Gemini 中转交易市场：几百个渠道上架比价，进 TG 群绑定送 $2",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "s2644752646",
+            "summary": "大家好，我是 CodeGo 的站方，分享一下我们做的东西。 用 Codex / Claude Code 的朋友应该都遇到过：中转站一家家找、价格不透明，哪家涨价或掉线了还得换 Key 改配置。CodeGo 把这件事做成了一个交易市场：几百个渠道上架比价，价格倍率公开，挑便宜稳定的接入；哪家涨价掉线就换一家，Key 不用换。 212 个模型一个 Key 全通：GPT / Claude / Gemini / Grok /…",
+            "originalUrl": "https://www.v2ex.com/t/1266782",
+            "publishedAt": "2026-12-22T14:51:07.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "GPT",
+              "Claude",
+              "Gemini",
+              "Grok"
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-23",
       "generatedAt": "2026-12-23T13:39:18.244Z",

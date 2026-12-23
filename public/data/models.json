@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:39:17.657Z",
+  "updatedAt": "2026-12-23T20:40:02.720Z",
   "models": [
     {
       "id": "gpt",
@@ -17,7 +17,7 @@
         "o4-mini",
         "gpt"
       ],
-      "postCount": 120
+      "postCount": 124
     },
     {
       "id": "claude",
@@ -29,7 +29,7 @@
         "opus",
         "anthropic"
       ],
-      "postCount": 119
+      "postCount": 123
     },
     {
       "id": "gemini",
@@ -41,7 +41,7 @@
         "gemini 3",
         "google ai studio"
       ],
-      "postCount": 59
+      "postCount": 60
     },
     {
       "id": "deepseek",
@@ -53,7 +53,7 @@
         "deepseek-r1",
         "deepseek-v3"
       ],
-      "postCount": 25
+      "postCount": 26
     },
     {
       "id": "qwen",
@@ -148,7 +148,7 @@
         "codestral",
         "devstral"
       ],
-      "postCount": 2
+      "postCount": 3
     },
     {
       "id": "other-models",

@@ -1,41 +1,41 @@
 {
-  "updatedAt": "2026-12-23T13:39:18.244Z",
+  "updatedAt": "2026-12-23T20:40:03.019Z",
   "trending": [
     {
       "keyword": "AI Agent",
-      "count": 126
+      "count": 129
     },
     {
       "keyword": "GPT",
-      "count": 120
+      "count": 124
     },
     {
       "keyword": "Claude",
-      "count": 119
+      "count": 123
     },
     {
       "keyword": "AI 编程实战",
-      "count": 119
+      "count": 122
     },
     {
       "keyword": "开源项目",
-      "count": 84
+      "count": 85
     },
     {
       "keyword": "分享",
-      "count": 65
+      "count": 69
     },
     {
       "keyword": "Codex",
-      "count": 65
+      "count": 68
     },
     {
       "keyword": "Gemini",
-      "count": 59
+      "count": 60
     },
     {
       "keyword": "沸点",
-      "count": 53
+      "count": 55
     },
     {
       "keyword": "人工智能",
@@ -47,31 +47,35 @@
     },
     {
       "keyword": "Claude Code",
-      "count": 42
+      "count": 43
     },
     {
       "keyword": "开源",
-      "count": 42
+      "count": 43
     },
     {
       "keyword": "后端开发",
-      "count": 39
+      "count": 40
     },
     {
       "keyword": "分享创造",
-      "count": 36
+      "count": 38
     },
     {
       "keyword": "网站开发",
       "count": 34
     },
     {
-      "keyword": "订阅",
-      "count": 30
+      "keyword": "更新",
+      "count": 31
     },
     {
-      "keyword": "更新",
-      "count": 30
+      "keyword": "订阅",
+      "count": 31
+    },
+    {
+      "keyword": "blog",
+      "count": 28
     },
     {
       "keyword": "大模型生态圈",
@@ -82,20 +86,16 @@
       "count": 28
     },
     {
-      "keyword": "blog",
-      "count": 27
-    },
-    {
       "keyword": "Agent",
       "count": 27
     },
     {
-      "keyword": "综合新闻",
-      "count": 25
+      "keyword": "DeepSeek",
+      "count": 26
     },
     {
-      "keyword": "推广",
-      "count": 25
+      "keyword": "OpenAI",
+      "count": 26
     }
   ],
   "suggestedKeywords": [
