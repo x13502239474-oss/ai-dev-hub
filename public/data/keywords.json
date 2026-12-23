@@ -1,101 +1,101 @@
 {
-  "updatedAt": "2026-12-23T05:53:41.006Z",
+  "updatedAt": "2026-12-23T13:39:18.244Z",
   "trending": [
     {
-      "keyword": "GPT",
-      "count": 114
+      "keyword": "AI Agent",
+      "count": 126
     },
     {
-      "keyword": "AI Agent",
-      "count": 113
+      "keyword": "GPT",
+      "count": 120
     },
     {
       "keyword": "Claude",
-      "count": 112
+      "count": 119
     },
     {
       "keyword": "AI 编程实战",
-      "count": 109
+      "count": 119
     },
     {
       "keyword": "开源项目",
-      "count": 81
+      "count": 84
     },
     {
       "keyword": "分享",
-      "count": 64
+      "count": 65
     },
     {
       "keyword": "Codex",
-      "count": 60
+      "count": 65
     },
     {
       "keyword": "Gemini",
-      "count": 51
+      "count": 59
     },
     {
       "keyword": "沸点",
-      "count": 51
-    },
-    {
-      "keyword": "问题",
-      "count": 44
+      "count": 53
     },
     {
       "keyword": "人工智能",
-      "count": 40
+      "count": 47
+    },
+    {
+      "keyword": "问题",
+      "count": 45
     },
     {
       "keyword": "Claude Code",
-      "count": 38
+      "count": 42
     },
     {
       "keyword": "开源",
-      "count": 38
+      "count": 42
     },
     {
       "keyword": "后端开发",
-      "count": 36
+      "count": 39
     },
     {
       "keyword": "分享创造",
-      "count": 35
+      "count": 36
     },
     {
       "keyword": "网站开发",
-      "count": 32
+      "count": 34
+    },
+    {
+      "keyword": "订阅",
+      "count": 30
+    },
+    {
+      "keyword": "更新",
+      "count": 30
+    },
+    {
+      "keyword": "大模型生态圈",
+      "count": 28
     },
     {
       "keyword": "额度",
       "count": 28
     },
     {
-      "keyword": "更新",
-      "count": 28
-    },
-    {
-      "keyword": "订阅",
+      "keyword": "blog",
       "count": 27
     },
     {
-      "keyword": "blog",
-      "count": 26
+      "keyword": "Agent",
+      "count": 27
     },
     {
-      "keyword": "大模型生态圈",
-      "count": 26
-    },
-    {
-      "keyword": "OpenAI",
+      "keyword": "综合新闻",
       "count": 25
     },
     {
       "keyword": "推广",
-      "count": 24
-    },
-    {
-      "keyword": "DeepSeek",
-      "count": 24
+      "count": 25
     }
   ],
   "suggestedKeywords": [

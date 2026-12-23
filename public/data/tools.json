@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T05:53:40.979Z",
+  "updatedAt": "2026-12-23T13:39:17.657Z",
   "tools": [
     {
       "id": "antigravity",
@@ -12,7 +12,7 @@
         "google antigravity",
         "agy"
       ],
-      "postCount": 10
+      "postCount": 11
     },
     {
       "id": "claude-code",
@@ -25,7 +25,7 @@
         "claude-code",
         "claudecode"
       ],
-      "postCount": 38
+      "postCount": 42
     },
     {
       "id": "codex",
@@ -38,7 +38,7 @@
         "codex",
         "codex cli"
       ],
-      "postCount": 60
+      "postCount": 65
     },
     {
       "id": "cursor",
@@ -87,7 +87,7 @@
         "cline",
         "claude dev"
       ],
-      "postCount": 2
+      "postCount": 3
     },
     {
       "id": "roo-code",
@@ -114,7 +114,7 @@
         "trae ide",
         "trae cn"
       ],
-      "postCount": 0
+      "postCount": 1
     },
     {
       "id": "opencode",
@@ -126,7 +126,7 @@
         "opencode",
         "open code"
       ],
-      "postCount": 5
+      "postCount": 6
     },
     {
       "id": "gemini-cli",
@@ -138,7 +138,7 @@
         "gemini cli",
         "gemini-cli"
       ],
-      "postCount": 0
+      "postCount": 1
     },
     {
       "id": "aider",
@@ -149,7 +149,7 @@
       "aliases": [
         "aider"
       ],
-      "postCount": 0
+      "postCount": 1
     },
     {
       "id": "continue",
