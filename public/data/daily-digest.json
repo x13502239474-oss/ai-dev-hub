@@ -1,21 +1,42 @@
 {
-  "updatedAt": "2026-12-24T01:24:50.728Z",
+  "updatedAt": "2026-12-24T10:12:45.159Z",
   "latestDate": "2026-12-24",
   "digests": [
     {
       "date": "2026-12-24",
-      "generatedAt": "2026-12-24T01:24:50.728Z",
+      "generatedAt": "2026-12-24T10:12:45.158Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 172 条真实社区帖子与 51 个开源项目自动汇总生成。",
+      "notice": "基于 187 条真实社区帖子与 51 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 172,
-        "recent48hCount": 172,
-        "sourcesCount": 8,
+        "totalPostsEvaluated": 187,
+        "recent48hCount": 187,
+        "sourcesCount": 9,
         "projectsCount": 5
       },
       "sections": {
         "hotDiscussions": [
+          {
+            "id": "v2ex_1267144",
+            "title": "Gemini4 Neon 和 GPT6.3Astra 谁写代码更强一点？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "Strive123456",
+            "summary": "大佬们，之前一直用 Codex，给我的感觉是会降智偶尔还不说“人话”，后来换 Antigravity 了 Gemini4 Neon 模型，用了一段时间感觉很强，没降智，写需求基本一遍过。GPT6.3Astra 出来之后也没用过，想问问都用过的大佬们，Gemini4 Neon 和 GPT6.3Astra 谁写代码更强一点？",
+            "originalUrl": "https://www.v2ex.com/t/1267144",
+            "publishedAt": "2026-12-24T01:36:14.000Z",
+            "likes": null,
+            "replies": 70,
+            "views": null,
+            "tags": [
+              "Antigravity",
+              "Codex",
+              "GPT",
+              "Gemini",
+              "AI 编程实战",
+              "OpenAI"
+            ]
+          },
           {
             "id": "v2ex_1266813",
             "title": "你们真的分得清 ai 的强弱吗?",
@@ -59,6 +80,24 @@
             ]
           },
           {
+            "id": "v2ex_1267137",
+            "title": "6.3Astra 你们都用哪个推理档位？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "chillwind",
+            "summary": "之前一直用高，但感觉上次重置后额度降了不够用。昨天已经用了最后一张重置卡，额度一天就用掉 30%多。",
+            "originalUrl": "https://www.v2ex.com/t/1267137",
+            "publishedAt": "2026-12-24T01:19:53.000Z",
+            "likes": null,
+            "replies": 92,
+            "views": null,
+            "tags": [
+              "GPT",
+              "额度",
+              "OpenAI"
+            ]
+          },
+          {
             "id": "csdn_172834341",
             "title": "用 WorkBuddy 构建你的 AI 职场工作流（附提示词模板与场景实操）",
             "sourceId": "csdn",
@@ -76,64 +115,70 @@
             ]
           },
           {
-            "id": "v2ex_1266877",
-            "title": "做了个换发型换五官的 app 上架后曝光量为 0",
+            "id": "v2ex_1267316",
+            "title": "写代码第十年，我把自己的 AI 工作流折腾成了这样",
             "sourceId": "v2ex",
             "sourceName": "V2EX",
-            "author": "webhub123",
-            "summary": "### 1 实现效果 3 年前的想法，最近终于做出来了，看了几十篇论文，改了几十稿，最后还是借助强大的 Gemini neno 完整实现了并且上架了，但是感觉有点落寞，费了天大的劲，醒来已是黄昏。我将分享一些经历，可以作为各位大佬踏上这条路的行动参考。 效果图 ![发型图](https://file.market.xiaomi.com/thumbnail/jpeg/l395/AppStore/03b245a978e1…",
-            "originalUrl": "https://www.v2ex.com/t/1266877",
-            "publishedAt": "2026-12-23T02:56:05.000Z",
+            "author": "jiangchengtao",
+            "summary": "目前日常主力这套东西，凑齐大概花了一年时间，踩了不少坑，最后留下来真正在用的就四样： 记东西：Obsidian + GitHub 干活：Antigravity（Gemini） + Codex CLI 团队联调：Multica 其实年初刚开始重度用 AI 写代码的时候，我也跟大家一样：开个聊天框，把报错堆栈或者需求文档往里一粘贴，等它吐代码，复制进 IDE，跑不起来再把新报错贴回去。 写个小脚本或者查个语法，这样确实快…",
+            "originalUrl": "https://www.v2ex.com/t/1267316",
+            "publishedAt": "2026-12-24T08:15:08.000Z",
             "likes": null,
-            "replies": 103,
+            "replies": 19,
             "views": null,
             "tags": [
+              "Antigravity",
+              "Codex",
               "Gemini",
-              "分享",
-              "分享创造"
-            ]
-          },
-          {
-            "id": "csdn_170809407",
-            "title": "【AI智能体】Codex 基于SDD规范实现企业多模态知识库搭建实战操作详解",
-            "sourceId": "csdn",
-            "sourceName": "CSDN",
-            "author": "小码农叔叔",
-            "summary": "",
-            "originalUrl": "https://blog.csdn.net/zhangcongyi420/article/details/170809407",
-            "publishedAt": "2026-12-22T15:00:00.000Z",
-            "likes": 20,
-            "replies": 11,
-            "views": 644,
-            "tags": [
-              "Codex",
               "AI 编程实战",
-              "AI Agent",
-              "实战",
-              "blog"
-            ]
-          },
-          {
-            "id": "csdn_172847853",
-            "title": "Codex 记忆机制：记忆生成、更新与快捷命令",
-            "sourceId": "csdn",
-            "sourceName": "CSDN",
-            "author": "Brookty",
-            "summary": "",
-            "originalUrl": "https://blog.csdn.net/2401_86112610/article/details/172847853",
-            "publishedAt": "2026-12-22T15:00:00.000Z",
-            "likes": 31,
-            "replies": 49,
-            "views": 656,
-            "tags": [
-              "Codex",
-              "AI 编程实战",
-              "更新",
-              "blog"
+              "AI 自动化",
+              "报错"
             ]
           }
         ],
         "toolUpdates": [
+          {
+            "id": "v2ex_1267313",
+            "title": "做了一个纯前端免传 Key 的 AI 编程客户端配置生成器，顺带补了 16 组模型实时 VS 账单对比",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "danielyaocn86",
+            "summary": "最近把主力开发环境在 Gemini CLI、Claude Code、Codex、Cursor、Cline、Roo Code、Aider 之间来回切，被各家完全不一样的 Base URL 规则折腾得够呛： - Claude Code 不能带 `/v1`，放项目目录还会触发首次引导登录循环 - Gemini CLI 不能带 `/v1beta`，不写 `~/.gemini/.env` 新开终端就退回 OAuth - Cur…",
+            "originalUrl": "https://www.v2ex.com/t/1267313",
+            "publishedAt": "2026-12-24T08:10:24.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "Cline",
+              "Roo Code",
+              "Gemini CLI"
+            ]
+          },
+          {
+            "id": "v2ex_1267144",
+            "title": "Gemini4 Neon 和 GPT6.3Astra 谁写代码更强一点？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "Strive123456",
+            "summary": "大佬们，之前一直用 Codex，给我的感觉是会降智偶尔还不说“人话”，后来换 Antigravity 了 Gemini4 Neon 模型，用了一段时间感觉很强，没降智，写需求基本一遍过。GPT6.3Astra 出来之后也没用过，想问问都用过的大佬们，Gemini4 Neon 和 GPT6.3Astra 谁写代码更强一点？",
+            "originalUrl": "https://www.v2ex.com/t/1267144",
+            "publishedAt": "2026-12-24T01:36:14.000Z",
+            "likes": null,
+            "replies": 70,
+            "views": null,
+            "tags": [
+              "Antigravity",
+              "Codex",
+              "GPT",
+              "Gemini",
+              "AI 编程实战",
+              "OpenAI"
+            ]
+          },
           {
             "id": "v2ex_1267112",
             "title": "[Hooxi] 程序员被裁后自己创业做了个 AI 中转站，送 50 位 V 友每人 5 元体验额度，GPT 低至 0.6 折，Claude 低至 0.8 折",
@@ -195,48 +240,6 @@
               "AI 编程实战",
               "AI Agent",
               "LLM"
-            ]
-          },
-          {
-            "id": "v2ex_1266798",
-            "title": "(注册送 0.5)LLMlux：一个 Key 调用多家模型的 API，兼容 OpenAI 格式，新用户有试用额度",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "czw42",
-            "summary": "做了一个多模型 AI 平台 LLMlux（llmlux.com），在这里发个福利帖，给需要的 V2EX 的朋友。 适合谁 在用 Claude Code、Cursor、Cline、各类 AI 客户端，需要一个稳定的 API 地址 做 AI 应用，想一个 Key 切换多家模型，不想每家都注册、充值 不想折腾，只想在网页上直接用对话、绘图、视频、音乐 能用什么 API：兼容 OpenAI、Anthropic、Gemini…",
-            "originalUrl": "https://www.v2ex.com/t/1266798",
-            "publishedAt": "2026-12-22T16:40:13.000Z",
-            "likes": null,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Cursor",
-              "Cline",
-              "GPT",
-              "Claude",
-              "Gemini"
-            ]
-          },
-          {
-            "id": "v2ex_1266782",
-            "title": "做了个 Codex / Claude / Gemini 中转交易市场：几百个渠道上架比价，进 TG 群绑定送 $2",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "s2644752646",
-            "summary": "大家好，我是 CodeGo 的站方，分享一下我们做的东西。 用 Codex / Claude Code 的朋友应该都遇到过：中转站一家家找、价格不透明，哪家涨价或掉线了还得换 Key 改配置。CodeGo 把这件事做成了一个交易市场：几百个渠道上架比价，价格倍率公开，挑便宜稳定的接入；哪家涨价掉线就换一家，Key 不用换。 212 个模型一个 Key 全通：GPT / Claude / Gemini / Grok /…",
-            "originalUrl": "https://www.v2ex.com/t/1266782",
-            "publishedAt": "2026-12-22T14:51:07.000Z",
-            "likes": null,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Codex",
-              "GPT",
-              "Claude",
-              "Gemini",
-              "Grok"
             ]
           }
         ],
@@ -305,6 +308,24 @@
             ]
           },
           {
+            "id": "v2ex_1267137",
+            "title": "6.3Astra 你们都用哪个推理档位？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "chillwind",
+            "summary": "之前一直用高，但感觉上次重置后额度降了不够用。昨天已经用了最后一张重置卡，额度一天就用掉 30%多。",
+            "originalUrl": "https://www.v2ex.com/t/1267137",
+            "publishedAt": "2026-12-24T01:19:53.000Z",
+            "likes": null,
+            "replies": 92,
+            "views": null,
+            "tags": [
+              "GPT",
+              "额度",
+              "OpenAI"
+            ]
+          },
+          {
             "id": "v2ex_1266877",
             "title": "做了个换发型换五官的 app 上架后曝光量为 0",
             "sourceId": "v2ex",
@@ -321,30 +342,51 @@
               "分享",
               "分享创造"
             ]
-          },
+          }
+        ],
+        "devPractices": [
           {
-            "id": "cnblogs_0474e0cc835428",
-            "title": "2026年 AI Coding最佳实践 - 苏三说技术",
-            "sourceId": "cnblogs",
-            "sourceName": "博客园",
-            "author": "苏三说技术",
-            "summary": "前言 大家好，我是苏三。 最近两年，AI 编程工具的发展速度确实有点超出预期。 从最开始的 GitHub Copilot 代码补全，到 Cursor、Claude Code，再到 Codex 这类能够自主执行任务的 Coding Agent，AI 已经不只是帮我们写几行代码了。 现在，你只需要给 A",
-            "originalUrl": "https://www.cnblogs.com/12lisu/p/24043152",
-            "publishedAt": "2026-12-22T02:18:00.000Z",
+            "id": "v2ex_1267313",
+            "title": "做了一个纯前端免传 Key 的 AI 编程客户端配置生成器，顺带补了 16 组模型实时 VS 账单对比",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "danielyaocn86",
+            "summary": "最近把主力开发环境在 Gemini CLI、Claude Code、Codex、Cursor、Cline、Roo Code、Aider 之间来回切，被各家完全不一样的 Base URL 规则折腾得够呛： - Claude Code 不能带 `/v1`，放项目目录还会触发首次引导登录循环 - Gemini CLI 不能带 `/v1beta`，不写 `~/.gemini/.env` 新开终端就退回 OAuth - Cur…",
+            "originalUrl": "https://www.v2ex.com/t/1267313",
+            "publishedAt": "2026-12-24T08:10:24.000Z",
             "likes": null,
-            "replies": null,
+            "replies": 0,
             "views": null,
             "tags": [
               "Claude Code",
               "Codex",
               "Cursor",
-              "Copilot",
-              "Claude",
-              "AI 编程实战"
+              "Cline",
+              "Roo Code",
+              "Gemini CLI"
             ]
-          }
-        ],
-        "devPractices": [
+          },
+          {
+            "id": "v2ex_1267144",
+            "title": "Gemini4 Neon 和 GPT6.3Astra 谁写代码更强一点？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "Strive123456",
+            "summary": "大佬们，之前一直用 Codex，给我的感觉是会降智偶尔还不说“人话”，后来换 Antigravity 了 Gemini4 Neon 模型，用了一段时间感觉很强，没降智，写需求基本一遍过。GPT6.3Astra 出来之后也没用过，想问问都用过的大佬们，Gemini4 Neon 和 GPT6.3Astra 谁写代码更强一点？",
+            "originalUrl": "https://www.v2ex.com/t/1267144",
+            "publishedAt": "2026-12-24T01:36:14.000Z",
+            "likes": null,
+            "replies": 70,
+            "views": null,
+            "tags": [
+              "Antigravity",
+              "Codex",
+              "GPT",
+              "Gemini",
+              "AI 编程实战",
+              "OpenAI"
+            ]
+          },
           {
             "id": "v2ex_1267112",
             "title": "[Hooxi] 程序员被裁后自己创业做了个 AI 中转站，送 50 位 V 友每人 5 元体验额度，GPT 低至 0.6 折，Claude 低至 0.8 折",
@@ -406,48 +448,6 @@
               "AI 编程实战",
               "AI Agent",
               "LLM"
-            ]
-          },
-          {
-            "id": "v2ex_1266798",
-            "title": "(注册送 0.5)LLMlux：一个 Key 调用多家模型的 API，兼容 OpenAI 格式，新用户有试用额度",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "czw42",
-            "summary": "做了一个多模型 AI 平台 LLMlux（llmlux.com），在这里发个福利帖，给需要的 V2EX 的朋友。 适合谁 在用 Claude Code、Cursor、Cline、各类 AI 客户端，需要一个稳定的 API 地址 做 AI 应用，想一个 Key 切换多家模型，不想每家都注册、充值 不想折腾，只想在网页上直接用对话、绘图、视频、音乐 能用什么 API：兼容 OpenAI、Anthropic、Gemini…",
-            "originalUrl": "https://www.v2ex.com/t/1266798",
-            "publishedAt": "2026-12-22T16:40:13.000Z",
-            "likes": null,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Cursor",
-              "Cline",
-              "GPT",
-              "Claude",
-              "Gemini"
-            ]
-          },
-          {
-            "id": "v2ex_1266782",
-            "title": "做了个 Codex / Claude / Gemini 中转交易市场：几百个渠道上架比价，进 TG 群绑定送 $2",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "s2644752646",
-            "summary": "大家好，我是 CodeGo 的站方，分享一下我们做的东西。 用 Codex / Claude Code 的朋友应该都遇到过：中转站一家家找、价格不透明，哪家涨价或掉线了还得换 Key 改配置。CodeGo 把这件事做成了一个交易市场：几百个渠道上架比价，价格倍率公开，挑便宜稳定的接入；哪家涨价掉线就换一家，Key 不用换。 212 个模型一个 Key 全通：GPT / Claude / Gemini / Grok /…",
-            "originalUrl": "https://www.v2ex.com/t/1266782",
-            "publishedAt": "2026-12-22T14:51:07.000Z",
-            "likes": null,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Codex",
-              "GPT",
-              "Claude",
-              "Gemini",
-              "Grok"
             ]
           }
         ],
@@ -458,19 +458,9 @@
             "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
             "url": "https://github.com/openclaw/openclaw",
             "language": "TypeScript",
-            "stars": 396683,
+            "stars": 396702,
             "latestVersion": "v2026.12.19",
             "category": "AI Agent"
-          },
-          {
-            "id": "github_langgenius_dify",
-            "name": "langgenius/dify",
-            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
-            "url": "https://github.com/langgenius/dify",
-            "language": "Python",
-            "stars": 163601,
-            "latestVersion": "1.21.0",
-            "category": "AI 自动化工具"
           },
           {
             "id": "github_anomalyco_opencode",
@@ -478,32 +468,63 @@
             "description": "The open source coding agent.",
             "url": "https://github.com/anomalyco/opencode",
             "language": "Rust",
-            "stars": 235688,
+            "stars": 235802,
             "latestVersion": "v2.6.7",
             "category": "AI 编程工具"
           },
           {
-            "id": "github_vercel_ai",
-            "name": "vercel/ai",
-            "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
-            "url": "https://github.com/vercel/ai",
-            "language": "TypeScript",
-            "stars": 28712,
-            "latestVersion": "@ai-sdk/vue@3.0.353",
-            "category": "AI 编程框架"
+            "id": "github_langgenius_dify",
+            "name": "langgenius/dify",
+            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
+            "url": "https://github.com/langgenius/dify",
+            "language": "Python",
+            "stars": 163639,
+            "latestVersion": "1.21.0",
+            "category": "AI 自动化工具"
           },
           {
-            "id": "github_openai_codex",
-            "name": "openai/codex",
-            "description": "Coding agent that runs in your terminal",
-            "url": "https://github.com/openai/codex",
-            "language": "Rust",
-            "stars": 139798,
-            "latestVersion": "rust-v0.180.0",
+            "id": "github_continuedev_continue",
+            "name": "continuedev/continue",
+            "description": "open-source coding agent",
+            "url": "https://github.com/continuedev/continue",
+            "language": "TypeScript",
+            "stars": 36727,
+            "latestVersion": "v2.0.0-vscode",
+            "category": "AI 编程工具"
+          },
+          {
+            "id": "github_anthropics_claude-code",
+            "name": "anthropics/claude-code",
+            "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows…",
+            "url": "https://github.com/anthropics/claude-code",
+            "language": "TypeScript",
+            "stars": 160281,
+            "latestVersion": "v2.1.358",
             "category": "AI 编程工具"
           }
         ],
         "worthReading": [
+          {
+            "id": "v2ex_1267313",
+            "title": "做了一个纯前端免传 Key 的 AI 编程客户端配置生成器，顺带补了 16 组模型实时 VS 账单对比",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "danielyaocn86",
+            "summary": "最近把主力开发环境在 Gemini CLI、Claude Code、Codex、Cursor、Cline、Roo Code、Aider 之间来回切，被各家完全不一样的 Base URL 规则折腾得够呛： - Claude Code 不能带 `/v1`，放项目目录还会触发首次引导登录循环 - Gemini CLI 不能带 `/v1beta`，不写 `~/.gemini/.env` 新开终端就退回 OAuth - Cur…",
+            "originalUrl": "https://www.v2ex.com/t/1267313",
+            "publishedAt": "2026-12-24T08:10:24.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "Cline",
+              "Roo Code",
+              "Gemini CLI"
+            ]
+          },
           {
             "id": "v2ex_1267112",
             "title": "[Hooxi] 程序员被裁后自己创业做了个 AI 中转站，送 50 位 V 友每人 5 元体验额度，GPT 低至 0.6 折，Claude 低至 0.8 折",
@@ -586,27 +607,6 @@
               "GPT",
               "Claude",
               "Gemini"
-            ]
-          },
-          {
-            "id": "v2ex_1266782",
-            "title": "做了个 Codex / Claude / Gemini 中转交易市场：几百个渠道上架比价，进 TG 群绑定送 $2",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "s2644752646",
-            "summary": "大家好，我是 CodeGo 的站方，分享一下我们做的东西。 用 Codex / Claude Code 的朋友应该都遇到过：中转站一家家找、价格不透明，哪家涨价或掉线了还得换 Key 改配置。CodeGo 把这件事做成了一个交易市场：几百个渠道上架比价，价格倍率公开，挑便宜稳定的接入；哪家涨价掉线就换一家，Key 不用换。 212 个模型一个 Key 全通：GPT / Claude / Gemini / Grok /…",
-            "originalUrl": "https://www.v2ex.com/t/1266782",
-            "publishedAt": "2026-12-22T14:51:07.000Z",
-            "likes": null,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Codex",
-              "GPT",
-              "Claude",
-              "Gemini",
-              "Grok"
             ]
           }
         ]
