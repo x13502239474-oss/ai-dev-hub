@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T20:40:02.720Z",
+  "updatedAt": "2026-12-24T01:24:50.145Z",
   "tools": [
     {
       "id": "antigravity",
@@ -38,7 +38,7 @@
         "codex",
         "codex cli"
       ],
-      "postCount": 68
+      "postCount": 70
     },
     {
       "id": "cursor",
@@ -184,7 +184,7 @@
         "zed ai",
         "tabnine"
       ],
-      "postCount": 6
+      "postCount": 7
     }
   ]
 }

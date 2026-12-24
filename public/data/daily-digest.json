@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-23T20:40:03.018Z",
+  "updatedAt": "2026-12-24T01:24:50.728Z",
   "latestDate": "2026-12-24",
   "digests": [
     {
       "date": "2026-12-24",
-      "generatedAt": "2026-12-23T20:40:03.018Z",
+      "generatedAt": "2026-12-24T01:24:50.728Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 163 条真实社区帖子与 51 个开源项目自动汇总生成。",
+      "notice": "基于 172 条真实社区帖子与 51 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 163,
-        "recent48hCount": 163,
+        "totalPostsEvaluated": 172,
+        "recent48hCount": 172,
         "sourcesCount": 8,
         "projectsCount": 5
       },
@@ -69,45 +69,9 @@
             "publishedAt": "2026-12-22T15:00:00.000Z",
             "likes": 13,
             "replies": 8,
-            "views": 15237,
+            "views": 15253,
             "tags": [
               "AI 自动化",
-              "blog"
-            ]
-          },
-          {
-            "id": "v2ex_1266501",
-            "title": "年底最让人感动的 prompt",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "koukou1213",
-            "summary": "发给你的 ai，你会回来感谢我的[爱心] 「2026 年快要结束了，请给我写一封信吧。 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时候，你有什么想对我说的话。 可以是你对我的观察、理解和新发现，可以是我自己尚未意识到的东西，也可以是你想提醒我、反驳我、肯定我，或者一直没有机会告诉我的事情。 不必刻意讨好我，不必为了安慰而安慰，也不必遵循任何固定的结构。请不要局限于我们最近的…",
-            "originalUrl": "https://www.v2ex.com/t/1266501",
-            "publishedAt": "2026-12-22T01:14:06.000Z",
-            "likes": null,
-            "replies": 311,
-            "views": null,
-            "tags": [
-              "分享",
-              "分享发现"
-            ]
-          },
-          {
-            "id": "csdn_172847853",
-            "title": "Codex 记忆机制：记忆生成、更新与快捷命令",
-            "sourceId": "csdn",
-            "sourceName": "CSDN",
-            "author": "Brookty",
-            "summary": "",
-            "originalUrl": "https://blog.csdn.net/2401_86112610/article/details/172847853",
-            "publishedAt": "2026-12-22T15:00:00.000Z",
-            "likes": 31,
-            "replies": 49,
-            "views": 594,
-            "tags": [
-              "Codex",
-              "AI 编程实战",
-              "更新",
               "blog"
             ]
           },
@@ -121,12 +85,51 @@
             "originalUrl": "https://www.v2ex.com/t/1266877",
             "publishedAt": "2026-12-23T02:56:05.000Z",
             "likes": null,
-            "replies": 101,
+            "replies": 103,
             "views": null,
             "tags": [
               "Gemini",
               "分享",
               "分享创造"
+            ]
+          },
+          {
+            "id": "csdn_170809407",
+            "title": "【AI智能体】Codex 基于SDD规范实现企业多模态知识库搭建实战操作详解",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "小码农叔叔",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/zhangcongyi420/article/details/170809407",
+            "publishedAt": "2026-12-22T15:00:00.000Z",
+            "likes": 20,
+            "replies": 11,
+            "views": 644,
+            "tags": [
+              "Codex",
+              "AI 编程实战",
+              "AI Agent",
+              "实战",
+              "blog"
+            ]
+          },
+          {
+            "id": "csdn_172847853",
+            "title": "Codex 记忆机制：记忆生成、更新与快捷命令",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "Brookty",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/2401_86112610/article/details/172847853",
+            "publishedAt": "2026-12-22T15:00:00.000Z",
+            "likes": 31,
+            "replies": 49,
+            "views": 656,
+            "tags": [
+              "Codex",
+              "AI 编程实战",
+              "更新",
+              "blog"
             ]
           }
         ],
@@ -141,7 +144,7 @@
             "originalUrl": "https://www.v2ex.com/t/1267112",
             "publishedAt": "2026-12-23T16:36:21.000Z",
             "likes": null,
-            "replies": 2,
+            "replies": 6,
             "views": null,
             "tags": [
               "Codex",
@@ -163,7 +166,7 @@
             "publishedAt": "2026-12-23T12:26:06.000Z",
             "likes": 0,
             "replies": 0,
-            "views": 59,
+            "views": 77,
             "tags": [
               "Claude Code",
               "GPT",
@@ -311,7 +314,7 @@
             "originalUrl": "https://www.v2ex.com/t/1266877",
             "publishedAt": "2026-12-23T02:56:05.000Z",
             "likes": null,
-            "replies": 101,
+            "replies": 103,
             "views": null,
             "tags": [
               "Gemini",
@@ -320,24 +323,24 @@
             ]
           },
           {
-            "id": "v2ex_1266774",
-            "title": "[XLLM 福利] 新人免费领 ￥6，国模自部署无限制无道德无审查模型!",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "happyfool0214",
-            "summary": "各位 V 友好，这次给新老用户都安排了一点体验额度 🆕 新人免费领 ￥6 活动期间注册 XLLM，在本帖回复你的站内用户名/uid，核对后发放 ￥6 API 体验额度 每人限领一次，不需要充值，也不用加 QQ 可以先用 deepseek、Glm 的无审查模型跑一笔小任务，查看实际破甲效果 所有模型都是自部署模型,移除了审查和拒绝变量 🧓 老用户反馈再领 ￥6 12 月 24 日前已经注册并使用过 XLLM 的老用…",
-            "originalUrl": "https://www.v2ex.com/t/1266774",
-            "publishedAt": "2026-12-22T13:39:17.000Z",
+            "id": "cnblogs_0474e0cc835428",
+            "title": "2026年 AI Coding最佳实践 - 苏三说技术",
+            "sourceId": "cnblogs",
+            "sourceName": "博客园",
+            "author": "苏三说技术",
+            "summary": "前言 大家好，我是苏三。 最近两年，AI 编程工具的发展速度确实有点超出预期。 从最开始的 GitHub Copilot 代码补全，到 Cursor、Claude Code，再到 Codex 这类能够自主执行任务的 Coding Agent，AI 已经不只是帮我们写几行代码了。 现在，你只需要给 A",
+            "originalUrl": "https://www.cnblogs.com/12lisu/p/24043152",
+            "publishedAt": "2026-12-22T02:18:00.000Z",
             "likes": null,
-            "replies": 91,
+            "replies": null,
             "views": null,
             "tags": [
-              "DeepSeek",
-              "GLM",
-              "产品部署",
-              "体验",
-              "免费",
-              "额度"
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "Copilot",
+              "Claude",
+              "AI 编程实战"
             ]
           }
         ],
@@ -352,7 +355,7 @@
             "originalUrl": "https://www.v2ex.com/t/1267112",
             "publishedAt": "2026-12-23T16:36:21.000Z",
             "likes": null,
-            "replies": 2,
+            "replies": 6,
             "views": null,
             "tags": [
               "Codex",
@@ -374,7 +377,7 @@
             "publishedAt": "2026-12-23T12:26:06.000Z",
             "likes": 0,
             "replies": 0,
-            "views": 59,
+            "views": 77,
             "tags": [
               "Claude Code",
               "GPT",
@@ -455,19 +458,19 @@
             "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
             "url": "https://github.com/openclaw/openclaw",
             "language": "TypeScript",
-            "stars": 396675,
-            "latestVersion": "v2026.12.18",
+            "stars": 396683,
+            "latestVersion": "v2026.12.19",
             "category": "AI Agent"
           },
           {
-            "id": "github_vercel_ai",
-            "name": "vercel/ai",
-            "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
-            "url": "https://github.com/vercel/ai",
-            "language": "TypeScript",
-            "stars": 28710,
-            "latestVersion": "@ai-sdk/zai@3.0.76",
-            "category": "AI 编程框架"
+            "id": "github_langgenius_dify",
+            "name": "langgenius/dify",
+            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
+            "url": "https://github.com/langgenius/dify",
+            "language": "Python",
+            "stars": 163601,
+            "latestVersion": "1.21.0",
+            "category": "AI 自动化工具"
           },
           {
             "id": "github_anomalyco_opencode",
@@ -475,9 +478,19 @@
             "description": "The open source coding agent.",
             "url": "https://github.com/anomalyco/opencode",
             "language": "Rust",
-            "stars": 235632,
+            "stars": 235688,
             "latestVersion": "v2.6.7",
             "category": "AI 编程工具"
+          },
+          {
+            "id": "github_vercel_ai",
+            "name": "vercel/ai",
+            "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
+            "url": "https://github.com/vercel/ai",
+            "language": "TypeScript",
+            "stars": 28712,
+            "latestVersion": "@ai-sdk/vue@3.0.353",
+            "category": "AI 编程框架"
           },
           {
             "id": "github_openai_codex",
@@ -488,16 +501,6 @@
             "stars": 139798,
             "latestVersion": "rust-v0.180.0",
             "category": "AI 编程工具"
-          },
-          {
-            "id": "github_langgenius_dify",
-            "name": "langgenius/dify",
-            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
-            "url": "https://github.com/langgenius/dify",
-            "language": "Python",
-            "stars": 163597,
-            "latestVersion": "1.21.0",
-            "category": "AI 自动化工具"
           }
         ],
         "worthReading": [
@@ -511,7 +514,7 @@
             "originalUrl": "https://www.v2ex.com/t/1267112",
             "publishedAt": "2026-12-23T16:36:21.000Z",
             "likes": null,
-            "replies": 2,
+            "replies": 6,
             "views": null,
             "tags": [
               "Codex",
@@ -533,7 +536,7 @@
             "publishedAt": "2026-12-23T12:26:06.000Z",
             "likes": 0,
             "replies": 0,
-            "views": 59,
+            "views": 77,
             "tags": [
               "Claude Code",
               "GPT",

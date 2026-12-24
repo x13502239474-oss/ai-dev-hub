@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T20:40:02.720Z",
-  "totalCount": 508,
+  "updatedAt": "2026-12-24T01:24:50.145Z",
+  "totalCount": 522,
   "shards": [
     {
       "month": "2026-12",
       "file": "posts-2026-12.json",
-      "count": 507
+      "count": 521
     },
     {
       "month": "2026-11",

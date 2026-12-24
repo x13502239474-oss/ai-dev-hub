@@ -1,45 +1,45 @@
 {
-  "updatedAt": "2026-12-23T20:40:03.019Z",
+  "updatedAt": "2026-12-24T01:24:50.729Z",
   "trending": [
     {
       "keyword": "AI Agent",
-      "count": 129
+      "count": 135
     },
     {
       "keyword": "GPT",
-      "count": 124
+      "count": 128
     },
     {
       "keyword": "Claude",
-      "count": 123
+      "count": 125
     },
     {
       "keyword": "AI 编程实战",
-      "count": 122
+      "count": 125
     },
     {
       "keyword": "开源项目",
-      "count": 85
+      "count": 86
     },
     {
       "keyword": "分享",
-      "count": 69
+      "count": 71
     },
     {
       "keyword": "Codex",
-      "count": 68
+      "count": 70
     },
     {
       "keyword": "Gemini",
-      "count": 60
+      "count": 61
     },
     {
       "keyword": "沸点",
-      "count": 55
+      "count": 57
     },
     {
       "keyword": "人工智能",
-      "count": 47
+      "count": 52
     },
     {
       "keyword": "问题",
@@ -63,7 +63,7 @@
     },
     {
       "keyword": "网站开发",
-      "count": 34
+      "count": 35
     },
     {
       "keyword": "更新",
@@ -74,28 +74,28 @@
       "count": 31
     },
     {
-      "keyword": "blog",
-      "count": 28
-    },
-    {
-      "keyword": "大模型生态圈",
-      "count": 28
+      "keyword": "AIGC",
+      "count": 30
     },
     {
       "keyword": "额度",
-      "count": 28
+      "count": 29
     },
     {
-      "keyword": "Agent",
+      "keyword": "大模型生态圈",
+      "count": 29
+    },
+    {
+      "keyword": "blog",
+      "count": 29
+    },
+    {
+      "keyword": "OpenAI",
       "count": 27
     },
     {
       "keyword": "DeepSeek",
-      "count": 26
-    },
-    {
-      "keyword": "OpenAI",
-      "count": 26
+      "count": 27
     }
   ],
   "suggestedKeywords": [
