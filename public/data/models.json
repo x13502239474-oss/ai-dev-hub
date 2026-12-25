@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:42:57.084Z",
+  "updatedAt": "2026-12-25T01:17:50.849Z",
   "models": [
     {
       "id": "gpt",
@@ -17,7 +17,7 @@
         "o4-mini",
         "gpt"
       ],
-      "postCount": 148
+      "postCount": 150
     },
     {
       "id": "claude",
@@ -29,7 +29,7 @@
         "opus",
         "anthropic"
       ],
-      "postCount": 145
+      "postCount": 150
     },
     {
       "id": "gemini",
@@ -41,7 +41,7 @@
         "gemini 3",
         "google ai studio"
       ],
-      "postCount": 73
+      "postCount": 78
     },
     {
       "id": "deepseek",
@@ -66,7 +66,7 @@
         "qwen3",
         "qwen-coder"
       ],
-      "postCount": 10
+      "postCount": 11
     },
     {
       "id": "kimi",
@@ -78,7 +78,7 @@
         "月之暗面",
         "kimi k2"
       ],
-      "postCount": 10
+      "postCount": 11
     },
     {
       "id": "glm",
@@ -167,7 +167,7 @@
         "本地部署",
         "vllm"
       ],
-      "postCount": 134
+      "postCount": 138
     }
   ]
 }

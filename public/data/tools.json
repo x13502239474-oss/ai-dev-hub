@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:42:57.084Z",
+  "updatedAt": "2026-12-25T01:17:50.849Z",
   "tools": [
     {
       "id": "antigravity",
@@ -12,7 +12,7 @@
         "google antigravity",
         "agy"
       ],
-      "postCount": 14
+      "postCount": 17
     },
     {
       "id": "claude-code",
@@ -25,7 +25,7 @@
         "claude-code",
         "claudecode"
       ],
-      "postCount": 50
+      "postCount": 51
     },
     {
       "id": "codex",
@@ -38,7 +38,7 @@
         "codex",
         "codex cli"
       ],
-      "postCount": 81
+      "postCount": 82
     },
     {
       "id": "cursor",
@@ -51,7 +51,7 @@
         "cursor ide",
         "cursor pro"
       ],
-      "postCount": 13
+      "postCount": 14
     },
     {
       "id": "windsurf",
@@ -184,7 +184,7 @@
         "zed ai",
         "tabnine"
       ],
-      "postCount": 7
+      "postCount": 8
     }
   ]
 }

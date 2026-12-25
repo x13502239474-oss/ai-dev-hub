@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-24T18:42:57.390Z",
+  "updatedAt": "2026-12-25T01:17:51.239Z",
   "latestDate": "2026-12-25",
   "digests": [
     {
       "date": "2026-12-25",
-      "generatedAt": "2026-12-24T18:42:57.390Z",
+      "generatedAt": "2026-12-25T01:17:51.239Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 173 条真实社区帖子与 51 个开源项目自动汇总生成。",
+      "notice": "基于 185 条真实社区帖子与 51 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 173,
-        "recent48hCount": 173,
+        "totalPostsEvaluated": 185,
+        "recent48hCount": 185,
         "sourcesCount": 9,
         "projectsCount": 5
       },
@@ -35,27 +35,6 @@
               "Gemini",
               "AI 编程实战",
               "OpenAI"
-            ]
-          },
-          {
-            "id": "v2ex_1266813",
-            "title": "你们真的分得清 ai 的强弱吗?",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "BruceXu",
-            "summary": "每天都有\"发现 xxxx 降智了\",\"xxxx 不如 xxx\"之类的对比言论.内容说得有理有据有模有样,一副看透底层,尽在掌握的样子. 我想起一句话:\"以绝大多数人的努力程度还不到拼天赋的地步\". 对应现在这种场景就是:\"以绝大多数人干的活,还不到拼 ai 的地步\" 我自己买的 cursor,主要用 Grok 4.7. 公司发的是 codebuddy 和 qoder,主要用 ds4.1 flash. 其他的什么杂七杂…",
-            "originalUrl": "https://www.v2ex.com/t/1266813",
-            "publishedAt": "2026-12-23T00:31:28.000Z",
-            "likes": null,
-            "replies": 198,
-            "views": null,
-            "tags": [
-              "Cursor",
-              "其他工具",
-              "Grok",
-              "AI 编程实战",
-              "对比",
-              "程序员"
             ]
           },
           {
@@ -107,12 +86,32 @@
             "originalUrl": "https://www.v2ex.com/t/1267137",
             "publishedAt": "2026-12-24T01:19:53.000Z",
             "likes": null,
-            "replies": 102,
+            "replies": 103,
             "views": null,
             "tags": [
               "GPT",
               "额度",
               "OpenAI"
+            ]
+          },
+          {
+            "id": "v2ex_1267423",
+            "title": "说真的: 没牌了, 差距越来越大了",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "iintothewind",
+            "summary": "- CloseAI 除了 Ada 后面还有更大更强的模型, 关键这才过去了没几天啊 - A/ opus 5.6 以后的模型封杀所有预训练任务 - Google 模型下饺子, 早就不说是 gemini 几点几版本号了 - 就连消费级算力的开源阵营 Meta 出的 muse-glimmer-30b 性能也开始超越 qwen 系 - 而国模这边自从 11 月开始, 线上模型发布无论是发布速度还是性能都跟 SOTA 模型差距…",
+            "originalUrl": "https://www.v2ex.com/t/1267423",
+            "publishedAt": "2026-12-24T23:23:05.000Z",
+            "likes": null,
+            "replies": 72,
+            "views": null,
+            "tags": [
+              "Claude",
+              "Gemini",
+              "Qwen",
+              "开源项目",
+              "程序员"
             ]
           },
           {
@@ -125,7 +124,7 @@
             "originalUrl": "https://www.v2ex.com/t/1267197",
             "publishedAt": "2026-12-24T03:08:18.000Z",
             "likes": null,
-            "replies": 82,
+            "replies": 85,
             "views": null,
             "tags": [
               "GPT",
@@ -135,6 +134,27 @@
           }
         ],
         "toolUpdates": [
+          {
+            "id": "v2ex_1267440",
+            "title": "一个新兴论坛社区，给独立开发者免费建产品页和专属讨论区，谷歌收录快",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "lukaktus6768",
+            "summary": "最近在做的一个偏开发者和工具向的中文社区 devs.you，冷启动跌跌撞撞跑了一周，目前慢慢有几位独立开发者和官方团队入驻进来了。 这站目前只干两件具体的事： 1. 按产品聚合中文更新日志和踩坑讨论：比如 Claude Code、Google Antigravity、Cursor、飞牛 fnOS，还有最近很火的抖音小站 CLI（昨天刚请到字节那边做小站的研发过来答疑和发了一波内测码），省得每次工具发新版都要翻半天英文…",
+            "originalUrl": "https://www.v2ex.com/t/1267440",
+            "publishedAt": "2026-12-25T00:49:23.000Z",
+            "likes": null,
+            "replies": 5,
+            "views": null,
+            "tags": [
+              "Antigravity",
+              "Claude Code",
+              "Cursor",
+              "Claude",
+              "AI 编程实战",
+              "独立开发"
+            ]
+          },
           {
             "id": "v2ex_1267403",
             "title": "做了个开源 Mac 应用，让 Claude Code 和 Codex 接力干活，最后由我验收文件",
@@ -217,27 +237,6 @@
               "Gemini",
               "AI 编程实战",
               "OpenAI"
-            ]
-          },
-          {
-            "id": "v2ex_1267112",
-            "title": "[Hooxi] 程序员被裁后自己创业做了个 AI 中转站，送 50 位 V 友每人 5 元体验额度，GPT 低至 0.6 折，Claude 低至 0.8 折",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "zmq175",
-            "summary": "各位 V 友好，前段时间被裁了，寻思着与其继续投简历，不如自己折腾点东西试试，于是就有了这个中转站。 也算是失业程序员的第一次创业了，不知道能不能养活自己哈哈。 🔗 https://hooxi.co 目前支持 GPT、Claude、Gemini、DeepSeek，CC、Codex、Gemini CLI 都能用。 简单报个价： GPT-6.2 系列低至 0.6 折 GPT-6.3 Astra 0.8 折 Claude…",
-            "originalUrl": "https://www.v2ex.com/t/1267112",
-            "publishedAt": "2026-12-23T16:36:21.000Z",
-            "likes": null,
-            "replies": 6,
-            "views": null,
-            "tags": [
-              "Codex",
-              "Gemini CLI",
-              "GPT",
-              "Claude",
-              "Gemini",
-              "DeepSeek"
             ]
           }
         ],
@@ -264,27 +263,6 @@
             ]
           },
           {
-            "id": "v2ex_1266813",
-            "title": "你们真的分得清 ai 的强弱吗?",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "BruceXu",
-            "summary": "每天都有\"发现 xxxx 降智了\",\"xxxx 不如 xxx\"之类的对比言论.内容说得有理有据有模有样,一副看透底层,尽在掌握的样子. 我想起一句话:\"以绝大多数人的努力程度还不到拼天赋的地步\". 对应现在这种场景就是:\"以绝大多数人干的活,还不到拼 ai 的地步\" 我自己买的 cursor,主要用 Grok 4.7. 公司发的是 codebuddy 和 qoder,主要用 ds4.1 flash. 其他的什么杂七杂…",
-            "originalUrl": "https://www.v2ex.com/t/1266813",
-            "publishedAt": "2026-12-23T00:31:28.000Z",
-            "likes": null,
-            "replies": 198,
-            "views": null,
-            "tags": [
-              "Cursor",
-              "其他工具",
-              "Grok",
-              "AI 编程实战",
-              "对比",
-              "程序员"
-            ]
-          },
-          {
             "id": "oschina_3a793f61f942ee",
             "title": "开发者为什么对 Claude Code 点“拒绝”？",
             "sourceId": "oschina",
@@ -306,24 +284,6 @@
             ]
           },
           {
-            "id": "v2ex_1267137",
-            "title": "6.3Astra 你们都用哪个推理档位？",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "chillwind",
-            "summary": "之前一直用高，但感觉上次重置后额度降了不够用。昨天已经用了最后一张重置卡，额度一天就用掉 30%多。",
-            "originalUrl": "https://www.v2ex.com/t/1267137",
-            "publishedAt": "2026-12-24T01:19:53.000Z",
-            "likes": null,
-            "replies": 102,
-            "views": null,
-            "tags": [
-              "GPT",
-              "额度",
-              "OpenAI"
-            ]
-          },
-          {
             "id": "v2ex_1267256",
             "title": "还是想不通中国企业为什么要开源大模型？",
             "sourceId": "v2ex",
@@ -333,7 +293,7 @@
             "originalUrl": "https://www.v2ex.com/t/1267256",
             "publishedAt": "2026-12-24T05:39:48.000Z",
             "likes": null,
-            "replies": 92,
+            "replies": 102,
             "views": null,
             "tags": [
               "开源项目",
@@ -341,9 +301,68 @@
               "免费",
               "问与答"
             ]
+          },
+          {
+            "id": "v2ex_1267137",
+            "title": "6.3Astra 你们都用哪个推理档位？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "chillwind",
+            "summary": "之前一直用高，但感觉上次重置后额度降了不够用。昨天已经用了最后一张重置卡，额度一天就用掉 30%多。",
+            "originalUrl": "https://www.v2ex.com/t/1267137",
+            "publishedAt": "2026-12-24T01:19:53.000Z",
+            "likes": null,
+            "replies": 103,
+            "views": null,
+            "tags": [
+              "GPT",
+              "额度",
+              "OpenAI"
+            ]
+          },
+          {
+            "id": "v2ex_1267423",
+            "title": "说真的: 没牌了, 差距越来越大了",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "iintothewind",
+            "summary": "- CloseAI 除了 Ada 后面还有更大更强的模型, 关键这才过去了没几天啊 - A/ opus 5.6 以后的模型封杀所有预训练任务 - Google 模型下饺子, 早就不说是 gemini 几点几版本号了 - 就连消费级算力的开源阵营 Meta 出的 muse-glimmer-30b 性能也开始超越 qwen 系 - 而国模这边自从 11 月开始, 线上模型发布无论是发布速度还是性能都跟 SOTA 模型差距…",
+            "originalUrl": "https://www.v2ex.com/t/1267423",
+            "publishedAt": "2026-12-24T23:23:05.000Z",
+            "likes": null,
+            "replies": 72,
+            "views": null,
+            "tags": [
+              "Claude",
+              "Gemini",
+              "Qwen",
+              "开源项目",
+              "程序员"
+            ]
           }
         ],
         "devPractices": [
+          {
+            "id": "v2ex_1267440",
+            "title": "一个新兴论坛社区，给独立开发者免费建产品页和专属讨论区，谷歌收录快",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "lukaktus6768",
+            "summary": "最近在做的一个偏开发者和工具向的中文社区 devs.you，冷启动跌跌撞撞跑了一周，目前慢慢有几位独立开发者和官方团队入驻进来了。 这站目前只干两件具体的事： 1. 按产品聚合中文更新日志和踩坑讨论：比如 Claude Code、Google Antigravity、Cursor、飞牛 fnOS，还有最近很火的抖音小站 CLI（昨天刚请到字节那边做小站的研发过来答疑和发了一波内测码），省得每次工具发新版都要翻半天英文…",
+            "originalUrl": "https://www.v2ex.com/t/1267440",
+            "publishedAt": "2026-12-25T00:49:23.000Z",
+            "likes": null,
+            "replies": 5,
+            "views": null,
+            "tags": [
+              "Antigravity",
+              "Claude Code",
+              "Cursor",
+              "Claude",
+              "AI 编程实战",
+              "独立开发"
+            ]
+          },
           {
             "id": "v2ex_1267403",
             "title": "做了个开源 Mac 应用，让 Claude Code 和 Codex 接力干活，最后由我验收文件",
@@ -427,27 +446,6 @@
               "AI 编程实战",
               "OpenAI"
             ]
-          },
-          {
-            "id": "v2ex_1267112",
-            "title": "[Hooxi] 程序员被裁后自己创业做了个 AI 中转站，送 50 位 V 友每人 5 元体验额度，GPT 低至 0.6 折，Claude 低至 0.8 折",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "zmq175",
-            "summary": "各位 V 友好，前段时间被裁了，寻思着与其继续投简历，不如自己折腾点东西试试，于是就有了这个中转站。 也算是失业程序员的第一次创业了，不知道能不能养活自己哈哈。 🔗 https://hooxi.co 目前支持 GPT、Claude、Gemini、DeepSeek，CC、Codex、Gemini CLI 都能用。 简单报个价： GPT-6.2 系列低至 0.6 折 GPT-6.3 Astra 0.8 折 Claude…",
-            "originalUrl": "https://www.v2ex.com/t/1267112",
-            "publishedAt": "2026-12-23T16:36:21.000Z",
-            "likes": null,
-            "replies": 6,
-            "views": null,
-            "tags": [
-              "Codex",
-              "Gemini CLI",
-              "GPT",
-              "Claude",
-              "Gemini",
-              "DeepSeek"
-            ]
           }
         ],
         "openSourceProjects": [
@@ -457,39 +455,9 @@
             "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
             "url": "https://github.com/openclaw/openclaw",
             "language": "TypeScript",
-            "stars": 396737,
+            "stars": 396748,
             "latestVersion": "v2026.12.20",
             "category": "AI Agent"
-          },
-          {
-            "id": "github_anomalyco_opencode",
-            "name": "anomalyco/opencode",
-            "description": "The open source coding agent.",
-            "url": "https://github.com/anomalyco/opencode",
-            "language": "Rust",
-            "stars": 235961,
-            "latestVersion": "v2.6.7",
-            "category": "AI 编程工具"
-          },
-          {
-            "id": "github_vercel_ai",
-            "name": "vercel/ai",
-            "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
-            "url": "https://github.com/vercel/ai",
-            "language": "TypeScript",
-            "stars": 28722,
-            "latestVersion": "@ai-sdk/vue@3.0.353",
-            "category": "AI 编程框架"
-          },
-          {
-            "id": "github_openai_codex",
-            "name": "openai/codex",
-            "description": "Coding agent that runs in your terminal",
-            "url": "https://github.com/openai/codex",
-            "language": "Rust",
-            "stars": 139910,
-            "latestVersion": "rust-v0.180.0",
-            "category": "AI 编程工具"
           },
           {
             "id": "github_langgenius_dify",
@@ -497,12 +465,63 @@
             "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
             "url": "https://github.com/langgenius/dify",
             "language": "Python",
-            "stars": 163662,
+            "stars": 163672,
             "latestVersion": "1.21.0",
             "category": "AI 自动化工具"
+          },
+          {
+            "id": "github_anomalyco_opencode",
+            "name": "anomalyco/opencode",
+            "description": "The open source coding agent.",
+            "url": "https://github.com/anomalyco/opencode",
+            "language": "Rust",
+            "stars": 236013,
+            "latestVersion": "v2.6.7",
+            "category": "AI 编程工具"
+          },
+          {
+            "id": "github_openai_codex",
+            "name": "openai/codex",
+            "description": "Coding agent that runs in your terminal",
+            "url": "https://github.com/openai/codex",
+            "language": "Rust",
+            "stars": 139930,
+            "latestVersion": "rust-v0.180.0",
+            "category": "AI 编程工具"
+          },
+          {
+            "id": "github_anthropics_claude-code",
+            "name": "anthropics/claude-code",
+            "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows…",
+            "url": "https://github.com/anthropics/claude-code",
+            "language": "TypeScript",
+            "stars": 160346,
+            "latestVersion": "v2.1.358",
+            "category": "AI 编程工具"
           }
         ],
         "worthReading": [
+          {
+            "id": "v2ex_1267440",
+            "title": "一个新兴论坛社区，给独立开发者免费建产品页和专属讨论区，谷歌收录快",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "lukaktus6768",
+            "summary": "最近在做的一个偏开发者和工具向的中文社区 devs.you，冷启动跌跌撞撞跑了一周，目前慢慢有几位独立开发者和官方团队入驻进来了。 这站目前只干两件具体的事： 1. 按产品聚合中文更新日志和踩坑讨论：比如 Claude Code、Google Antigravity、Cursor、飞牛 fnOS，还有最近很火的抖音小站 CLI（昨天刚请到字节那边做小站的研发过来答疑和发了一波内测码），省得每次工具发新版都要翻半天英文…",
+            "originalUrl": "https://www.v2ex.com/t/1267440",
+            "publishedAt": "2026-12-25T00:49:23.000Z",
+            "likes": null,
+            "replies": 5,
+            "views": null,
+            "tags": [
+              "Antigravity",
+              "Claude Code",
+              "Cursor",
+              "Claude",
+              "AI 编程实战",
+              "独立开发"
+            ]
+          },
           {
             "id": "v2ex_1267403",
             "title": "做了个开源 Mac 应用，让 Claude Code 和 Codex 接力干活，最后由我验收文件",
@@ -585,27 +604,6 @@
               "Claude",
               "Gemini",
               "DeepSeek"
-            ]
-          },
-          {
-            "id": "juejin_7722332039303315492",
-            "title": "不写 Claude Code 了改用谁？我把 HN 那条 1328 分帖的 269 条回答数了一遍",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "afumu",
-            "summary": "HN 一条 1328 分帖问「不写 Claude Code 了用谁」，269 条回答我按关键词数了一遍：OpenAI 101、中国模型 96、Google 83，附 5 个自测。",
-            "originalUrl": "https://juejin.cn/post/7722332039303315492",
-            "publishedAt": "2026-12-23T12:26:06.000Z",
-            "likes": 0,
-            "replies": 0,
-            "views": 77,
-            "tags": [
-              "Claude Code",
-              "GPT",
-              "Claude",
-              "AI 编程实战",
-              "AI Agent",
-              "AIGC"
             ]
           }
         ]
