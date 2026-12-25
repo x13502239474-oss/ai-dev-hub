@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-25T01:17:51.239Z",
+  "updatedAt": "2026-12-25T10:21:51.722Z",
   "latestDate": "2026-12-25",
   "digests": [
     {
       "date": "2026-12-25",
-      "generatedAt": "2026-12-25T01:17:51.239Z",
+      "generatedAt": "2026-12-25T10:21:51.722Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 185 条真实社区帖子与 51 个开源项目自动汇总生成。",
+      "notice": "基于 182 条真实社区帖子与 51 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 185,
-        "recent48hCount": 185,
+        "totalPostsEvaluated": 182,
+        "recent48hCount": 182,
         "sourcesCount": 9,
         "projectsCount": 5
       },
@@ -46,9 +46,9 @@
             "summary": "",
             "originalUrl": "https://blog.csdn.net/Z_oioihoii/article/details/172998237",
             "publishedAt": "2026-12-24T15:00:00.000Z",
-            "likes": 8,
+            "likes": 11,
             "replies": 2,
-            "views": 7199,
+            "views": 13007,
             "tags": [
               "对比",
               "实战",
@@ -95,6 +95,25 @@
             ]
           },
           {
+            "id": "v2ex_1267566",
+            "title": "有哪些第三方平台购买 deepseek token 值得推荐?",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "cirenbucunzai",
+            "summary": "一直在用 deepseek，一个月下来也得几百块消费，我看到有人写过 opencode 我没用过不知道怎么样，还有哪些第三方的平台值得推荐吗?",
+            "originalUrl": "https://www.v2ex.com/t/1267566",
+            "publishedAt": "2026-12-25T05:55:02.000Z",
+            "likes": null,
+            "replies": 36,
+            "views": null,
+            "tags": [
+              "OpenCode",
+              "DeepSeek",
+              "推荐",
+              "程序员"
+            ]
+          },
+          {
             "id": "v2ex_1267423",
             "title": "说真的: 没牌了, 差距越来越大了",
             "sourceId": "v2ex",
@@ -113,27 +132,30 @@
               "开源项目",
               "程序员"
             ]
-          },
-          {
-            "id": "v2ex_1267197",
-            "title": "2026 年要结束了，大家今年买到最值的东西是什么？",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "manwei6341",
-            "summary": "1.gemini pro,3 个月,13 元. 2.chatGPT 土区祖传 70 元/月. 3.mac mini m6,4300 元.",
-            "originalUrl": "https://www.v2ex.com/t/1267197",
-            "publishedAt": "2026-12-24T03:08:18.000Z",
-            "likes": null,
-            "replies": 85,
-            "views": null,
-            "tags": [
-              "GPT",
-              "Gemini",
-              "问与答"
-            ]
           }
         ],
         "toolUpdates": [
+          {
+            "id": "v2ex_1267656",
+            "title": "做了一个给中文内容和 AI Agent 用的 Markdown 剪藏服务，复盘 4 个后端与插件踩坑点（附 V2EX 30 天 Plus）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "kllb520",
+            "summary": "在 V2EX 潜水多年，来 `/go/create` 交一份作业。过去一年多一直在维护 **Clip2MD**（ https://clip2.md ），初衷很朴素：中文互联网的大量一手资料锁在公众号、小红书、B 站、小宇宙播客里，自己用 Obsidian 和 Claude Code / Cursor 时，每次复制粘贴都要手工清广告、补图床、扒逐字稿，索性把采集、转写、存储和远程 MCP 串成了一套服务。 功能列表网上…",
+            "originalUrl": "https://www.v2ex.com/t/1267656",
+            "publishedAt": "2026-12-25T09:37:02.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Cursor",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "踩坑"
+            ]
+          },
           {
             "id": "v2ex_1267440",
             "title": "一个新兴论坛社区，给独立开发者免费建产品页和专属讨论区，谷歌收录快",
@@ -217,49 +239,46 @@
               "Roo Code",
               "Gemini CLI"
             ]
-          },
-          {
-            "id": "v2ex_1267144",
-            "title": "Gemini4 Neon 和 GPT6.3Astra 谁写代码更强一点？",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "Strive123456",
-            "summary": "大佬们，之前一直用 Codex，给我的感觉是会降智偶尔还不说“人话”，后来换 Antigravity 了 Gemini4 Neon 模型，用了一段时间感觉很强，没降智，写需求基本一遍过。GPT6.3Astra 出来之后也没用过，想问问都用过的大佬们，Gemini4 Neon 和 GPT6.3Astra 谁写代码更强一点？",
-            "originalUrl": "https://www.v2ex.com/t/1267144",
-            "publishedAt": "2026-12-24T01:36:14.000Z",
-            "likes": null,
-            "replies": 85,
-            "views": null,
-            "tags": [
-              "Antigravity",
-              "Codex",
-              "GPT",
-              "Gemini",
-              "AI 编程实战",
-              "OpenAI"
-            ]
           }
         ],
         "modelDiscussions": [
           {
-            "id": "oschina_02627f30ad5172",
-            "title": "MateOne v0.2.0 发布：用任意模型跑 30 款编程 CLI，本机自动脱敏、前后端同仓开源",
-            "sourceId": "oschina",
-            "sourceName": "开源中国 OSCHINA",
-            "author": null,
-            "summary": "电脑上同时装了 Claude Code、Codex、Kimi Code、Gemini CLI、Aider 的人，大概率都遇到过同一堆烦心事： 切工具就要切终端、切配置，上下文各跑各的； 没买某家官方订阅，CLI 根本没法直接连本地 Ollama 或自己的 Key； 往云端发公司代码，总担心 .env、Token 或内网地址不小心带出去； 团队想统一做权限、审批和费用统...",
-            "originalUrl": "https://www.oschina.net/news/504489",
-            "publishedAt": "2026-12-23T06:56:02.000Z",
+            "id": "cnblogs_561fd6899e86da",
+            "title": "张高兴的大模型开发实战：（九）使用 Deep Agents 让智能体自己做计划、派任务 - 张高兴",
+            "sourceId": "cnblogs",
+            "sourceName": "博客园",
+            "author": "张高兴",
+            "summary": "目录基础概念什么是 Deep Agents环境搭建与配置安装 Ollama安装 Deep Agents创建第一个智能体任务规划构建电脑体检应用定义工具记录工具调用定义子智能体创建主智能体运行程序总结 在之前的博客中，介绍过使用 LangGraph 构建多智能体应用。使用 LangGraph 时，需要",
+            "originalUrl": "https://www.cnblogs.com/zhanggaoxing/p/24074666",
+            "publishedAt": "2026-12-25T02:40:00.000Z",
             "likes": null,
             "replies": null,
             "views": null,
             "tags": [
-              "Claude Code",
-              "Codex",
-              "Gemini CLI",
-              "Aider",
-              "Claude",
-              "Gemini"
+              "Llama",
+              "网站开发",
+              "AI Agent",
+              "实战"
+            ]
+          },
+          {
+            "id": "cnblogs_38bdb632d95f6c",
+            "title": "华为openEuler系统部署DeepSeek大模型指南 - Johny_Zhao",
+            "sourceId": "cnblogs",
+            "sourceName": "博客园",
+            "author": "Johny_Zhao",
+            "summary": "openEuler 本地部署 DeepSeek 全流程指南。覆盖三条路线：Ollama（通用推荐）、vLLM（GPU/高并发/容器化）、昇腾 NPU + MindIE（华为昇腾官方路线），并补充 OpenWebUI、oeDeploy 一键部署、安全加固与排错。 适用系统：openEuler 22.0",
+            "originalUrl": "https://www.cnblogs.com/Johny-zhao/p/24074086",
+            "publishedAt": "2026-12-25T01:57:00.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "DeepSeek",
+              "Llama",
+              "独立开发",
+              "后端开发",
+              "推荐"
             ]
           },
           {
@@ -284,6 +303,22 @@
             ]
           },
           {
+            "id": "v2ex_1267570",
+            "title": "明年可能真的是软件公司的生死之年了，锻炼身体吧各位。",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "qxmqh",
+            "summary": "今早公司开了一次会，我们公司本身就是一家小公司。 目前主做硬件集成 和软件开发，工厂智能制造，化工，能源行业都有涉及， 但是回款很难，今年做的几个项目都不好回款，目前老板说已经准备起诉了。 关键是现在大模型的能力非常强，之前的客户，现在稍微懂点业务的，都能用 workbuddy 自己搞出来小系统了 虽然不是很完美，但是强在人家懂业务，做出来的东西非常贴合自己的工厂使用习惯。 那作为研发公司，软件公司，你还能提供什么价…",
+            "originalUrl": "https://www.v2ex.com/t/1267570",
+            "publishedAt": "2026-12-25T06:01:02.000Z",
+            "likes": null,
+            "replies": 84,
+            "views": null,
+            "tags": [
+              "程序员"
+            ]
+          },
+          {
             "id": "v2ex_1267256",
             "title": "还是想不通中国企业为什么要开源大模型？",
             "sourceId": "v2ex",
@@ -301,47 +336,30 @@
               "免费",
               "问与答"
             ]
-          },
-          {
-            "id": "v2ex_1267137",
-            "title": "6.3Astra 你们都用哪个推理档位？",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "chillwind",
-            "summary": "之前一直用高，但感觉上次重置后额度降了不够用。昨天已经用了最后一张重置卡，额度一天就用掉 30%多。",
-            "originalUrl": "https://www.v2ex.com/t/1267137",
-            "publishedAt": "2026-12-24T01:19:53.000Z",
-            "likes": null,
-            "replies": 103,
-            "views": null,
-            "tags": [
-              "GPT",
-              "额度",
-              "OpenAI"
-            ]
-          },
-          {
-            "id": "v2ex_1267423",
-            "title": "说真的: 没牌了, 差距越来越大了",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "iintothewind",
-            "summary": "- CloseAI 除了 Ada 后面还有更大更强的模型, 关键这才过去了没几天啊 - A/ opus 5.6 以后的模型封杀所有预训练任务 - Google 模型下饺子, 早就不说是 gemini 几点几版本号了 - 就连消费级算力的开源阵营 Meta 出的 muse-glimmer-30b 性能也开始超越 qwen 系 - 而国模这边自从 11 月开始, 线上模型发布无论是发布速度还是性能都跟 SOTA 模型差距…",
-            "originalUrl": "https://www.v2ex.com/t/1267423",
-            "publishedAt": "2026-12-24T23:23:05.000Z",
-            "likes": null,
-            "replies": 72,
-            "views": null,
-            "tags": [
-              "Claude",
-              "Gemini",
-              "Qwen",
-              "开源项目",
-              "程序员"
-            ]
           }
         ],
         "devPractices": [
+          {
+            "id": "v2ex_1267656",
+            "title": "做了一个给中文内容和 AI Agent 用的 Markdown 剪藏服务，复盘 4 个后端与插件踩坑点（附 V2EX 30 天 Plus）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "kllb520",
+            "summary": "在 V2EX 潜水多年，来 `/go/create` 交一份作业。过去一年多一直在维护 **Clip2MD**（ https://clip2.md ），初衷很朴素：中文互联网的大量一手资料锁在公众号、小红书、B 站、小宇宙播客里，自己用 Obsidian 和 Claude Code / Cursor 时，每次复制粘贴都要手工清广告、补图床、扒逐字稿，索性把采集、转写、存储和远程 MCP 串成了一套服务。 功能列表网上…",
+            "originalUrl": "https://www.v2ex.com/t/1267656",
+            "publishedAt": "2026-12-25T09:37:02.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Cursor",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "踩坑"
+            ]
+          },
           {
             "id": "v2ex_1267440",
             "title": "一个新兴论坛社区，给独立开发者免费建产品页和专属讨论区，谷歌收录快",
@@ -424,27 +442,6 @@
               "Cline",
               "Roo Code",
               "Gemini CLI"
-            ]
-          },
-          {
-            "id": "v2ex_1267144",
-            "title": "Gemini4 Neon 和 GPT6.3Astra 谁写代码更强一点？",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "Strive123456",
-            "summary": "大佬们，之前一直用 Codex，给我的感觉是会降智偶尔还不说“人话”，后来换 Antigravity 了 Gemini4 Neon 模型，用了一段时间感觉很强，没降智，写需求基本一遍过。GPT6.3Astra 出来之后也没用过，想问问都用过的大佬们，Gemini4 Neon 和 GPT6.3Astra 谁写代码更强一点？",
-            "originalUrl": "https://www.v2ex.com/t/1267144",
-            "publishedAt": "2026-12-24T01:36:14.000Z",
-            "likes": null,
-            "replies": 85,
-            "views": null,
-            "tags": [
-              "Antigravity",
-              "Codex",
-              "GPT",
-              "Gemini",
-              "AI 编程实战",
-              "OpenAI"
             ]
           }
         ],
@@ -455,19 +452,9 @@
             "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
             "url": "https://github.com/openclaw/openclaw",
             "language": "TypeScript",
-            "stars": 396748,
+            "stars": 396779,
             "latestVersion": "v2026.12.20",
             "category": "AI Agent"
-          },
-          {
-            "id": "github_langgenius_dify",
-            "name": "langgenius/dify",
-            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
-            "url": "https://github.com/langgenius/dify",
-            "language": "Python",
-            "stars": 163672,
-            "latestVersion": "1.21.0",
-            "category": "AI 自动化工具"
           },
           {
             "id": "github_anomalyco_opencode",
@@ -475,9 +462,29 @@
             "description": "The open source coding agent.",
             "url": "https://github.com/anomalyco/opencode",
             "language": "Rust",
-            "stars": 236013,
+            "stars": 236155,
             "latestVersion": "v2.6.7",
             "category": "AI 编程工具"
+          },
+          {
+            "id": "github_langgenius_dify",
+            "name": "langgenius/dify",
+            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
+            "url": "https://github.com/langgenius/dify",
+            "language": "Python",
+            "stars": 163696,
+            "latestVersion": "1.21.1",
+            "category": "AI 自动化工具"
+          },
+          {
+            "id": "github_browser-use_browser-use",
+            "name": "browser-use/browser-use",
+            "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+            "url": "https://github.com/browser-use/browser-use",
+            "language": "Python",
+            "stars": 124311,
+            "latestVersion": "1.0.12",
+            "category": "AI Agent"
           },
           {
             "id": "github_openai_codex",
@@ -485,22 +492,33 @@
             "description": "Coding agent that runs in your terminal",
             "url": "https://github.com/openai/codex",
             "language": "Rust",
-            "stars": 139930,
+            "stars": 139997,
             "latestVersion": "rust-v0.180.0",
-            "category": "AI 编程工具"
-          },
-          {
-            "id": "github_anthropics_claude-code",
-            "name": "anthropics/claude-code",
-            "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows…",
-            "url": "https://github.com/anthropics/claude-code",
-            "language": "TypeScript",
-            "stars": 160346,
-            "latestVersion": "v2.1.358",
             "category": "AI 编程工具"
           }
         ],
         "worthReading": [
+          {
+            "id": "v2ex_1267656",
+            "title": "做了一个给中文内容和 AI Agent 用的 Markdown 剪藏服务，复盘 4 个后端与插件踩坑点（附 V2EX 30 天 Plus）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "kllb520",
+            "summary": "在 V2EX 潜水多年，来 `/go/create` 交一份作业。过去一年多一直在维护 **Clip2MD**（ https://clip2.md ），初衷很朴素：中文互联网的大量一手资料锁在公众号、小红书、B 站、小宇宙播客里，自己用 Obsidian 和 Claude Code / Cursor 时，每次复制粘贴都要手工清广告、补图床、扒逐字稿，索性把采集、转写、存储和远程 MCP 串成了一套服务。 功能列表网上…",
+            "originalUrl": "https://www.v2ex.com/t/1267656",
+            "publishedAt": "2026-12-25T09:37:02.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Cursor",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "踩坑"
+            ]
+          },
           {
             "id": "v2ex_1267440",
             "title": "一个新兴论坛社区，给独立开发者免费建产品页和专属讨论区，谷歌收录快",
@@ -583,27 +601,6 @@
               "Cline",
               "Roo Code",
               "Gemini CLI"
-            ]
-          },
-          {
-            "id": "v2ex_1267112",
-            "title": "[Hooxi] 程序员被裁后自己创业做了个 AI 中转站，送 50 位 V 友每人 5 元体验额度，GPT 低至 0.6 折，Claude 低至 0.8 折",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "zmq175",
-            "summary": "各位 V 友好，前段时间被裁了，寻思着与其继续投简历，不如自己折腾点东西试试，于是就有了这个中转站。 也算是失业程序员的第一次创业了，不知道能不能养活自己哈哈。 🔗 https://hooxi.co 目前支持 GPT、Claude、Gemini、DeepSeek，CC、Codex、Gemini CLI 都能用。 简单报个价： GPT-6.2 系列低至 0.6 折 GPT-6.3 Astra 0.8 折 Claude…",
-            "originalUrl": "https://www.v2ex.com/t/1267112",
-            "publishedAt": "2026-12-23T16:36:21.000Z",
-            "likes": null,
-            "replies": 6,
-            "views": null,
-            "tags": [
-              "Codex",
-              "Gemini CLI",
-              "GPT",
-              "Claude",
-              "Gemini",
-              "DeepSeek"
             ]
           }
         ]
