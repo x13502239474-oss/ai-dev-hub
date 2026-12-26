@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-25T18:42:03.527Z",
+  "updatedAt": "2026-12-26T01:07:25.371Z",
   "latestDate": "2026-12-26",
   "digests": [
     {
       "date": "2026-12-26",
-      "generatedAt": "2026-12-25T18:42:03.527Z",
+      "generatedAt": "2026-12-26T01:07:25.371Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 171 条真实社区帖子与 51 个开源项目自动汇总生成。",
+      "notice": "基于 175 条真实社区帖子与 51 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 171,
-        "recent48hCount": 171,
+        "totalPostsEvaluated": 175,
+        "recent48hCount": 175,
         "sourcesCount": 9,
         "projectsCount": 5
       },
@@ -48,11 +48,30 @@
             "publishedAt": "2026-12-24T15:00:00.000Z",
             "likes": 11,
             "replies": 2,
-            "views": 13036,
+            "views": 13046,
             "tags": [
               "对比",
               "实战",
               "blog"
+            ]
+          },
+          {
+            "id": "v2ex_1267566",
+            "title": "有哪些第三方平台购买 deepseek token 值得推荐?",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "cirenbucunzai",
+            "summary": "一直在用 deepseek，一个月下来也得几百块消费，我看到有人写过 opencode 我没用过不知道怎么样，还有哪些第三方的平台值得推荐吗?",
+            "originalUrl": "https://www.v2ex.com/t/1267566",
+            "publishedAt": "2026-12-25T05:55:02.000Z",
+            "likes": null,
+            "replies": 54,
+            "views": null,
+            "tags": [
+              "OpenCode",
+              "DeepSeek",
+              "推荐",
+              "程序员"
             ]
           },
           {
@@ -111,25 +130,6 @@
               "额度",
               "OpenAI"
             ]
-          },
-          {
-            "id": "v2ex_1267566",
-            "title": "有哪些第三方平台购买 deepseek token 值得推荐?",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "cirenbucunzai",
-            "summary": "一直在用 deepseek，一个月下来也得几百块消费，我看到有人写过 opencode 我没用过不知道怎么样，还有哪些第三方的平台值得推荐吗?",
-            "originalUrl": "https://www.v2ex.com/t/1267566",
-            "publishedAt": "2026-12-25T05:55:02.000Z",
-            "likes": null,
-            "replies": 36,
-            "views": null,
-            "tags": [
-              "OpenCode",
-              "DeepSeek",
-              "推荐",
-              "程序员"
-            ]
           }
         ],
         "toolUpdates": [
@@ -144,7 +144,7 @@
             "publishedAt": "2026-12-25T16:52:15.000Z",
             "likes": 0,
             "replies": 0,
-            "views": 38,
+            "views": 85,
             "tags": [
               "Codex",
               "GPT",
@@ -164,7 +164,7 @@
             "originalUrl": "https://www.v2ex.com/t/1267707",
             "publishedAt": "2026-12-25T14:50:14.000Z",
             "likes": null,
-            "replies": 0,
+            "replies": 1,
             "views": null,
             "tags": [
               "Claude Code",
@@ -207,7 +207,7 @@
             "publishedAt": "2026-12-25T10:33:21.000Z",
             "likes": 0,
             "replies": 0,
-            "views": 49,
+            "views": 73,
             "tags": [
               "Claude Code",
               "Claude",
@@ -289,10 +289,10 @@
             "originalUrl": "https://www.v2ex.com/t/1267570",
             "publishedAt": "2026-12-25T06:01:02.000Z",
             "likes": null,
-            "replies": 109,
+            "replies": 115,
             "views": null,
             "tags": [
-              "程序员"
+              "职场话题"
             ]
           },
           {
@@ -345,7 +345,7 @@
             "publishedAt": "2026-12-25T16:52:15.000Z",
             "likes": 0,
             "replies": 0,
-            "views": 38,
+            "views": 85,
             "tags": [
               "Codex",
               "GPT",
@@ -365,7 +365,7 @@
             "originalUrl": "https://www.v2ex.com/t/1267707",
             "publishedAt": "2026-12-25T14:50:14.000Z",
             "likes": null,
-            "replies": 0,
+            "replies": 1,
             "views": null,
             "tags": [
               "Claude Code",
@@ -408,7 +408,7 @@
             "publishedAt": "2026-12-25T10:33:21.000Z",
             "likes": 0,
             "replies": 0,
-            "views": 49,
+            "views": 73,
             "tags": [
               "Claude Code",
               "Claude",
@@ -447,18 +447,8 @@
             "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
             "url": "https://github.com/openclaw/openclaw",
             "language": "TypeScript",
-            "stars": 396796,
-            "latestVersion": "v2026.12.20",
-            "category": "AI Agent"
-          },
-          {
-            "id": "github_browser-use_browser-use",
-            "name": "browser-use/browser-use",
-            "description": "Stealth browser infrastructure for AI agents.",
-            "url": "https://github.com/browser-use/browser-use",
-            "language": "Python",
-            "stars": 124337,
-            "latestVersion": "1.0.12",
+            "stars": 396810,
+            "latestVersion": "v2026.12.21",
             "category": "AI Agent"
           },
           {
@@ -467,9 +457,19 @@
             "description": "The open source coding agent.",
             "url": "https://github.com/anomalyco/opencode",
             "language": "Rust",
-            "stars": 236275,
+            "stars": 236346,
             "latestVersion": "v2.6.7",
             "category": "AI 编程工具"
+          },
+          {
+            "id": "github_modelcontextprotocol_servers",
+            "name": "modelcontextprotocol/servers",
+            "description": "Model Context Protocol Reference Servers",
+            "url": "https://github.com/modelcontextprotocol/servers",
+            "language": "TypeScript",
+            "stars": 93181,
+            "latestVersion": "v2.10.0",
+            "category": "MCP Servers"
           },
           {
             "id": "github_langgenius_dify",
@@ -477,19 +477,19 @@
             "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
             "url": "https://github.com/langgenius/dify",
             "language": "Python",
-            "stars": 163708,
+            "stars": 163714,
             "latestVersion": "1.21.1",
             "category": "AI 自动化工具"
           },
           {
-            "id": "github_vercel_ai",
-            "name": "vercel/ai",
-            "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
-            "url": "https://github.com/vercel/ai",
-            "language": "TypeScript",
-            "stars": 28730,
-            "latestVersion": "@ai-sdk/vue@3.0.353",
-            "category": "AI 编程框架"
+            "id": "github_browser-use_browser-use",
+            "name": "browser-use/browser-use",
+            "description": "Stealth browser infrastructure for AI agents.",
+            "url": "https://github.com/browser-use/browser-use",
+            "language": "Python",
+            "stars": 124361,
+            "latestVersion": "1.0.12",
+            "category": "AI Agent"
           }
         ],
         "worthReading": [
@@ -504,7 +504,7 @@
             "publishedAt": "2026-12-25T16:52:15.000Z",
             "likes": 0,
             "replies": 0,
-            "views": 38,
+            "views": 85,
             "tags": [
               "Codex",
               "GPT",
@@ -524,7 +524,7 @@
             "originalUrl": "https://www.v2ex.com/t/1267707",
             "publishedAt": "2026-12-25T14:50:14.000Z",
             "likes": null,
-            "replies": 0,
+            "replies": 1,
             "views": null,
             "tags": [
               "Claude Code",
@@ -567,7 +567,7 @@
             "publishedAt": "2026-12-25T10:33:21.000Z",
             "likes": 0,
             "replies": 0,
-            "views": 49,
+            "views": 73,
             "tags": [
               "Claude Code",
               "Claude",
