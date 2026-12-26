@@ -1,21 +1,38 @@
 {
-  "updatedAt": "2026-12-26T17:39:28.740Z",
+  "updatedAt": "2026-12-26T21:44:17.619Z",
   "latestDate": "2026-12-27",
   "digests": [
     {
       "date": "2026-12-27",
-      "generatedAt": "2026-12-26T17:39:28.740Z",
+      "generatedAt": "2026-12-26T21:44:17.618Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 156 条真实社区帖子与 52 个开源项目自动汇总生成。",
+      "notice": "基于 158 条真实社区帖子与 52 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 156,
-        "recent48hCount": 156,
+        "totalPostsEvaluated": 158,
+        "recent48hCount": 158,
         "sourcesCount": 8,
         "projectsCount": 5
       },
       "sections": {
         "hotDiscussions": [
+          {
+            "id": "csdn_173052852",
+            "title": "llama.cpp完全指南_CPU推理大模型",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "倔强的石头_",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/2302_78391795/article/details/173052852",
+            "publishedAt": "2026-12-26T17:00:00.000Z",
+            "likes": 26,
+            "replies": 20,
+            "views": 8000,
+            "tags": [
+              "Llama",
+              "blog"
+            ]
+          },
           {
             "id": "v2ex_1267722",
             "title": "现在有些中转是真不老实啊",
@@ -110,22 +127,6 @@
               "额度",
               "OpenAI"
             ]
-          },
-          {
-            "id": "v2ex_1267570",
-            "title": "明年可能真的是软件公司的生死之年了，锻炼身体吧各位。",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "qxmqh",
-            "summary": "今早公司开了一次会，我们公司本身就是一家小公司。 目前主做硬件集成 和软件开发，工厂智能制造，化工，能源行业都有涉及， 但是回款很难，今年做的几个项目都不好回款，目前老板说已经准备起诉了。 关键是现在大模型的能力非常强，之前的客户，现在稍微懂点业务的，都能用 workbuddy 自己搞出来小系统了 虽然不是很完美，但是强在人家懂业务，做出来的东西非常贴合自己的工厂使用习惯。 那作为研发公司，软件公司，你还能提供什么价…",
-            "originalUrl": "https://www.v2ex.com/t/1267570",
-            "publishedAt": "2026-12-25T06:01:02.000Z",
-            "likes": null,
-            "replies": 115,
-            "views": null,
-            "tags": [
-              "职场话题"
-            ]
           }
         ],
         "toolUpdates": [
@@ -182,7 +183,7 @@
             "publishedAt": "2026-12-26T05:08:17.000Z",
             "likes": 1,
             "replies": 0,
-            "views": 88,
+            "views": 94,
             "tags": [
               "Antigravity",
               "Codex",
@@ -277,6 +278,23 @@
             ]
           },
           {
+            "id": "csdn_173052852",
+            "title": "llama.cpp完全指南_CPU推理大模型",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "倔强的石头_",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/2302_78391795/article/details/173052852",
+            "publishedAt": "2026-12-26T17:00:00.000Z",
+            "likes": 26,
+            "replies": 20,
+            "views": 8000,
+            "tags": [
+              "Llama",
+              "blog"
+            ]
+          },
+          {
             "id": "cnblogs_38bdb632d95f6c",
             "title": "华为openEuler系统部署DeepSeek大模型指南 - Johny_Zhao",
             "sourceId": "cnblogs",
@@ -310,25 +328,6 @@
             "views": null,
             "tags": [
               "职场话题"
-            ]
-          },
-          {
-            "id": "infoq_5e5a7d8161c6a7",
-            "title": "超一年没手写代码，团队连长期路线图都取消了！Claude Code 之父公开最新AI编程工作流",
-            "sourceId": "infoq",
-            "sourceName": "InfoQ 中文",
-            "author": "李冬梅",
-            "summary": "点击查看原文>",
-            "originalUrl": "https://www.infoq.cn/article/53f1kVyZty9TVfMJLMFO",
-            "publishedAt": "2026-12-25T15:21:09.000Z",
-            "likes": null,
-            "replies": null,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Claude",
-              "AI 编程实战",
-              "AI 自动化"
             ]
           }
         ],
@@ -386,7 +385,7 @@
             "publishedAt": "2026-12-26T08:56:06.000Z",
             "likes": 0,
             "replies": 0,
-            "views": 38,
+            "views": 43,
             "tags": [
               "GPT",
               "DeepSeek",
@@ -407,7 +406,7 @@
             "publishedAt": "2026-12-26T05:08:17.000Z",
             "likes": 1,
             "replies": 0,
-            "views": 88,
+            "views": 94,
             "tags": [
               "Antigravity",
               "Codex",
@@ -446,9 +445,29 @@
             "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
             "url": "https://github.com/openclaw/openclaw",
             "language": "TypeScript",
-            "stars": 396857,
+            "stars": 396871,
             "latestVersion": "v2026.12.21",
             "category": "AI Agent"
+          },
+          {
+            "id": "github_anthropics_claude-code",
+            "name": "anthropics/claude-code",
+            "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows…",
+            "url": "https://github.com/anthropics/claude-code",
+            "language": "TypeScript",
+            "stars": 160563,
+            "latestVersion": "v2.1.358",
+            "category": "AI 编程工具"
+          },
+          {
+            "id": "github_anomalyco_opencode",
+            "name": "anomalyco/opencode",
+            "description": "The open source coding agent.",
+            "url": "https://github.com/anomalyco/opencode",
+            "language": "Rust",
+            "stars": 236606,
+            "latestVersion": "v2.6.7",
+            "category": "AI 编程工具"
           },
           {
             "id": "hellogithub_c6d4a68068334beda3b47e4a8bc63e91",
@@ -461,34 +480,14 @@
             "category": "开发工具"
           },
           {
-            "id": "github_anomalyco_opencode",
-            "name": "anomalyco/opencode",
-            "description": "The open source coding agent.",
-            "url": "https://github.com/anomalyco/opencode",
-            "language": "Rust",
-            "stars": 236556,
-            "latestVersion": "v2.6.7",
-            "category": "AI 编程工具"
-          },
-          {
             "id": "github_browser-use_browser-use",
             "name": "browser-use/browser-use",
             "description": "Stealth browser infrastructure for AI agents.",
             "url": "https://github.com/browser-use/browser-use",
             "language": "Python",
-            "stars": 124416,
+            "stars": 124426,
             "latestVersion": "1.0.12",
             "category": "AI Agent"
-          },
-          {
-            "id": "github_langgenius_dify",
-            "name": "langgenius/dify",
-            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
-            "url": "https://github.com/langgenius/dify",
-            "language": "Python",
-            "stars": 163752,
-            "latestVersion": "1.21.1",
-            "category": "AI 自动化工具"
           }
         ],
         "worthReading": [
@@ -545,7 +544,7 @@
             "publishedAt": "2026-12-26T08:56:06.000Z",
             "likes": 0,
             "replies": 0,
-            "views": 38,
+            "views": 43,
             "tags": [
               "GPT",
               "DeepSeek",
@@ -566,7 +565,7 @@
             "publishedAt": "2026-12-26T05:08:17.000Z",
             "likes": 1,
             "replies": 0,
-            "views": 88,
+            "views": 94,
             "tags": [
               "Antigravity",
               "Codex",

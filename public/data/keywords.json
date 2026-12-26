@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-26T17:39:28.742Z",
+  "updatedAt": "2026-12-26T21:44:17.620Z",
   "trending": [
     {
       "keyword": "GPT",
-      "count": 187
+      "count": 188
     },
     {
       "keyword": "AI Agent",
@@ -31,7 +31,7 @@
     },
     {
       "keyword": "Gemini",
-      "count": 87
+      "count": 88
     },
     {
       "keyword": "沸点",
@@ -54,12 +54,12 @@
       "count": 60
     },
     {
-      "keyword": "网站开发",
+      "keyword": "后端开发",
       "count": 56
     },
     {
-      "keyword": "后端开发",
-      "count": 55
+      "keyword": "网站开发",
+      "count": 56
     },
     {
       "keyword": "开源",
@@ -82,6 +82,10 @@
       "count": 42
     },
     {
+      "keyword": "blog",
+      "count": 41
+    },
+    {
       "keyword": "DeepSeek",
       "count": 41
     },
@@ -91,10 +95,6 @@
     },
     {
       "keyword": "程序员",
-      "count": 39
-    },
-    {
-      "keyword": "推广",
       "count": 39
     }
   ],

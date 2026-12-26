@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:39:28.685Z",
+  "updatedAt": "2026-12-26T21:44:17.576Z",
   "models": [
     {
       "id": "gpt",
@@ -17,7 +17,7 @@
         "o4-mini",
         "gpt"
       ],
-      "postCount": 187
+      "postCount": 188
     },
     {
       "id": "claude",
@@ -41,7 +41,7 @@
         "gemini 3",
         "google ai studio"
       ],
-      "postCount": 88
+      "postCount": 89
     },
     {
       "id": "deepseek",
@@ -137,7 +137,7 @@
         "llama 4",
         "ollama"
       ],
-      "postCount": 9
+      "postCount": 10
     },
     {
       "id": "mistral",
@@ -167,7 +167,7 @@
         "本地部署",
         "vllm"
       ],
-      "postCount": 177
+      "postCount": 179
     }
   ]
 }
