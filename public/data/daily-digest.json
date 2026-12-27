@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-27T05:36:24.140Z",
+  "updatedAt": "2026-12-27T13:05:39.925Z",
   "latestDate": "2026-12-27",
   "digests": [
     {
       "date": "2026-12-27",
-      "generatedAt": "2026-12-27T05:36:24.140Z",
+      "generatedAt": "2026-12-27T13:05:39.925Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 164 条真实社区帖子与 52 个开源项目自动汇总生成。",
+      "notice": "基于 152 条真实社区帖子与 52 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 164,
-        "recent48hCount": 164,
+        "totalPostsEvaluated": 152,
+        "recent48hCount": 152,
         "sourcesCount": 7,
         "projectsCount": 5
       },
@@ -25,9 +25,9 @@
             "summary": "希望寻找一位擅长AI辅助编程、有独立开发能力、靠谱且愿意长期合作的技术搭档。 一、合作方向 微信小程序、Web应用及管理后台开发。 利用AI快速将商业想法转化为可上线、可运营的产品。 快速开发MVP，验证市场需求，持续优化和迭代。 探索AI自动化及传统行业数字化应用。 二、希望你具备的能力 熟练使用Cursor、Claude Code、Codex等AI编程工具中的一种或多种，并将AI深度融入日常开",
             "originalUrl": "https://eleduck.com/posts/qzfRzX",
             "publishedAt": "2026-12-27T02:45:43.798Z",
-            "likes": 1,
-            "replies": 19,
-            "views": 180,
+            "likes": 2,
+            "replies": 28,
+            "views": 562,
             "tags": [
               "Claude Code",
               "Codex",
@@ -35,6 +35,27 @@
               "Claude",
               "AI 编程实战",
               "网站开发"
+            ]
+          },
+          {
+            "id": "v2ex_1267951",
+            "title": "总结一下 claude 被封后，这半个月的损失",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "chirsxp",
+            "summary": "1.claude 订阅费还有 3 周，大概 150U 被没收； 2.买了 gpt 订阅 500U； 3.minimax,订阅费 469R; 4.自己开一个账号 20U； 5.找印尼小哥，90U； 6.找韩国 KYC50R。 7.接码平台，5U 左右吧。 8.Cursor 内充值 500U 的 API。 合计 8940。 关键，还没恢复。 我只能说，现在能有个稳定的 claude 号，且行且珍惜吧。",
+            "originalUrl": "https://www.v2ex.com/t/1267951",
+            "publishedAt": "2026-12-27T07:31:36.000Z",
+            "likes": null,
+            "replies": 32,
+            "views": null,
+            "tags": [
+              "Cursor",
+              "GPT",
+              "Claude",
+              "MiniMax",
+              "AI 编程实战",
+              "订阅"
             ]
           },
           {
@@ -47,11 +68,29 @@
             "originalUrl": "https://blog.csdn.net/2302_78391795/article/details/173052852",
             "publishedAt": "2026-12-26T17:00:00.000Z",
             "likes": 26,
-            "replies": 20,
-            "views": 8213,
+            "replies": 21,
+            "views": 8253,
             "tags": [
               "Llama",
               "blog"
+            ]
+          },
+          {
+            "id": "v2ex_1267866",
+            "title": "deepseek harness 越开发问题越多",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "coefu",
+            "summary": "感觉现在问题都收敛不住了，不知道测试是怎么做的。界面的 gui 设计也是各种拉胯。",
+            "originalUrl": "https://www.v2ex.com/t/1267866",
+            "publishedAt": "2026-12-26T14:23:20.000Z",
+            "likes": null,
+            "replies": 46,
+            "views": null,
+            "tags": [
+              "DeepSeek",
+              "问题",
+              "Local LLM"
             ]
           },
           {
@@ -75,62 +114,88 @@
             ]
           },
           {
-            "id": "v2ex_1267566",
-            "title": "有哪些第三方平台购买 deepseek token 值得推荐?",
+            "id": "v2ex_1267861",
+            "title": "0.006 一张的 gpt-image 生图大家需要吗",
             "sourceId": "v2ex",
             "sourceName": "V2EX",
-            "author": "cirenbucunzai",
-            "summary": "一直在用 deepseek，一个月下来也得几百块消费，我看到有人写过 opencode 我没用过不知道怎么样，还有哪些第三方的平台值得推荐吗?",
-            "originalUrl": "https://www.v2ex.com/t/1267566",
-            "publishedAt": "2026-12-25T05:55:02.000Z",
+            "author": "lscho",
+            "summary": "https://www.damaomao.cc 注册后留 ID 送 50 张生图额度 同时也有原生 4k 通道和 gemini-nano-banana-3 可选",
+            "originalUrl": "https://www.v2ex.com/t/1267861",
+            "publishedAt": "2026-12-26T14:18:10.000Z",
             "likes": null,
-            "replies": 54,
+            "replies": 89,
             "views": null,
             "tags": [
-              "OpenCode",
-              "DeepSeek",
-              "推荐",
-              "程序员"
-            ]
-          },
-          {
-            "id": "v2ex_1267866",
-            "title": "deepseek harness 越开发问题越多",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "coefu",
-            "summary": "感觉现在问题都收敛不住了，不知道测试是怎么做的。界面的 gui 设计也是各种拉胯。",
-            "originalUrl": "https://www.v2ex.com/t/1267866",
-            "publishedAt": "2026-12-26T14:23:20.000Z",
-            "likes": null,
-            "replies": 26,
-            "views": null,
-            "tags": [
-              "DeepSeek",
-              "问题",
-              "Local LLM"
-            ]
-          },
-          {
-            "id": "v2ex_1267571",
-            "title": "Anthropic 收书、又销毁，到底要干嘛？",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "survive113",
-            "summary": "在东亚收书 850 多吨，然后拆掉书脊，扫描完就销毁原件。达里奥这还搞什么“知识禁运”，我越来越觉得这完全是一个宗教公司了——为自己的偏执和所谓“信仰”做尽坏事，以安全之名打压其他公司，真希望 AI 圈的马太效应能慢一点。 还记得第一次用 Claude 的惊艳，现在怎么全干这些……",
-            "originalUrl": "https://www.v2ex.com/t/1267571",
-            "publishedAt": "2026-12-25T06:04:09.000Z",
-            "likes": null,
-            "replies": 77,
-            "views": null,
-            "tags": [
-              "Claude",
-              "AI Agent",
-              "AI Agent 智能体"
+              "GPT",
+              "Gemini",
+              "额度",
+              "推广"
             ]
           }
         ],
         "toolUpdates": [
+          {
+            "id": "v2ex_1267970",
+            "title": "独立开发出海 2 周实测：做了 98 个 GEO 页面，今天用 ChatGPT 测了 20 个问题，为什么只有 1 个拿了全屏独占推荐卡？（附真实数据复盘）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "shua6715",
+            "summary": "做了一个面向 Claude / ChatGPT / Cursor / Bolt.new 的远程托管创意 MCP 服务 **Idea Grasp**（一个 URL 接入 83 个 AI 视频/生图/配音/音乐/3D 工具，按量付费、0 月租）。 上线刚满 2 周，目前 Ahrefs **DR 2**（64 个外链域名），站内一共写了 **98 个公开 SEO / GEO 页面**（对比页、模型实测页、各客户端接入指南、…",
+            "originalUrl": "https://www.v2ex.com/t/1267970",
+            "publishedAt": "2026-12-27T09:48:24.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Cursor",
+              "其他工具",
+              "GPT",
+              "Claude",
+              "AI 编程实战",
+              "SaaS 产品"
+            ]
+          },
+          {
+            "id": "cnblogs_5f6a91d9884346",
+            "title": "568 篇论文、347 个开源项目：我做了一份智能体开发环境（ADE）全景合集 - SkySeraph",
+            "sourceId": "cnblogs",
+            "sourceName": "博客园",
+            "author": "SkySeraph",
+            "summary": "一、IDE 正在变成别的东西 2024 年，SWE-agent 把大模型称作\"一种需要专属接口的新终端用户\"；到 2026 年，Warp 自称\"从终端诞生的智能体开发环境\"，Cursor 和 Claude Code 已经是很多人每天开工的地方，Orca、T3-Code 这类多智能体工作台一茬茬冒出来",
+            "originalUrl": "https://www.cnblogs.com/skyseraph/p/24091539",
+            "publishedAt": "2026-12-27T08:41:00.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Cursor",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent"
+            ]
+          },
+          {
+            "id": "v2ex_1267951",
+            "title": "总结一下 claude 被封后，这半个月的损失",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "chirsxp",
+            "summary": "1.claude 订阅费还有 3 周，大概 150U 被没收； 2.买了 gpt 订阅 500U； 3.minimax,订阅费 469R; 4.自己开一个账号 20U； 5.找印尼小哥，90U； 6.找韩国 KYC50R。 7.接码平台，5U 左右吧。 8.Cursor 内充值 500U 的 API。 合计 8940。 关键，还没恢复。 我只能说，现在能有个稳定的 claude 号，且行且珍惜吧。",
+            "originalUrl": "https://www.v2ex.com/t/1267951",
+            "publishedAt": "2026-12-27T07:31:36.000Z",
+            "likes": null,
+            "replies": 32,
+            "views": null,
+            "tags": [
+              "Cursor",
+              "GPT",
+              "Claude",
+              "MiniMax",
+              "AI 编程实战",
+              "订阅"
+            ]
+          },
           {
             "id": "v2ex_1267862",
             "title": "做了个离线 CLI，帮 Codex、Claude Code 和 Cursor 排查 MCP 和技能配置",
@@ -172,72 +237,29 @@
               "Claude",
               "Gemini"
             ]
-          },
-          {
-            "id": "juejin_7723178707301761075",
-            "title": "Claude 号被封了，我用 agy 手搓了个开源平替 3D Builds（还接上了 Codex）",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "ZzT",
-            "summary": "Claude 封号后用 agy 零依赖开源了一套 3D Builds 平替：单文件网页模拟 CoreXY 打印与装配，并接入本机 agy/codex 只读对话生成水密 STL。",
-            "originalUrl": "https://juejin.cn/post/7723178707301761075",
-            "publishedAt": "2026-12-26T05:08:17.000Z",
-            "likes": 1,
-            "replies": 0,
-            "views": 94,
-            "tags": [
-              "Antigravity",
-              "Codex",
-              "Claude",
-              "AI 编程实战",
-              "网站开发",
-              "人工智能"
-            ]
-          },
-          {
-            "id": "juejin_7723117772741738536",
-            "title": "OpenAI 也给 Codex 划了禁区：原创 MIDI 一律不写，关掉新插件也没用——6 条证据 + 5 条自查",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "afumu",
-            "summary": "OpenAI 的 Sound 上线第二天，Codex 开始拒写原创 MIDI 和五线谱，关掉插件也没用。6 条证据，加 5 条今天就能测的自查。",
-            "originalUrl": "https://juejin.cn/post/7723117772741738536",
-            "publishedAt": "2026-12-25T16:52:15.000Z",
-            "likes": 0,
-            "replies": 0,
-            "views": 85,
-            "tags": [
-              "Codex",
-              "GPT",
-              "AI 编程实战",
-              "OpenAI",
-              "ChatGPT",
-              "AIGC"
-            ]
-          },
-          {
-            "id": "v2ex_1267707",
-            "title": "[开源] kiro 掉 claude 模型 改了几天的 Kiro 反代，多号连跑 30 多小时没掉，缓存 90%或者自定义",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "LinyiAPI",
-            "summary": "改了好几天，把 Kiro 掉 claude 模型解决了好像 开出来给兄弟们测一测。 ## 现在的情况 - 我自己挂了好几个号，连续跑了 30 多个小时，一个没掉包括万分号可以跑满 - 可以导入 CC Switch 用，也可以直接当中转接 Claude Code / Codex ## 能干什么 - 授权自己的 Kiro 号：Google / GitHub 登录、Builder ID、IdC 都行，也能一键导入 Kiro…",
-            "originalUrl": "https://www.v2ex.com/t/1267707",
-            "publishedAt": "2026-12-25T14:50:14.000Z",
-            "likes": null,
-            "replies": 1,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Codex",
-              "其他工具",
-              "Claude",
-              "AI 编程实战",
-              "开源项目"
-            ]
           }
         ],
         "modelDiscussions": [
+          {
+            "id": "cnblogs_5f6a91d9884346",
+            "title": "568 篇论文、347 个开源项目：我做了一份智能体开发环境（ADE）全景合集 - SkySeraph",
+            "sourceId": "cnblogs",
+            "sourceName": "博客园",
+            "author": "SkySeraph",
+            "summary": "一、IDE 正在变成别的东西 2024 年，SWE-agent 把大模型称作\"一种需要专属接口的新终端用户\"；到 2026 年，Warp 自称\"从终端诞生的智能体开发环境\"，Cursor 和 Claude Code 已经是很多人每天开工的地方，Orca、T3-Code 这类多智能体工作台一茬茬冒出来",
+            "originalUrl": "https://www.cnblogs.com/skyseraph/p/24091539",
+            "publishedAt": "2026-12-27T08:41:00.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Cursor",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent"
+            ]
+          },
           {
             "id": "oschina_55beb196041b99",
             "title": "MateOne v0.3.0 发布：13MB 开源多智能体工作台，免命令行一键运行、统一纳管 30 款 CLI 与真实 MCP，内置圆明园 3D 建模实战",
@@ -269,69 +291,117 @@
             "originalUrl": "https://blog.csdn.net/2302_78391795/article/details/173052852",
             "publishedAt": "2026-12-26T17:00:00.000Z",
             "likes": 26,
-            "replies": 20,
-            "views": 8213,
+            "replies": 21,
+            "views": 8253,
             "tags": [
               "Llama",
               "blog"
             ]
           },
           {
-            "id": "infoq_5e5a7d8161c6a7",
-            "title": "超一年没手写代码，团队连长期路线图都取消了！Claude Code 之父公开最新AI编程工作流",
-            "sourceId": "infoq",
-            "sourceName": "InfoQ 中文",
-            "author": "李冬梅",
-            "summary": "点击查看原文>",
-            "originalUrl": "https://www.infoq.cn/article/53f1kVyZty9TVfMJLMFO",
-            "publishedAt": "2026-12-25T15:21:09.000Z",
+            "id": "eleduck_qzfRzX",
+            "title": "寻找AI原生全栈开发者",
+            "sourceId": "eleduck",
+            "sourceName": "电鸭社区",
+            "author": "131****9555",
+            "summary": "希望寻找一位擅长AI辅助编程、有独立开发能力、靠谱且愿意长期合作的技术搭档。 一、合作方向 微信小程序、Web应用及管理后台开发。 利用AI快速将商业想法转化为可上线、可运营的产品。 快速开发MVP，验证市场需求，持续优化和迭代。 探索AI自动化及传统行业数字化应用。 二、希望你具备的能力 熟练使用Cursor、Claude Code、Codex等AI编程工具中的一种或多种，并将AI深度融入日常开",
+            "originalUrl": "https://eleduck.com/posts/qzfRzX",
+            "publishedAt": "2026-12-27T02:45:43.798Z",
+            "likes": 2,
+            "replies": 28,
+            "views": 562,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "Claude",
+              "AI 编程实战",
+              "网站开发"
+            ]
+          },
+          {
+            "id": "v2ex_1267861",
+            "title": "0.006 一张的 gpt-image 生图大家需要吗",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "lscho",
+            "summary": "https://www.damaomao.cc 注册后留 ID 送 50 张生图额度 同时也有原生 4k 通道和 gemini-nano-banana-3 可选",
+            "originalUrl": "https://www.v2ex.com/t/1267861",
+            "publishedAt": "2026-12-26T14:18:10.000Z",
+            "likes": null,
+            "replies": 89,
+            "views": null,
+            "tags": [
+              "GPT",
+              "Gemini",
+              "额度",
+              "推广"
+            ]
+          }
+        ],
+        "devPractices": [
+          {
+            "id": "v2ex_1267970",
+            "title": "独立开发出海 2 周实测：做了 98 个 GEO 页面，今天用 ChatGPT 测了 20 个问题，为什么只有 1 个拿了全屏独占推荐卡？（附真实数据复盘）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "shua6715",
+            "summary": "做了一个面向 Claude / ChatGPT / Cursor / Bolt.new 的远程托管创意 MCP 服务 **Idea Grasp**（一个 URL 接入 83 个 AI 视频/生图/配音/音乐/3D 工具，按量付费、0 月租）。 上线刚满 2 周，目前 Ahrefs **DR 2**（64 个外链域名），站内一共写了 **98 个公开 SEO / GEO 页面**（对比页、模型实测页、各客户端接入指南、…",
+            "originalUrl": "https://www.v2ex.com/t/1267970",
+            "publishedAt": "2026-12-27T09:48:24.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Cursor",
+              "其他工具",
+              "GPT",
+              "Claude",
+              "AI 编程实战",
+              "SaaS 产品"
+            ]
+          },
+          {
+            "id": "cnblogs_5f6a91d9884346",
+            "title": "568 篇论文、347 个开源项目：我做了一份智能体开发环境（ADE）全景合集 - SkySeraph",
+            "sourceId": "cnblogs",
+            "sourceName": "博客园",
+            "author": "SkySeraph",
+            "summary": "一、IDE 正在变成别的东西 2024 年，SWE-agent 把大模型称作\"一种需要专属接口的新终端用户\"；到 2026 年，Warp 自称\"从终端诞生的智能体开发环境\"，Cursor 和 Claude Code 已经是很多人每天开工的地方，Orca、T3-Code 这类多智能体工作台一茬茬冒出来",
+            "originalUrl": "https://www.cnblogs.com/skyseraph/p/24091539",
+            "publishedAt": "2026-12-27T08:41:00.000Z",
             "likes": null,
             "replies": null,
             "views": null,
             "tags": [
               "Claude Code",
+              "Cursor",
               "Claude",
               "AI 编程实战",
-              "AI 自动化"
+              "AI Agent"
             ]
           },
           {
-            "id": "v2ex_1267570",
-            "title": "明年可能真的是软件公司的生死之年了，锻炼身体吧各位。",
+            "id": "v2ex_1267951",
+            "title": "总结一下 claude 被封后，这半个月的损失",
             "sourceId": "v2ex",
             "sourceName": "V2EX",
-            "author": "qxmqh",
-            "summary": "今早公司开了一次会，我们公司本身就是一家小公司。 目前主做硬件集成 和软件开发，工厂智能制造，化工，能源行业都有涉及， 但是回款很难，今年做的几个项目都不好回款，目前老板说已经准备起诉了。 关键是现在大模型的能力非常强，之前的客户，现在稍微懂点业务的，都能用 workbuddy 自己搞出来小系统了 虽然不是很完美，但是强在人家懂业务，做出来的东西非常贴合自己的工厂使用习惯。 那作为研发公司，软件公司，你还能提供什么价…",
-            "originalUrl": "https://www.v2ex.com/t/1267570",
-            "publishedAt": "2026-12-25T06:01:02.000Z",
+            "author": "chirsxp",
+            "summary": "1.claude 订阅费还有 3 周，大概 150U 被没收； 2.买了 gpt 订阅 500U； 3.minimax,订阅费 469R; 4.自己开一个账号 20U； 5.找印尼小哥，90U； 6.找韩国 KYC50R。 7.接码平台，5U 左右吧。 8.Cursor 内充值 500U 的 API。 合计 8940。 关键，还没恢复。 我只能说，现在能有个稳定的 claude 号，且行且珍惜吧。",
+            "originalUrl": "https://www.v2ex.com/t/1267951",
+            "publishedAt": "2026-12-27T07:31:36.000Z",
             "likes": null,
-            "replies": 115,
+            "replies": 32,
             "views": null,
             "tags": [
-              "职场话题"
+              "Cursor",
+              "GPT",
+              "Claude",
+              "MiniMax",
+              "AI 编程实战",
+              "订阅"
             ]
           },
-          {
-            "id": "csdn_173007061",
-            "title": "GPUWorks 接入 Kubernetes 实战，复用空闲 GPU 部署 Qwen3-8B",
-            "sourceId": "csdn",
-            "sourceName": "CSDN",
-            "author": "三掌柜666",
-            "summary": "",
-            "originalUrl": "https://blog.csdn.net/CC1991_/article/details/173007061",
-            "publishedAt": "2026-12-26T00:00:00.000Z",
-            "likes": 7,
-            "replies": 0,
-            "views": 4298,
-            "tags": [
-              "Qwen",
-              "产品部署",
-              "实战",
-              "blog"
-            ]
-          }
-        ],
-        "devPractices": [
           {
             "id": "v2ex_1267862",
             "title": "做了个离线 CLI，帮 Codex、Claude Code 和 Cursor 排查 MCP 和技能配置",
@@ -372,69 +442,6 @@
               "其他工具",
               "Claude",
               "Gemini"
-            ]
-          },
-          {
-            "id": "juejin_7723236085778120746",
-            "title": "02-Prompt 工程实战：吃透 Spring AI 1.1 提示词模板、ST4 语法、渲染器、角色消息与 7 大提示词模式",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "小小de海绵",
-            "summary": "一套业务代码如何切换 OpenAI、DeepSeek、Ollama、通义千问等模型？本文对比 ChatModel 与 ChatClient 的调用方式，讲清配置、选项、兼容端点和 Token 限额，实",
-            "originalUrl": "https://juejin.cn/post/7723236085778120746",
-            "publishedAt": "2026-12-26T08:56:06.000Z",
-            "likes": 1,
-            "replies": 0,
-            "views": 62,
-            "tags": [
-              "GPT",
-              "DeepSeek",
-              "Qwen",
-              "Llama",
-              "AI 编程实战",
-              "对比"
-            ]
-          },
-          {
-            "id": "juejin_7723178707301761075",
-            "title": "Claude 号被封了，我用 agy 手搓了个开源平替 3D Builds（还接上了 Codex）",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "ZzT",
-            "summary": "Claude 封号后用 agy 零依赖开源了一套 3D Builds 平替：单文件网页模拟 CoreXY 打印与装配，并接入本机 agy/codex 只读对话生成水密 STL。",
-            "originalUrl": "https://juejin.cn/post/7723178707301761075",
-            "publishedAt": "2026-12-26T05:08:17.000Z",
-            "likes": 1,
-            "replies": 0,
-            "views": 94,
-            "tags": [
-              "Antigravity",
-              "Codex",
-              "Claude",
-              "AI 编程实战",
-              "网站开发",
-              "人工智能"
-            ]
-          },
-          {
-            "id": "juejin_7723117772741738536",
-            "title": "OpenAI 也给 Codex 划了禁区：原创 MIDI 一律不写，关掉新插件也没用——6 条证据 + 5 条自查",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "afumu",
-            "summary": "OpenAI 的 Sound 上线第二天，Codex 开始拒写原创 MIDI 和五线谱，关掉插件也没用。6 条证据，加 5 条今天就能测的自查。",
-            "originalUrl": "https://juejin.cn/post/7723117772741738536",
-            "publishedAt": "2026-12-25T16:52:15.000Z",
-            "likes": 0,
-            "replies": 0,
-            "views": 85,
-            "tags": [
-              "Codex",
-              "GPT",
-              "AI 编程实战",
-              "OpenAI",
-              "ChatGPT",
-              "AIGC"
             ]
           }
         ],
@@ -445,29 +452,9 @@
             "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
             "url": "https://github.com/openclaw/openclaw",
             "language": "TypeScript",
-            "stars": 396888,
+            "stars": 396911,
             "latestVersion": "v2026.12.21",
             "category": "AI Agent"
-          },
-          {
-            "id": "github_openai_codex",
-            "name": "openai/codex",
-            "description": "Coding agent that runs in your terminal",
-            "url": "https://github.com/openai/codex",
-            "language": "Rust",
-            "stars": 140174,
-            "latestVersion": "rust-v0.180.0",
-            "category": "AI 编程工具"
-          },
-          {
-            "id": "github_anomalyco_opencode",
-            "name": "anomalyco/opencode",
-            "description": "The open source coding agent.",
-            "url": "https://github.com/anomalyco/opencode",
-            "language": "Rust",
-            "stars": 236663,
-            "latestVersion": "v2.6.7",
-            "category": "AI 编程工具"
           },
           {
             "id": "github_langgenius_dify",
@@ -475,22 +462,83 @@
             "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
             "url": "https://github.com/langgenius/dify",
             "language": "Python",
-            "stars": 163780,
+            "stars": 163805,
             "latestVersion": "1.21.1",
             "category": "AI 自动化工具"
           },
           {
-            "id": "github_vercel_ai",
-            "name": "vercel/ai",
-            "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
-            "url": "https://github.com/vercel/ai",
-            "language": "TypeScript",
-            "stars": 28738,
-            "latestVersion": "@ai-sdk/vue@3.0.354",
+            "id": "github_anomalyco_opencode",
+            "name": "anomalyco/opencode",
+            "description": "The open source coding agent.",
+            "url": "https://github.com/anomalyco/opencode",
+            "language": "Rust",
+            "stars": 236761,
+            "latestVersion": "v2.6.7",
+            "category": "AI 编程工具"
+          },
+          {
+            "id": "github_langchain-ai_langgraph",
+            "name": "langchain-ai/langgraph",
+            "description": "Build resilient agents.",
+            "url": "https://github.com/langchain-ai/langgraph",
+            "language": "Python",
+            "stars": 46856,
+            "latestVersion": "1.3.6",
             "category": "AI 编程框架"
+          },
+          {
+            "id": "github_openai_codex",
+            "name": "openai/codex",
+            "description": "Coding agent that runs in your terminal",
+            "url": "https://github.com/openai/codex",
+            "language": "Rust",
+            "stars": 140229,
+            "latestVersion": "rust-v0.180.0",
+            "category": "AI 编程工具"
           }
         ],
         "worthReading": [
+          {
+            "id": "v2ex_1267970",
+            "title": "独立开发出海 2 周实测：做了 98 个 GEO 页面，今天用 ChatGPT 测了 20 个问题，为什么只有 1 个拿了全屏独占推荐卡？（附真实数据复盘）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "shua6715",
+            "summary": "做了一个面向 Claude / ChatGPT / Cursor / Bolt.new 的远程托管创意 MCP 服务 **Idea Grasp**（一个 URL 接入 83 个 AI 视频/生图/配音/音乐/3D 工具，按量付费、0 月租）。 上线刚满 2 周，目前 Ahrefs **DR 2**（64 个外链域名），站内一共写了 **98 个公开 SEO / GEO 页面**（对比页、模型实测页、各客户端接入指南、…",
+            "originalUrl": "https://www.v2ex.com/t/1267970",
+            "publishedAt": "2026-12-27T09:48:24.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Cursor",
+              "其他工具",
+              "GPT",
+              "Claude",
+              "AI 编程实战",
+              "SaaS 产品"
+            ]
+          },
+          {
+            "id": "cnblogs_5f6a91d9884346",
+            "title": "568 篇论文、347 个开源项目：我做了一份智能体开发环境（ADE）全景合集 - SkySeraph",
+            "sourceId": "cnblogs",
+            "sourceName": "博客园",
+            "author": "SkySeraph",
+            "summary": "一、IDE 正在变成别的东西 2024 年，SWE-agent 把大模型称作\"一种需要专属接口的新终端用户\"；到 2026 年，Warp 自称\"从终端诞生的智能体开发环境\"，Cursor 和 Claude Code 已经是很多人每天开工的地方，Orca、T3-Code 这类多智能体工作台一茬茬冒出来",
+            "originalUrl": "https://www.cnblogs.com/skyseraph/p/24091539",
+            "publishedAt": "2026-12-27T08:41:00.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Cursor",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent"
+            ]
+          },
           {
             "id": "v2ex_1267862",
             "title": "做了个离线 CLI，帮 Codex、Claude Code 和 Cursor 排查 MCP 和技能配置",
@@ -544,7 +592,7 @@
             "publishedAt": "2026-12-26T08:56:06.000Z",
             "likes": 1,
             "replies": 0,
-            "views": 62,
+            "views": 73,
             "tags": [
               "GPT",
               "DeepSeek",
@@ -552,48 +600,6 @@
               "Llama",
               "AI 编程实战",
               "对比"
-            ]
-          },
-          {
-            "id": "juejin_7723178707301761075",
-            "title": "Claude 号被封了，我用 agy 手搓了个开源平替 3D Builds（还接上了 Codex）",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "ZzT",
-            "summary": "Claude 封号后用 agy 零依赖开源了一套 3D Builds 平替：单文件网页模拟 CoreXY 打印与装配，并接入本机 agy/codex 只读对话生成水密 STL。",
-            "originalUrl": "https://juejin.cn/post/7723178707301761075",
-            "publishedAt": "2026-12-26T05:08:17.000Z",
-            "likes": 1,
-            "replies": 0,
-            "views": 94,
-            "tags": [
-              "Antigravity",
-              "Codex",
-              "Claude",
-              "AI 编程实战",
-              "网站开发",
-              "人工智能"
-            ]
-          },
-          {
-            "id": "juejin_7723117772741738536",
-            "title": "OpenAI 也给 Codex 划了禁区：原创 MIDI 一律不写，关掉新插件也没用——6 条证据 + 5 条自查",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "afumu",
-            "summary": "OpenAI 的 Sound 上线第二天，Codex 开始拒写原创 MIDI 和五线谱，关掉插件也没用。6 条证据，加 5 条今天就能测的自查。",
-            "originalUrl": "https://juejin.cn/post/7723117772741738536",
-            "publishedAt": "2026-12-25T16:52:15.000Z",
-            "likes": 0,
-            "replies": 0,
-            "views": 85,
-            "tags": [
-              "Codex",
-              "GPT",
-              "AI 编程实战",
-              "OpenAI",
-              "ChatGPT",
-              "AIGC"
             ]
           }
         ]

@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-27T05:36:24.141Z",
+  "updatedAt": "2026-12-27T13:05:39.925Z",
   "trending": [
     {
       "keyword": "AI Agent",
-      "count": 197
+      "count": 206
     },
     {
       "keyword": "GPT",
-      "count": 192
-    },
-    {
-      "keyword": "AI 编程实战",
-      "count": 190
+      "count": 202
     },
     {
       "keyword": "Claude",
-      "count": 188
+      "count": 199
+    },
+    {
+      "keyword": "AI 编程实战",
+      "count": 198
     },
     {
       "keyword": "开源项目",
@@ -23,66 +23,70 @@
     },
     {
       "keyword": "分享",
-      "count": 114
+      "count": 116
     },
     {
       "keyword": "Codex",
-      "count": 107
+      "count": 109
     },
     {
       "keyword": "沸点",
-      "count": 89
+      "count": 95
     },
     {
       "keyword": "Gemini",
-      "count": 89
+      "count": 92
     },
     {
       "keyword": "人工智能",
-      "count": 76
+      "count": 78
+    },
+    {
+      "keyword": "问题",
+      "count": 72
     },
     {
       "keyword": "分享创造",
       "count": 68
     },
     {
-      "keyword": "问题",
-      "count": 68
-    },
-    {
       "keyword": "Claude Code",
-      "count": 62
+      "count": 66
     },
     {
       "keyword": "网站开发",
-      "count": 60
+      "count": 62
     },
     {
       "keyword": "后端开发",
-      "count": 58
+      "count": 59
+    },
+    {
+      "keyword": "大模型生态圈",
+      "count": 56
     },
     {
       "keyword": "开源",
       "count": 55
     },
     {
-      "keyword": "大模型生态圈",
-      "count": 51
-    },
-    {
       "keyword": "OpenAI",
-      "count": 49
+      "count": 50
     },
     {
       "keyword": "blog",
-      "count": 43
+      "count": 46
     },
     {
       "keyword": "额度",
-      "count": 43
+      "count": 45
     },
     {
       "keyword": "DeepSeek",
+      "count": 45
+    },
+    {
+      "keyword": "订阅",
       "count": 42
     },
     {
@@ -90,12 +94,8 @@
       "count": 42
     },
     {
-      "keyword": "订阅",
-      "count": 41
-    },
-    {
       "keyword": "推广",
-      "count": 40
+      "count": 41
     }
   ],
   "suggestedKeywords": [
