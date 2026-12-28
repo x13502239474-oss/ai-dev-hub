@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-28T01:00:02.510Z",
+  "updatedAt": "2026-12-28T11:16:37.824Z",
   "latestDate": "2026-12-28",
   "digests": [
     {
       "date": "2026-12-28",
-      "generatedAt": "2026-12-28T01:00:02.510Z",
+      "generatedAt": "2026-12-28T11:16:37.824Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 151 条真实社区帖子与 89 个开源项目自动汇总生成。",
+      "notice": "基于 156 条真实社区帖子与 90 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 151,
-        "recent48hCount": 151,
-        "sourcesCount": 7,
+        "totalPostsEvaluated": 156,
+        "recent48hCount": 156,
+        "sourcesCount": 8,
         "projectsCount": 5
       },
       "sections": {
@@ -26,8 +26,8 @@
             "originalUrl": "https://eleduck.com/posts/qzfRzX",
             "publishedAt": "2026-12-27T02:45:43.798Z",
             "likes": 2,
-            "replies": 31,
-            "views": 929,
+            "replies": 34,
+            "views": 1318,
             "tags": [
               "Claude Code",
               "Codex",
@@ -113,24 +113,87 @@
             ]
           },
           {
-            "id": "csdn_172950119",
-            "title": "大模型训练实战：数据处理、预训练、参数高效微调与强化学习",
-            "sourceId": "csdn",
-            "sourceName": "CSDN",
-            "author": "大鹏的NLP博客",
+            "id": "v2ex_1268083",
+            "title": "dsh 桌面版目前如何，比 zcode，minimax code 如何？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "junwind",
             "summary": "",
-            "originalUrl": "https://blog.csdn.net/philosophyatmath/article/details/172950119",
-            "publishedAt": "2026-12-26T09:00:00.000Z",
-            "likes": 4,
-            "replies": 0,
-            "views": 1148,
+            "originalUrl": "https://www.v2ex.com/t/1268083",
+            "publishedAt": "2026-12-28T02:05:20.000Z",
+            "likes": null,
+            "replies": 64,
+            "views": null,
             "tags": [
-              "实战",
-              "blog"
+              "MiniMax",
+              "程序员"
             ]
           }
         ],
         "toolUpdates": [
+          {
+            "id": "v2ex_1268264",
+            "title": "做了个免费的 AI 订阅 163 国官方比价 + 浏览器纯本地 API 测速 / ChatGPT Session 解析工具（含免鉴权 MCP）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "lonegunman",
+            "summary": "平时自己和朋友同时用 ChatGPT Plus、Claude Code、Cursor 和各家模型 API，每次续费或者换模型的时候都很头疼： 1. 不同国家 Apple App Store 官方定价差 10%–25%，每次都要现查汇率和含税口径； 2. 到底买 $20/月 套餐还是按量调 API 划算，算上 Prompt Caching 经常懒得手算； 3. 换 OpenAI 兼容中转接口时，晚高峰首字延迟 TTFT…",
+            "originalUrl": "https://www.v2ex.com/t/1268264",
+            "publishedAt": "2026-12-28T09:26:01.000Z",
+            "likes": null,
+            "replies": 1,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Cursor",
+              "GPT",
+              "Claude",
+              "AI 编程实战",
+              "MCP"
+            ]
+          },
+          {
+            "id": "v2ex_1268252",
+            "title": "用 Rust + PostgreSQL 17 写了个跨机器团队与 AI Agent 协作空间 OwlSpace，适配 Cloudflare Serverless 缩容到零与单机自托管",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "wh1isper",
+            "summary": "![OwlSpace — One board for people and agents](https://owlspace.app/og-image.png) 这半年和几个朋友一起折腾项目，除了写代码，像整理测试反馈、查资料、核对运营数据和写交付文档这些活，基本都在让各台机器上的 Agent（Claude Code、Codex、Gemini CLI、OpenCode 或托管 Agent）分担。 单人单机的时候开几个…",
+            "originalUrl": "https://www.v2ex.com/t/1268252",
+            "publishedAt": "2026-12-28T09:10:18.000Z",
+            "likes": null,
+            "replies": 2,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "OpenCode",
+              "Gemini CLI",
+              "Claude",
+              "Gemini"
+            ]
+          },
+          {
+            "id": "juejin_7724012861504323624",
+            "title": "你的 Claude 额度到 1 月 4 日早上都只算一半：哪些人拿不到，Codex 那边每天在重置",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "afumu",
+            "summary": "Claude 用量到 1 月 4 日 08:00 只算一半，Codex 圣诞连着重置三次，Antigravity 平安夜也送了一次。谁有份、谁不算，全换算成北京时间。",
+            "originalUrl": "https://juejin.cn/post/7724012861504323624",
+            "publishedAt": "2026-12-28T05:01:09.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 140,
+            "tags": [
+              "Antigravity",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "额度"
+            ]
+          },
           {
             "id": "v2ex_1267970",
             "title": "独立开发出海 2 周实测：做了 98 个 GEO 页面，今天用 ChatGPT 测了 20 个问题，为什么只有 1 个拿了全屏独占推荐卡？（附真实数据复盘）",
@@ -170,69 +233,6 @@
               "Claude",
               "AI 编程实战",
               "AI Agent"
-            ]
-          },
-          {
-            "id": "v2ex_1267951",
-            "title": "总结一下 claude 被封后，这半个月的损失",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "chirsxp",
-            "summary": "1.claude 订阅费还有 3 周，大概 150U 被没收； 2.买了 gpt 订阅 500U； 3.minimax,订阅费 469R; 4.自己开一个账号 20U； 5.找印尼小哥，90U； 6.找韩国 KYC50R。 7.接码平台，5U 左右吧。 8.Cursor 内充值 500U 的 API。 合计 8940。 关键，还没恢复。 我只能说，现在能有个稳定的 claude 号，且行且珍惜吧。",
-            "originalUrl": "https://www.v2ex.com/t/1267951",
-            "publishedAt": "2026-12-27T07:31:36.000Z",
-            "likes": null,
-            "replies": 44,
-            "views": null,
-            "tags": [
-              "Cursor",
-              "GPT",
-              "Claude",
-              "MiniMax",
-              "AI 编程实战",
-              "订阅"
-            ]
-          },
-          {
-            "id": "v2ex_1267862",
-            "title": "做了个离线 CLI，帮 Codex、Claude Code 和 Cursor 排查 MCP 和技能配置",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "simonguo",
-            "summary": "我在用多个 AI 编程工具时遇到一个小问题。同名技能装在两个位置，平时很难注意到。另一个常见情况是 node 明明装好了，MCP 还是启动不了，原因可能是第一个参数指向了已经移动的脚本。 于是做了 Agent Doctor。它会把问题定位到配置文件、服务名或技能目录。默认只读，不会执行配置里的命令，也不会连接 MCP 服务。 想先看看效果，可以用内置示例，不读个人配置。 npx --yes github:simong…",
-            "originalUrl": "https://www.v2ex.com/t/1267862",
-            "publishedAt": "2026-12-26T14:19:45.000Z",
-            "likes": null,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Codex",
-              "Cursor",
-              "Claude",
-              "AI 编程实战",
-              "AI Agent"
-            ]
-          },
-          {
-            "id": "oschina_55beb196041b99",
-            "title": "MateOne v0.3.0 发布：13MB 开源多智能体工作台，免命令行一键运行、统一纳管 30 款 CLI 与真实 MCP，内置圆明园 3D 建模实战",
-            "sourceId": "oschina",
-            "sourceName": "开源中国 OSCHINA",
-            "author": null,
-            "summary": "MateOne v0.3.0 现已正式发布！项目采用 Apache-2.0 开源协议，前后端（Rust 执行面 + Java 21 企业控制面）同仓开源，个人单机零 Java 直接可用，零遥测、不强制登录，并已同步提供 GitHub + Gitee 双源发布与 Ed25519 签名自动更新。 随着 Claude Code、Codex、Gemini CLI、Kimi Code、Qwen Code、CodeBuddy 等…",
-            "originalUrl": "https://www.oschina.net/news/504562/mateone-0-3-0-released",
-            "publishedAt": "2026-12-26T09:33:03.000Z",
-            "likes": null,
-            "replies": null,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Codex",
-              "Gemini CLI",
-              "其他工具",
-              "Claude",
-              "Gemini"
             ]
           }
         ],
@@ -258,24 +258,24 @@
             ]
           },
           {
-            "id": "oschina_55beb196041b99",
-            "title": "MateOne v0.3.0 发布：13MB 开源多智能体工作台，免命令行一键运行、统一纳管 30 款 CLI 与真实 MCP，内置圆明园 3D 建模实战",
-            "sourceId": "oschina",
-            "sourceName": "开源中国 OSCHINA",
-            "author": null,
-            "summary": "MateOne v0.3.0 现已正式发布！项目采用 Apache-2.0 开源协议，前后端（Rust 执行面 + Java 21 企业控制面）同仓开源，个人单机零 Java 直接可用，零遥测、不强制登录，并已同步提供 GitHub + Gitee 双源发布与 Ed25519 签名自动更新。 随着 Claude Code、Codex、Gemini CLI、Kimi Code、Qwen Code、CodeBuddy 等…",
-            "originalUrl": "https://www.oschina.net/news/504562/mateone-0-3-0-released",
-            "publishedAt": "2026-12-26T09:33:03.000Z",
-            "likes": null,
-            "replies": null,
-            "views": null,
+            "id": "eleduck_qzfRzX",
+            "title": "寻找AI原生全栈开发者",
+            "sourceId": "eleduck",
+            "sourceName": "电鸭社区",
+            "author": "131****9555",
+            "summary": "希望寻找一位擅长AI辅助编程、有独立开发能力、靠谱且愿意长期合作的技术搭档。 一、合作方向 微信小程序、Web应用及管理后台开发。 利用AI快速将商业想法转化为可上线、可运营的产品。 快速开发MVP，验证市场需求，持续优化和迭代。 探索AI自动化及传统行业数字化应用。 二、希望你具备的能力 熟练使用Cursor、Claude Code、Codex等AI编程工具中的一种或多种，并将AI深度融入日常开",
+            "originalUrl": "https://eleduck.com/posts/qzfRzX",
+            "publishedAt": "2026-12-27T02:45:43.798Z",
+            "likes": 2,
+            "replies": 34,
+            "views": 1318,
             "tags": [
               "Claude Code",
               "Codex",
-              "Gemini CLI",
-              "其他工具",
+              "Cursor",
               "Claude",
-              "Gemini"
+              "AI 编程实战",
+              "网站开发"
             ]
           },
           {
@@ -296,47 +296,105 @@
             ]
           },
           {
-            "id": "eleduck_qzfRzX",
-            "title": "寻找AI原生全栈开发者",
-            "sourceId": "eleduck",
-            "sourceName": "电鸭社区",
-            "author": "131****9555",
-            "summary": "希望寻找一位擅长AI辅助编程、有独立开发能力、靠谱且愿意长期合作的技术搭档。 一、合作方向 微信小程序、Web应用及管理后台开发。 利用AI快速将商业想法转化为可上线、可运营的产品。 快速开发MVP，验证市场需求，持续优化和迭代。 探索AI自动化及传统行业数字化应用。 二、希望你具备的能力 熟练使用Cursor、Claude Code、Codex等AI编程工具中的一种或多种，并将AI深度融入日常开",
-            "originalUrl": "https://eleduck.com/posts/qzfRzX",
-            "publishedAt": "2026-12-27T02:45:43.798Z",
-            "likes": 2,
-            "replies": 31,
-            "views": 929,
+            "id": "v2ex_1268083",
+            "title": "dsh 桌面版目前如何，比 zcode，minimax code 如何？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "junwind",
+            "summary": "",
+            "originalUrl": "https://www.v2ex.com/t/1268083",
+            "publishedAt": "2026-12-28T02:05:20.000Z",
+            "likes": null,
+            "replies": 64,
+            "views": null,
             "tags": [
-              "Claude Code",
-              "Codex",
-              "Cursor",
-              "Claude",
-              "AI 编程实战",
-              "网站开发"
+              "MiniMax",
+              "程序员"
             ]
           },
           {
-            "id": "v2ex_1267861",
-            "title": "0.006 一张的 gpt-image 生图大家需要吗",
+            "id": "v2ex_1268067",
+            "title": "1.2 折 deepseek-v4.1-flash-1214，新号送 5¥测试，首充 10 ¥ 再送 10¥",
             "sourceId": "v2ex",
             "sourceName": "V2EX",
-            "author": "lscho",
-            "summary": "https://www.damaomao.cc 注册后留 ID 送 50 张生图额度 同时也有原生 4k 通道和 gemini-nano-banana-3 可选",
-            "originalUrl": "https://www.v2ex.com/t/1267861",
-            "publishedAt": "2026-12-26T14:18:10.000Z",
+            "author": "aimuz",
+            "summary": "https://v2ex.com/t/1264013 https://v2ex.com/t/1264800 经过多轮测试与调优，平台目前已趋于稳定，现开启一波亏本推广以进行大流量压测。所有渠道均接入正规平台（主要为 Fireworks、DeepInfra、Modal 等正价上游，全面保障高并发下的稳定性、原始输出质量与数据隐私安全。 **绝对零数据保留** 本次推广福利如下： - 新用户注册后留下 ID，直接赠送 5…",
+            "originalUrl": "https://www.v2ex.com/t/1268067",
+            "publishedAt": "2026-12-28T01:46:28.000Z",
             "likes": null,
-            "replies": 89,
+            "replies": 61,
             "views": null,
             "tags": [
-              "GPT",
-              "Gemini",
-              "额度",
+              "DeepSeek",
+              "后端开发",
               "推广"
             ]
           }
         ],
         "devPractices": [
+          {
+            "id": "v2ex_1268264",
+            "title": "做了个免费的 AI 订阅 163 国官方比价 + 浏览器纯本地 API 测速 / ChatGPT Session 解析工具（含免鉴权 MCP）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "lonegunman",
+            "summary": "平时自己和朋友同时用 ChatGPT Plus、Claude Code、Cursor 和各家模型 API，每次续费或者换模型的时候都很头疼： 1. 不同国家 Apple App Store 官方定价差 10%–25%，每次都要现查汇率和含税口径； 2. 到底买 $20/月 套餐还是按量调 API 划算，算上 Prompt Caching 经常懒得手算； 3. 换 OpenAI 兼容中转接口时，晚高峰首字延迟 TTFT…",
+            "originalUrl": "https://www.v2ex.com/t/1268264",
+            "publishedAt": "2026-12-28T09:26:01.000Z",
+            "likes": null,
+            "replies": 1,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Cursor",
+              "GPT",
+              "Claude",
+              "AI 编程实战",
+              "MCP"
+            ]
+          },
+          {
+            "id": "v2ex_1268252",
+            "title": "用 Rust + PostgreSQL 17 写了个跨机器团队与 AI Agent 协作空间 OwlSpace，适配 Cloudflare Serverless 缩容到零与单机自托管",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "wh1isper",
+            "summary": "![OwlSpace — One board for people and agents](https://owlspace.app/og-image.png) 这半年和几个朋友一起折腾项目，除了写代码，像整理测试反馈、查资料、核对运营数据和写交付文档这些活，基本都在让各台机器上的 Agent（Claude Code、Codex、Gemini CLI、OpenCode 或托管 Agent）分担。 单人单机的时候开几个…",
+            "originalUrl": "https://www.v2ex.com/t/1268252",
+            "publishedAt": "2026-12-28T09:10:18.000Z",
+            "likes": null,
+            "replies": 2,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "OpenCode",
+              "Gemini CLI",
+              "Claude",
+              "Gemini"
+            ]
+          },
+          {
+            "id": "juejin_7724012861504323624",
+            "title": "你的 Claude 额度到 1 月 4 日早上都只算一半：哪些人拿不到，Codex 那边每天在重置",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "afumu",
+            "summary": "Claude 用量到 1 月 4 日 08:00 只算一半，Codex 圣诞连着重置三次，Antigravity 平安夜也送了一次。谁有份、谁不算，全换算成北京时间。",
+            "originalUrl": "https://juejin.cn/post/7724012861504323624",
+            "publishedAt": "2026-12-28T05:01:09.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 140,
+            "tags": [
+              "Antigravity",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "额度"
+            ]
+          },
           {
             "id": "v2ex_1267970",
             "title": "独立开发出海 2 周实测：做了 98 个 GEO 页面，今天用 ChatGPT 测了 20 个问题，为什么只有 1 个拿了全屏独占推荐卡？（附真实数据复盘）",
@@ -377,72 +435,39 @@
               "AI 编程实战",
               "AI Agent"
             ]
-          },
-          {
-            "id": "v2ex_1267951",
-            "title": "总结一下 claude 被封后，这半个月的损失",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "chirsxp",
-            "summary": "1.claude 订阅费还有 3 周，大概 150U 被没收； 2.买了 gpt 订阅 500U； 3.minimax,订阅费 469R; 4.自己开一个账号 20U； 5.找印尼小哥，90U； 6.找韩国 KYC50R。 7.接码平台，5U 左右吧。 8.Cursor 内充值 500U 的 API。 合计 8940。 关键，还没恢复。 我只能说，现在能有个稳定的 claude 号，且行且珍惜吧。",
-            "originalUrl": "https://www.v2ex.com/t/1267951",
-            "publishedAt": "2026-12-27T07:31:36.000Z",
-            "likes": null,
-            "replies": 44,
-            "views": null,
-            "tags": [
-              "Cursor",
-              "GPT",
-              "Claude",
-              "MiniMax",
-              "AI 编程实战",
-              "订阅"
-            ]
-          },
-          {
-            "id": "v2ex_1267862",
-            "title": "做了个离线 CLI，帮 Codex、Claude Code 和 Cursor 排查 MCP 和技能配置",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "simonguo",
-            "summary": "我在用多个 AI 编程工具时遇到一个小问题。同名技能装在两个位置，平时很难注意到。另一个常见情况是 node 明明装好了，MCP 还是启动不了，原因可能是第一个参数指向了已经移动的脚本。 于是做了 Agent Doctor。它会把问题定位到配置文件、服务名或技能目录。默认只读，不会执行配置里的命令，也不会连接 MCP 服务。 想先看看效果，可以用内置示例，不读个人配置。 npx --yes github:simong…",
-            "originalUrl": "https://www.v2ex.com/t/1267862",
-            "publishedAt": "2026-12-26T14:19:45.000Z",
-            "likes": null,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Codex",
-              "Cursor",
-              "Claude",
-              "AI 编程实战",
-              "AI Agent"
-            ]
-          },
-          {
-            "id": "oschina_55beb196041b99",
-            "title": "MateOne v0.3.0 发布：13MB 开源多智能体工作台，免命令行一键运行、统一纳管 30 款 CLI 与真实 MCP，内置圆明园 3D 建模实战",
-            "sourceId": "oschina",
-            "sourceName": "开源中国 OSCHINA",
-            "author": null,
-            "summary": "MateOne v0.3.0 现已正式发布！项目采用 Apache-2.0 开源协议，前后端（Rust 执行面 + Java 21 企业控制面）同仓开源，个人单机零 Java 直接可用，零遥测、不强制登录，并已同步提供 GitHub + Gitee 双源发布与 Ed25519 签名自动更新。 随着 Claude Code、Codex、Gemini CLI、Kimi Code、Qwen Code、CodeBuddy 等…",
-            "originalUrl": "https://www.oschina.net/news/504562/mateone-0-3-0-released",
-            "publishedAt": "2026-12-26T09:33:03.000Z",
-            "likes": null,
-            "replies": null,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Codex",
-              "Gemini CLI",
-              "其他工具",
-              "Claude",
-              "Gemini"
-            ]
           }
         ],
         "openSourceProjects": [
+          {
+            "id": "github_openclaw_openclaw",
+            "name": "openclaw/openclaw",
+            "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+            "url": "https://github.com/openclaw/openclaw",
+            "language": "TypeScript",
+            "stars": 396961,
+            "latestVersion": "v2026.12.22",
+            "category": "AI Agent"
+          },
+          {
+            "id": "github_langgenius_dify",
+            "name": "langgenius/dify",
+            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
+            "url": "https://github.com/langgenius/dify",
+            "language": "Python",
+            "stars": 163864,
+            "latestVersion": "1.21.1",
+            "category": "AI 自动化工具"
+          },
+          {
+            "id": "github_anomalyco_opencode",
+            "name": "anomalyco/opencode",
+            "description": "The open source coding agent.",
+            "url": "https://github.com/anomalyco/opencode",
+            "language": "Rust",
+            "stars": 237068,
+            "latestVersion": "v2.6.7",
+            "category": "AI 编程工具"
+          },
           {
             "id": "hellogithub_2249bd308f184a3e98908bea2279dbf7",
             "name": "babybuddy/babybuddy",
@@ -462,39 +487,72 @@
             "stars": null,
             "latestVersion": null,
             "category": "AI 开源项目"
-          },
-          {
-            "id": "hellogithub_fc62123d14cf4b20ad3c258d775ea706",
-            "name": "blader/humanizer",
-            "description": "去除英文写作 AI 味的技能",
-            "url": "https://github.com/blader/humanizer",
-            "language": "Python",
-            "stars": null,
-            "latestVersion": null,
-            "category": "AI 开源项目"
-          },
-          {
-            "id": "hellogithub_3d9b496404df41888ae87c8de064bde6",
-            "name": "linjiejim/ohmwork",
-            "description": "动手学电子电路的交互课程",
-            "url": "https://github.com/linjiejim/ohmwork",
-            "language": "TypeScript",
-            "stars": null,
-            "latestVersion": null,
-            "category": "开发工具"
-          },
-          {
-            "id": "hellogithub_7164383f826a422481bff78f37c5befd",
-            "name": "NVIDIA/NOCA",
-            "description": "英伟达开源的电脑操作智能体",
-            "url": "https://github.com/NVIDIA/NOCA",
-            "language": "Python",
-            "stars": null,
-            "latestVersion": null,
-            "category": "AI 开源项目"
           }
         ],
         "worthReading": [
+          {
+            "id": "v2ex_1268264",
+            "title": "做了个免费的 AI 订阅 163 国官方比价 + 浏览器纯本地 API 测速 / ChatGPT Session 解析工具（含免鉴权 MCP）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "lonegunman",
+            "summary": "平时自己和朋友同时用 ChatGPT Plus、Claude Code、Cursor 和各家模型 API，每次续费或者换模型的时候都很头疼： 1. 不同国家 Apple App Store 官方定价差 10%–25%，每次都要现查汇率和含税口径； 2. 到底买 $20/月 套餐还是按量调 API 划算，算上 Prompt Caching 经常懒得手算； 3. 换 OpenAI 兼容中转接口时，晚高峰首字延迟 TTFT…",
+            "originalUrl": "https://www.v2ex.com/t/1268264",
+            "publishedAt": "2026-12-28T09:26:01.000Z",
+            "likes": null,
+            "replies": 1,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Cursor",
+              "GPT",
+              "Claude",
+              "AI 编程实战",
+              "MCP"
+            ]
+          },
+          {
+            "id": "v2ex_1268252",
+            "title": "用 Rust + PostgreSQL 17 写了个跨机器团队与 AI Agent 协作空间 OwlSpace，适配 Cloudflare Serverless 缩容到零与单机自托管",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "wh1isper",
+            "summary": "![OwlSpace — One board for people and agents](https://owlspace.app/og-image.png) 这半年和几个朋友一起折腾项目，除了写代码，像整理测试反馈、查资料、核对运营数据和写交付文档这些活，基本都在让各台机器上的 Agent（Claude Code、Codex、Gemini CLI、OpenCode 或托管 Agent）分担。 单人单机的时候开几个…",
+            "originalUrl": "https://www.v2ex.com/t/1268252",
+            "publishedAt": "2026-12-28T09:10:18.000Z",
+            "likes": null,
+            "replies": 2,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "OpenCode",
+              "Gemini CLI",
+              "Claude",
+              "Gemini"
+            ]
+          },
+          {
+            "id": "juejin_7724012861504323624",
+            "title": "你的 Claude 额度到 1 月 4 日早上都只算一半：哪些人拿不到，Codex 那边每天在重置",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "afumu",
+            "summary": "Claude 用量到 1 月 4 日 08:00 只算一半，Codex 圣诞连着重置三次，Antigravity 平安夜也送了一次。谁有份、谁不算，全换算成北京时间。",
+            "originalUrl": "https://juejin.cn/post/7724012861504323624",
+            "publishedAt": "2026-12-28T05:01:09.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 140,
+            "tags": [
+              "Antigravity",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "额度"
+            ]
+          },
           {
             "id": "v2ex_1267970",
             "title": "独立开发出海 2 周实测：做了 98 个 GEO 页面，今天用 ChatGPT 测了 20 个问题，为什么只有 1 个拿了全屏独占推荐卡？（附真实数据复盘）",
@@ -534,69 +592,6 @@
               "Claude",
               "AI 编程实战",
               "AI Agent"
-            ]
-          },
-          {
-            "id": "v2ex_1267862",
-            "title": "做了个离线 CLI，帮 Codex、Claude Code 和 Cursor 排查 MCP 和技能配置",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "simonguo",
-            "summary": "我在用多个 AI 编程工具时遇到一个小问题。同名技能装在两个位置，平时很难注意到。另一个常见情况是 node 明明装好了，MCP 还是启动不了，原因可能是第一个参数指向了已经移动的脚本。 于是做了 Agent Doctor。它会把问题定位到配置文件、服务名或技能目录。默认只读，不会执行配置里的命令，也不会连接 MCP 服务。 想先看看效果，可以用内置示例，不读个人配置。 npx --yes github:simong…",
-            "originalUrl": "https://www.v2ex.com/t/1267862",
-            "publishedAt": "2026-12-26T14:19:45.000Z",
-            "likes": null,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Codex",
-              "Cursor",
-              "Claude",
-              "AI 编程实战",
-              "AI Agent"
-            ]
-          },
-          {
-            "id": "oschina_55beb196041b99",
-            "title": "MateOne v0.3.0 发布：13MB 开源多智能体工作台，免命令行一键运行、统一纳管 30 款 CLI 与真实 MCP，内置圆明园 3D 建模实战",
-            "sourceId": "oschina",
-            "sourceName": "开源中国 OSCHINA",
-            "author": null,
-            "summary": "MateOne v0.3.0 现已正式发布！项目采用 Apache-2.0 开源协议，前后端（Rust 执行面 + Java 21 企业控制面）同仓开源，个人单机零 Java 直接可用，零遥测、不强制登录，并已同步提供 GitHub + Gitee 双源发布与 Ed25519 签名自动更新。 随着 Claude Code、Codex、Gemini CLI、Kimi Code、Qwen Code、CodeBuddy 等…",
-            "originalUrl": "https://www.oschina.net/news/504562/mateone-0-3-0-released",
-            "publishedAt": "2026-12-26T09:33:03.000Z",
-            "likes": null,
-            "replies": null,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Codex",
-              "Gemini CLI",
-              "其他工具",
-              "Claude",
-              "Gemini"
-            ]
-          },
-          {
-            "id": "juejin_7723236085778120746",
-            "title": "02-Prompt 工程实战：吃透 Spring AI 1.1 提示词模板、ST4 语法、渲染器、角色消息与 7 大提示词模式",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "小小de海绵",
-            "summary": "一套业务代码如何切换 OpenAI、DeepSeek、Ollama、通义千问等模型？本文对比 ChatModel 与 ChatClient 的调用方式，讲清配置、选项、兼容端点和 Token 限额，实",
-            "originalUrl": "https://juejin.cn/post/7723236085778120746",
-            "publishedAt": "2026-12-26T08:56:06.000Z",
-            "likes": 1,
-            "replies": 0,
-            "views": 89,
-            "tags": [
-              "GPT",
-              "DeepSeek",
-              "Qwen",
-              "Llama",
-              "AI 编程实战",
-              "对比"
             ]
           }
         ]
