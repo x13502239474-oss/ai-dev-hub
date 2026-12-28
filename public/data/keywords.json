@@ -1,101 +1,101 @@
 {
-  "updatedAt": "2026-12-28T11:16:37.825Z",
+  "updatedAt": "2026-12-28T22:22:33.220Z",
   "trending": [
     {
       "keyword": "AI Agent",
-      "count": 227
+      "count": 233
     },
     {
       "keyword": "AI 编程实战",
-      "count": 218
+      "count": 226
     },
     {
       "keyword": "GPT",
-      "count": 216
+      "count": 222
     },
     {
       "keyword": "Claude",
-      "count": 215
+      "count": 221
     },
     {
       "keyword": "开源项目",
-      "count": 138
+      "count": 145
     },
     {
       "keyword": "分享",
-      "count": 126
+      "count": 134
     },
     {
       "keyword": "Codex",
-      "count": 120
+      "count": 123
     },
     {
       "keyword": "沸点",
-      "count": 104
+      "count": 107
     },
     {
       "keyword": "Gemini",
-      "count": 97
+      "count": 102
     },
     {
       "keyword": "人工智能",
-      "count": 85
-    },
-    {
-      "keyword": "问题",
-      "count": 76
-    },
-    {
-      "keyword": "网站开发",
-      "count": 73
+      "count": 87
     },
     {
       "keyword": "Claude Code",
-      "count": 73
+      "count": 77
+    },
+    {
+      "keyword": "问题",
+      "count": 77
+    },
+    {
+      "keyword": "网站开发",
+      "count": 74
     },
     {
       "keyword": "分享创造",
-      "count": 70
+      "count": 74
     },
     {
       "keyword": "后端开发",
-      "count": 64
+      "count": 66
+    },
+    {
+      "keyword": "开源",
+      "count": 63
     },
     {
       "keyword": "大模型生态圈",
       "count": 63
     },
     {
-      "keyword": "开源",
-      "count": 62
+      "keyword": "DeepSeek",
+      "count": 54
     },
     {
       "keyword": "OpenAI",
-      "count": 53
+      "count": 54
     },
     {
       "keyword": "blog",
-      "count": 51
-    },
-    {
-      "keyword": "DeepSeek",
-      "count": 50
+      "count": 53
     },
     {
       "keyword": "额度",
       "count": 48
     },
     {
-      "keyword": "推广",
-      "count": 45
+      "keyword": "订阅",
+      "count": 46
     },
     {
-      "keyword": "订阅",
-      "count": 44
+      "keyword": "推广",
+      "count": 46
     },
     {
       "keyword": "更新",
-      "count": 44
+      "count": 45
     }
   ],
   "suggestedKeywords": [
