@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-27T19:41:52.207Z",
+  "updatedAt": "2026-12-28T01:00:02.510Z",
   "latestDate": "2026-12-28",
   "digests": [
     {
       "date": "2026-12-28",
-      "generatedAt": "2026-12-27T19:41:52.207Z",
+      "generatedAt": "2026-12-28T01:00:02.510Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 154 条真实社区帖子与 52 个开源项目自动汇总生成。",
+      "notice": "基于 151 条真实社区帖子与 89 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 154,
-        "recent48hCount": 154,
+        "totalPostsEvaluated": 151,
+        "recent48hCount": 151,
         "sourcesCount": 7,
         "projectsCount": 5
       },
@@ -26,8 +26,8 @@
             "originalUrl": "https://eleduck.com/posts/qzfRzX",
             "publishedAt": "2026-12-27T02:45:43.798Z",
             "likes": 2,
-            "replies": 27,
-            "views": 822,
+            "replies": 31,
+            "views": 929,
             "tags": [
               "Claude Code",
               "Codex",
@@ -47,7 +47,7 @@
             "originalUrl": "https://www.v2ex.com/t/1267951",
             "publishedAt": "2026-12-27T07:31:36.000Z",
             "likes": null,
-            "replies": 41,
+            "replies": 44,
             "views": null,
             "tags": [
               "Cursor",
@@ -69,7 +69,7 @@
             "publishedAt": "2026-12-26T17:00:00.000Z",
             "likes": 26,
             "replies": 21,
-            "views": 8264,
+            "views": 8277,
             "tags": [
               "Llama",
               "blog"
@@ -94,26 +94,6 @@
             ]
           },
           {
-            "id": "v2ex_1267722",
-            "title": "现在有些中转是真不老实啊",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "ccai",
-            "summary": "最近真是被一些中转整无语了。 让 Codex 换了个中转，结果发现模型好像不太对。我明明切的是 6.3a，结果用的时候感觉不对劲，就直接问它现在到底是什么模型。 好家伙，回答我是 6 版本。 我又想知道具体是哪个版本，结果就是不肯说清楚，一直含含糊糊的。 我就纳闷了，我用的到底是不是自己配置的模型？如果不是，至少说清楚吧？ 现在有些中转真的让人摸不着头脑，价格是一回事，最起码别连模型都对不上吧。 有没有 v 友也碰到…",
-            "originalUrl": "https://www.v2ex.com/t/1267722",
-            "publishedAt": "2026-12-25T20:08:13.000Z",
-            "likes": null,
-            "replies": 40,
-            "views": null,
-            "tags": [
-              "Codex",
-              "GPT",
-              "AI 编程实战",
-              "价格",
-              "OpenAI"
-            ]
-          },
-          {
             "id": "v2ex_1267861",
             "title": "0.006 一张的 gpt-image 生图大家需要吗",
             "sourceId": "v2ex",
@@ -130,6 +110,23 @@
               "Gemini",
               "额度",
               "推广"
+            ]
+          },
+          {
+            "id": "csdn_172950119",
+            "title": "大模型训练实战：数据处理、预训练、参数高效微调与强化学习",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "大鹏的NLP博客",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/philosophyatmath/article/details/172950119",
+            "publishedAt": "2026-12-26T09:00:00.000Z",
+            "likes": 4,
+            "replies": 0,
+            "views": 1148,
+            "tags": [
+              "实战",
+              "blog"
             ]
           }
         ],
@@ -185,7 +182,7 @@
             "originalUrl": "https://www.v2ex.com/t/1267951",
             "publishedAt": "2026-12-27T07:31:36.000Z",
             "likes": null,
-            "replies": 41,
+            "replies": 44,
             "views": null,
             "tags": [
               "Cursor",
@@ -292,7 +289,7 @@
             "publishedAt": "2026-12-26T17:00:00.000Z",
             "likes": 26,
             "replies": 21,
-            "views": 8264,
+            "views": 8277,
             "tags": [
               "Llama",
               "blog"
@@ -308,8 +305,8 @@
             "originalUrl": "https://eleduck.com/posts/qzfRzX",
             "publishedAt": "2026-12-27T02:45:43.798Z",
             "likes": 2,
-            "replies": 27,
-            "views": 822,
+            "replies": 31,
+            "views": 929,
             "tags": [
               "Claude Code",
               "Codex",
@@ -391,7 +388,7 @@
             "originalUrl": "https://www.v2ex.com/t/1267951",
             "publishedAt": "2026-12-27T07:31:36.000Z",
             "likes": null,
-            "replies": 41,
+            "replies": 44,
             "views": null,
             "tags": [
               "Cursor",
@@ -447,54 +444,54 @@
         ],
         "openSourceProjects": [
           {
-            "id": "github_openclaw_openclaw",
-            "name": "openclaw/openclaw",
-            "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
-            "url": "https://github.com/openclaw/openclaw",
-            "language": "TypeScript",
-            "stars": 396925,
-            "latestVersion": "v2026.12.21",
-            "category": "AI Agent"
+            "id": "hellogithub_2249bd308f184a3e98908bea2279dbf7",
+            "name": "babybuddy/babybuddy",
+            "description": "开源的宝宝日常记录工具",
+            "url": "https://github.com/babybuddy/babybuddy",
+            "language": "Python",
+            "stars": null,
+            "latestVersion": null,
+            "category": "开发工具"
           },
           {
-            "id": "github_anomalyco_opencode",
-            "name": "anomalyco/opencode",
-            "description": "The open source coding agent.",
-            "url": "https://github.com/anomalyco/opencode",
+            "id": "hellogithub_9a0340e197124c92845885a3053c266f",
+            "name": "DayuanJiang/PecoFence",
+            "description": "开源的 Windows 桌面整理工具",
+            "url": "https://github.com/DayuanJiang/PecoFence",
             "language": "Rust",
-            "stars": 236865,
-            "latestVersion": "v2.6.7",
-            "category": "AI 编程工具"
+            "stars": null,
+            "latestVersion": null,
+            "category": "AI 开源项目"
           },
           {
-            "id": "github_openai_codex",
-            "name": "openai/codex",
-            "description": "Coding agent that runs in your terminal",
-            "url": "https://github.com/openai/codex",
-            "language": "Rust",
-            "stars": 140284,
-            "latestVersion": "rust-v0.180.0",
-            "category": "AI 编程工具"
+            "id": "hellogithub_fc62123d14cf4b20ad3c258d775ea706",
+            "name": "blader/humanizer",
+            "description": "去除英文写作 AI 味的技能",
+            "url": "https://github.com/blader/humanizer",
+            "language": "Python",
+            "stars": null,
+            "latestVersion": null,
+            "category": "AI 开源项目"
           },
           {
-            "id": "github_anthropics_claude-code",
-            "name": "anthropics/claude-code",
-            "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows…",
-            "url": "https://github.com/anthropics/claude-code",
+            "id": "hellogithub_3d9b496404df41888ae87c8de064bde6",
+            "name": "linjiejim/ohmwork",
+            "description": "动手学电子电路的交互课程",
+            "url": "https://github.com/linjiejim/ohmwork",
             "language": "TypeScript",
-            "stars": 160674,
-            "latestVersion": "v2.1.358",
-            "category": "AI 编程工具"
+            "stars": null,
+            "latestVersion": null,
+            "category": "开发工具"
           },
           {
-            "id": "github_vercel_ai",
-            "name": "vercel/ai",
-            "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
-            "url": "https://github.com/vercel/ai",
-            "language": "TypeScript",
-            "stars": 28751,
-            "latestVersion": "@ai-sdk/vue@3.0.354",
-            "category": "AI 编程框架"
+            "id": "hellogithub_7164383f826a422481bff78f37c5befd",
+            "name": "NVIDIA/NOCA",
+            "description": "英伟达开源的电脑操作智能体",
+            "url": "https://github.com/NVIDIA/NOCA",
+            "language": "Python",
+            "stars": null,
+            "latestVersion": null,
+            "category": "AI 开源项目"
           }
         ],
         "worthReading": [
@@ -592,7 +589,7 @@
             "publishedAt": "2026-12-26T08:56:06.000Z",
             "likes": 1,
             "replies": 0,
-            "views": 85,
+            "views": 89,
             "tags": [
               "GPT",
               "DeepSeek",
