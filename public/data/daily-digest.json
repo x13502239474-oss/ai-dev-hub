@@ -1,42 +1,21 @@
 {
-  "updatedAt": "2026-12-28T22:22:33.219Z",
+  "updatedAt": "2026-12-29T06:59:59.406Z",
   "latestDate": "2026-12-29",
   "digests": [
     {
       "date": "2026-12-29",
-      "generatedAt": "2026-12-28T22:22:33.219Z",
+      "generatedAt": "2026-12-29T06:59:59.406Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 156 条真实社区帖子与 90 个开源项目自动汇总生成。",
+      "notice": "基于 163 条真实社区帖子与 90 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 156,
-        "recent48hCount": 156,
-        "sourcesCount": 8,
+        "totalPostsEvaluated": 163,
+        "recent48hCount": 163,
+        "sourcesCount": 9,
         "projectsCount": 5
       },
       "sections": {
         "hotDiscussions": [
-          {
-            "id": "eleduck_qzfRzX",
-            "title": "寻找AI原生全栈开发者",
-            "sourceId": "eleduck",
-            "sourceName": "电鸭社区",
-            "author": "131****9555",
-            "summary": "希望寻找一位擅长AI辅助编程、有独立开发能力、靠谱且愿意长期合作的技术搭档。 一、合作方向 微信小程序、Web应用及管理后台开发。 利用AI快速将商业想法转化为可上线、可运营的产品。 快速开发MVP，验证市场需求，持续优化和迭代。 探索AI自动化及传统行业数字化应用。 二、希望你具备的能力 熟练使用Cursor、Claude Code、Codex等AI编程工具中的一种或多种，并将AI深度融入日常开",
-            "originalUrl": "https://eleduck.com/posts/qzfRzX",
-            "publishedAt": "2026-12-27T02:45:43.798Z",
-            "likes": 2,
-            "replies": 48,
-            "views": 1498,
-            "tags": [
-              "Claude Code",
-              "Codex",
-              "Cursor",
-              "Claude",
-              "AI 编程实战",
-              "网站开发"
-            ]
-          },
           {
             "id": "csdn_173105741",
             "title": "当数据库遇上大模型 - openGauss 如何用向量能力撑起RAG的使用",
@@ -48,11 +27,32 @@
             "publishedAt": "2026-12-28T20:00:00.000Z",
             "likes": 11,
             "replies": 2,
-            "views": 23097,
+            "views": 23978,
             "tags": [
               "RAG",
               "后端开发",
               "blog"
+            ]
+          },
+          {
+            "id": "eleduck_ZXf858",
+            "title": "远程找大模型微调/LoRA，也找 Dify/n8n/AI Agent 开发",
+            "sourceId": "eleduck",
+            "sourceName": "电鸭社区",
+            "author": "152****2321",
+            "summary": "远程项目，找两类人长期合作，按项目/时薪都可谈。 一、大模型微调/LoRA LoRA / QLoRA / 全量微调、SFT 数据清洗、评测、私有化部署 有领域数据，想做行业模型微调；数据可脱敏提供样例，先小规模验证再扩 要求有实际微调案例，能发案例说明或评测结果，拒绝纯概念 二、Dify / n8n / AI Agent 开发 Dify 工作流、n8n 自动化、AI Agent 开",
+            "originalUrl": "https://eleduck.com/posts/ZXf858",
+            "publishedAt": "2026-12-28T15:44:12.896Z",
+            "likes": 1,
+            "replies": 34,
+            "views": 520,
+            "tags": [
+              "AI Agent",
+              "AI 自动化",
+              "评测",
+              "社区帖子招聘",
+              "企业直招",
+              "AI工程师"
             ]
           },
           {
@@ -77,6 +77,23 @@
             ]
           },
           {
+            "id": "v2ex_1268337",
+            "title": "A/ 在其 claude desktop 中植入过木马模块: umber-finch.bin",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "iintothewind",
+            "summary": "hn 原帖: https://news.ycombinator.com/item?id=51080837 X 上神棍公司内部某神棍的解释: https://x.com/addyosmani/status/2137276318526148657 检测脚本: https://github.com/LayoutXML/Umber-Finch-check 移除了该模块的第三方 desktop: https://github.…",
+            "originalUrl": "https://www.v2ex.com/t/1268337",
+            "publishedAt": "2026-12-28T22:49:55.000Z",
+            "likes": null,
+            "replies": 51,
+            "views": null,
+            "tags": [
+              "Claude",
+              "开源项目"
+            ]
+          },
+          {
             "id": "v2ex_1268067",
             "title": "1.2 折 deepseek-v4.1-flash-1214，新号送 5¥测试，首充 10 ¥ 再送 10¥",
             "sourceId": "v2ex",
@@ -92,27 +109,6 @@
               "DeepSeek",
               "后端开发",
               "推广"
-            ]
-          },
-          {
-            "id": "eleduck_ZXf858",
-            "title": "远程找大模型微调/LoRA，也找 Dify/n8n/AI Agent 开发",
-            "sourceId": "eleduck",
-            "sourceName": "电鸭社区",
-            "author": "152****2321",
-            "summary": "远程项目，找两类人长期合作，按项目/时薪都可谈。 一、大模型微调/LoRA LoRA / QLoRA / 全量微调、SFT 数据清洗、评测、私有化部署 有领域数据，想做行业模型微调；数据可脱敏提供样例，先小规模验证再扩 要求有实际微调案例，能发案例说明或评测结果，拒绝纯概念 二、Dify / n8n / AI Agent 开发 Dify 工作流、n8n 自动化、AI Agent 开",
-            "originalUrl": "https://eleduck.com/posts/ZXf858",
-            "publishedAt": "2026-12-28T15:44:12.896Z",
-            "likes": 0,
-            "replies": 10,
-            "views": 138,
-            "tags": [
-              "AI Agent",
-              "AI 自动化",
-              "评测",
-              "社区帖子招聘",
-              "企业直招",
-              "AI工程师"
             ]
           },
           {
@@ -135,6 +131,69 @@
         ],
         "toolUpdates": [
           {
+            "id": "v2ex_1268485",
+            "title": "GPT/Gemini Plus / Pro 正价代充 Codex 额度充值 平稳运行 4 月+",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "tokyo11",
+            "summary": "GPT Plus / Pro 订阅代充值 💰 GPT Plus：120 元/月 gemini Pro 代充 Codex 额度充值 ✅ 充值到您自己的账号，支持续费 ✅ 全流程自助 有问题联系客服 16 小时在线 ✅ OpenAI 官方直充，长期稳定使用 ✅ 质保 30 天订阅，包售后服务 已帮 V 友代充超过 150 例 🌐 自助充值网站： https://tokyo112.com/ 支持沉浸式全程自助充值。 需…",
+            "originalUrl": "https://www.v2ex.com/t/1268485",
+            "publishedAt": "2026-12-29T06:31:31.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "Gemini",
+              "AI 编程实战",
+              "网站开发",
+              "问题"
+            ]
+          },
+          {
+            "id": "v2ex_1268477",
+            "title": "开源：给 Codex 写了个 GEO Skill，研究一下用户怎么问 AI，AI 又怎么搜",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "bysocket",
+            "summary": "以前写代码 & SEO 建站，研究用户在 Google 搜什么。 现在做 GEO，还得研究用户怎么问 AI，以及 AI 拿着这些问题又去搜了什么。 索性写了个工具，开源了。 GitHub：https://github.com/JeffLi1993/aeo-prompt-research 支持 Skill、MCP、CLI，安装后一句话就能跑。 ```bash npx skills add https://github.…",
+            "originalUrl": "https://www.v2ex.com/t/1268477",
+            "publishedAt": "2026-12-29T06:13:37.000Z",
+            "likes": null,
+            "replies": 4,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "AI 编程实战",
+              "网站开发",
+              "问题",
+              "OpenAI"
+            ]
+          },
+          {
+            "id": "cnblogs_1159a4d0ec2718",
+            "title": "Conflua 开发历程之四：同一个频道里混搭四家智能体——Codex、Antigravity、Grok Build 与 Claude Code - leoninew",
+            "sourceId": "cnblogs",
+            "sourceName": "博客园",
+            "author": "leoninew",
+            "summary": "AI 生成声明：本文内容由 AI 生成或经 AI 辅助完成，请注意甄别。 目录系列目录混搭才是多 Agent 协作最好玩的地方一、四种工具，三种截然不同的接法二、都说同一种普通话（ACP），两家照样各有口音三、为什么让 Claude Code 单走原生通道？四、装好、配好、分代理：日常怎么省心管四家",
+            "originalUrl": "https://www.cnblogs.com/leoninew/p/24065429",
+            "publishedAt": "2026-12-29T00:58:00.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Antigravity",
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "Grok",
+              "AI 编程实战"
+            ]
+          },
+          {
             "id": "v2ex_1268264",
             "title": "做了个免费的 AI 订阅 163 国官方比价 + 浏览器纯本地 API 测速 / ChatGPT Session 解析工具（含免鉴权 MCP）",
             "sourceId": "v2ex",
@@ -175,47 +234,28 @@
               "Claude",
               "Gemini"
             ]
-          },
+          }
+        ],
+        "modelDiscussions": [
           {
-            "id": "juejin_7724012861504323624",
-            "title": "你的 Claude 额度到 1 月 4 日早上都只算一半：哪些人拿不到，Codex 那边每天在重置",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "afumu",
-            "summary": "Claude 用量到 1 月 4 日 08:00 只算一半，Codex 圣诞连着重置三次，Antigravity 平安夜也送了一次。谁有份、谁不算，全换算成北京时间。",
-            "originalUrl": "https://juejin.cn/post/7724012861504323624",
-            "publishedAt": "2026-12-28T05:01:09.000Z",
-            "likes": 0,
-            "replies": 0,
-            "views": 140,
-            "tags": [
-              "Antigravity",
-              "Codex",
-              "Claude",
-              "AI 编程实战",
-              "AI Agent",
-              "额度"
-            ]
-          },
-          {
-            "id": "v2ex_1267970",
-            "title": "独立开发出海 2 周实测：做了 98 个 GEO 页面，今天用 ChatGPT 测了 20 个问题，为什么只有 1 个拿了全屏独占推荐卡？（附真实数据复盘）",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "shua6715",
-            "summary": "做了一个面向 Claude / ChatGPT / Cursor / Bolt.new 的远程托管创意 MCP 服务 **Idea Grasp**（一个 URL 接入 83 个 AI 视频/生图/配音/音乐/3D 工具，按量付费、0 月租）。 上线刚满 2 周，目前 Ahrefs **DR 2**（64 个外链域名），站内一共写了 **98 个公开 SEO / GEO 页面**（对比页、模型实测页、各客户端接入指南、…",
-            "originalUrl": "https://www.v2ex.com/t/1267970",
-            "publishedAt": "2026-12-27T09:48:24.000Z",
+            "id": "cnblogs_1159a4d0ec2718",
+            "title": "Conflua 开发历程之四：同一个频道里混搭四家智能体——Codex、Antigravity、Grok Build 与 Claude Code - leoninew",
+            "sourceId": "cnblogs",
+            "sourceName": "博客园",
+            "author": "leoninew",
+            "summary": "AI 生成声明：本文内容由 AI 生成或经 AI 辅助完成，请注意甄别。 目录系列目录混搭才是多 Agent 协作最好玩的地方一、四种工具，三种截然不同的接法二、都说同一种普通话（ACP），两家照样各有口音三、为什么让 Claude Code 单走原生通道？四、装好、配好、分代理：日常怎么省心管四家",
+            "originalUrl": "https://www.cnblogs.com/leoninew/p/24065429",
+            "publishedAt": "2026-12-29T00:58:00.000Z",
             "likes": null,
-            "replies": 0,
+            "replies": null,
             "views": null,
             "tags": [
-              "Cursor",
-              "其他工具",
-              "GPT",
+              "Antigravity",
+              "Claude Code",
+              "Codex",
               "Claude",
-              "AI 编程实战",
-              "SaaS 产品"
+              "Grok",
+              "AI 编程实战"
             ]
           },
           {
@@ -237,9 +277,7 @@
               "AI 编程实战",
               "AI Agent"
             ]
-          }
-        ],
-        "modelDiscussions": [
+          },
           {
             "id": "csdn_173105741",
             "title": "当数据库遇上大模型 - openGauss 如何用向量能力撑起RAG的使用",
@@ -251,7 +289,7 @@
             "publishedAt": "2026-12-28T20:00:00.000Z",
             "likes": 11,
             "replies": 2,
-            "views": 23097,
+            "views": 23978,
             "tags": [
               "RAG",
               "后端开发",
@@ -259,44 +297,24 @@
             ]
           },
           {
-            "id": "cnblogs_5f6a91d9884346",
-            "title": "568 篇论文、347 个开源项目：我做了一份智能体开发环境（ADE）全景合集 - SkySeraph",
-            "sourceId": "cnblogs",
-            "sourceName": "博客园",
-            "author": "SkySeraph",
-            "summary": "一、IDE 正在变成别的东西 2024 年，SWE-agent 把大模型称作\"一种需要专属接口的新终端用户\"；到 2026 年，Warp 自称\"从终端诞生的智能体开发环境\"，Cursor 和 Claude Code 已经是很多人每天开工的地方，Orca、T3-Code 这类多智能体工作台一茬茬冒出来",
-            "originalUrl": "https://www.cnblogs.com/skyseraph/p/24091539",
-            "publishedAt": "2026-12-27T08:41:00.000Z",
-            "likes": null,
-            "replies": null,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Cursor",
-              "Claude",
-              "AI 编程实战",
-              "AI Agent"
-            ]
-          },
-          {
-            "id": "eleduck_qzfRzX",
-            "title": "寻找AI原生全栈开发者",
+            "id": "eleduck_ZXf858",
+            "title": "远程找大模型微调/LoRA，也找 Dify/n8n/AI Agent 开发",
             "sourceId": "eleduck",
             "sourceName": "电鸭社区",
-            "author": "131****9555",
-            "summary": "希望寻找一位擅长AI辅助编程、有独立开发能力、靠谱且愿意长期合作的技术搭档。 一、合作方向 微信小程序、Web应用及管理后台开发。 利用AI快速将商业想法转化为可上线、可运营的产品。 快速开发MVP，验证市场需求，持续优化和迭代。 探索AI自动化及传统行业数字化应用。 二、希望你具备的能力 熟练使用Cursor、Claude Code、Codex等AI编程工具中的一种或多种，并将AI深度融入日常开",
-            "originalUrl": "https://eleduck.com/posts/qzfRzX",
-            "publishedAt": "2026-12-27T02:45:43.798Z",
-            "likes": 2,
-            "replies": 48,
-            "views": 1498,
+            "author": "152****2321",
+            "summary": "远程项目，找两类人长期合作，按项目/时薪都可谈。 一、大模型微调/LoRA LoRA / QLoRA / 全量微调、SFT 数据清洗、评测、私有化部署 有领域数据，想做行业模型微调；数据可脱敏提供样例，先小规模验证再扩 要求有实际微调案例，能发案例说明或评测结果，拒绝纯概念 二、Dify / n8n / AI Agent 开发 Dify 工作流、n8n 自动化、AI Agent 开",
+            "originalUrl": "https://eleduck.com/posts/ZXf858",
+            "publishedAt": "2026-12-28T15:44:12.896Z",
+            "likes": 1,
+            "replies": 34,
+            "views": 520,
             "tags": [
-              "Claude Code",
-              "Codex",
-              "Cursor",
-              "Claude",
-              "AI 编程实战",
-              "网站开发"
+              "AI Agent",
+              "AI 自动化",
+              "评测",
+              "社区帖子招聘",
+              "企业直招",
+              "AI工程师"
             ]
           },
           {
@@ -319,27 +337,72 @@
               "分享",
               "开源"
             ]
-          },
-          {
-            "id": "v2ex_1268067",
-            "title": "1.2 折 deepseek-v4.1-flash-1214，新号送 5¥测试，首充 10 ¥ 再送 10¥",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "aimuz",
-            "summary": "https://v2ex.com/t/1264013 https://v2ex.com/t/1264800 经过多轮测试与调优，平台目前已趋于稳定，现开启一波亏本推广以进行大流量压测。所有渠道均接入正规平台（主要为 Fireworks、DeepInfra、Modal 等正价上游，全面保障高并发下的稳定性、原始输出质量与数据隐私安全。 **绝对零数据保留** 本次推广福利如下： - 新用户注册后留下 ID，直接赠送 5…",
-            "originalUrl": "https://www.v2ex.com/t/1268067",
-            "publishedAt": "2026-12-28T01:46:28.000Z",
-            "likes": null,
-            "replies": 95,
-            "views": null,
-            "tags": [
-              "DeepSeek",
-              "后端开发",
-              "推广"
-            ]
           }
         ],
         "devPractices": [
+          {
+            "id": "v2ex_1268485",
+            "title": "GPT/Gemini Plus / Pro 正价代充 Codex 额度充值 平稳运行 4 月+",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "tokyo11",
+            "summary": "GPT Plus / Pro 订阅代充值 💰 GPT Plus：120 元/月 gemini Pro 代充 Codex 额度充值 ✅ 充值到您自己的账号，支持续费 ✅ 全流程自助 有问题联系客服 16 小时在线 ✅ OpenAI 官方直充，长期稳定使用 ✅ 质保 30 天订阅，包售后服务 已帮 V 友代充超过 150 例 🌐 自助充值网站： https://tokyo112.com/ 支持沉浸式全程自助充值。 需…",
+            "originalUrl": "https://www.v2ex.com/t/1268485",
+            "publishedAt": "2026-12-29T06:31:31.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "Gemini",
+              "AI 编程实战",
+              "网站开发",
+              "问题"
+            ]
+          },
+          {
+            "id": "v2ex_1268477",
+            "title": "开源：给 Codex 写了个 GEO Skill，研究一下用户怎么问 AI，AI 又怎么搜",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "bysocket",
+            "summary": "以前写代码 & SEO 建站，研究用户在 Google 搜什么。 现在做 GEO，还得研究用户怎么问 AI，以及 AI 拿着这些问题又去搜了什么。 索性写了个工具，开源了。 GitHub：https://github.com/JeffLi1993/aeo-prompt-research 支持 Skill、MCP、CLI，安装后一句话就能跑。 ```bash npx skills add https://github.…",
+            "originalUrl": "https://www.v2ex.com/t/1268477",
+            "publishedAt": "2026-12-29T06:13:37.000Z",
+            "likes": null,
+            "replies": 4,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "AI 编程实战",
+              "网站开发",
+              "问题",
+              "OpenAI"
+            ]
+          },
+          {
+            "id": "cnblogs_1159a4d0ec2718",
+            "title": "Conflua 开发历程之四：同一个频道里混搭四家智能体——Codex、Antigravity、Grok Build 与 Claude Code - leoninew",
+            "sourceId": "cnblogs",
+            "sourceName": "博客园",
+            "author": "leoninew",
+            "summary": "AI 生成声明：本文内容由 AI 生成或经 AI 辅助完成，请注意甄别。 目录系列目录混搭才是多 Agent 协作最好玩的地方一、四种工具，三种截然不同的接法二、都说同一种普通话（ACP），两家照样各有口音三、为什么让 Claude Code 单走原生通道？四、装好、配好、分代理：日常怎么省心管四家",
+            "originalUrl": "https://www.cnblogs.com/leoninew/p/24065429",
+            "publishedAt": "2026-12-29T00:58:00.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Antigravity",
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "Grok",
+              "AI 编程实战"
+            ]
+          },
           {
             "id": "v2ex_1268264",
             "title": "做了个免费的 AI 订阅 163 国官方比价 + 浏览器纯本地 API 测速 / ChatGPT Session 解析工具（含免鉴权 MCP）",
@@ -381,110 +444,38 @@
               "Claude",
               "Gemini"
             ]
-          },
-          {
-            "id": "juejin_7724012861504323624",
-            "title": "你的 Claude 额度到 1 月 4 日早上都只算一半：哪些人拿不到，Codex 那边每天在重置",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "afumu",
-            "summary": "Claude 用量到 1 月 4 日 08:00 只算一半，Codex 圣诞连着重置三次，Antigravity 平安夜也送了一次。谁有份、谁不算，全换算成北京时间。",
-            "originalUrl": "https://juejin.cn/post/7724012861504323624",
-            "publishedAt": "2026-12-28T05:01:09.000Z",
-            "likes": 0,
-            "replies": 0,
-            "views": 140,
-            "tags": [
-              "Antigravity",
-              "Codex",
-              "Claude",
-              "AI 编程实战",
-              "AI Agent",
-              "额度"
-            ]
-          },
-          {
-            "id": "v2ex_1267970",
-            "title": "独立开发出海 2 周实测：做了 98 个 GEO 页面，今天用 ChatGPT 测了 20 个问题，为什么只有 1 个拿了全屏独占推荐卡？（附真实数据复盘）",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "shua6715",
-            "summary": "做了一个面向 Claude / ChatGPT / Cursor / Bolt.new 的远程托管创意 MCP 服务 **Idea Grasp**（一个 URL 接入 83 个 AI 视频/生图/配音/音乐/3D 工具，按量付费、0 月租）。 上线刚满 2 周，目前 Ahrefs **DR 2**（64 个外链域名），站内一共写了 **98 个公开 SEO / GEO 页面**（对比页、模型实测页、各客户端接入指南、…",
-            "originalUrl": "https://www.v2ex.com/t/1267970",
-            "publishedAt": "2026-12-27T09:48:24.000Z",
-            "likes": null,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "Cursor",
-              "其他工具",
-              "GPT",
-              "Claude",
-              "AI 编程实战",
-              "SaaS 产品"
-            ]
-          },
-          {
-            "id": "cnblogs_5f6a91d9884346",
-            "title": "568 篇论文、347 个开源项目：我做了一份智能体开发环境（ADE）全景合集 - SkySeraph",
-            "sourceId": "cnblogs",
-            "sourceName": "博客园",
-            "author": "SkySeraph",
-            "summary": "一、IDE 正在变成别的东西 2024 年，SWE-agent 把大模型称作\"一种需要专属接口的新终端用户\"；到 2026 年，Warp 自称\"从终端诞生的智能体开发环境\"，Cursor 和 Claude Code 已经是很多人每天开工的地方，Orca、T3-Code 这类多智能体工作台一茬茬冒出来",
-            "originalUrl": "https://www.cnblogs.com/skyseraph/p/24091539",
-            "publishedAt": "2026-12-27T08:41:00.000Z",
-            "likes": null,
-            "replies": null,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Cursor",
-              "Claude",
-              "AI 编程实战",
-              "AI Agent"
-            ]
           }
         ],
         "openSourceProjects": [
-          {
-            "id": "github_openclaw_openclaw",
-            "name": "openclaw/openclaw",
-            "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
-            "url": "https://github.com/openclaw/openclaw",
-            "language": "TypeScript",
-            "stars": 396991,
-            "latestVersion": "v2026.12.22",
-            "category": "AI Agent"
-          },
           {
             "id": "github_anomalyco_opencode",
             "name": "anomalyco/opencode",
             "description": "The open source coding agent.",
             "url": "https://github.com/anomalyco/opencode",
             "language": "Rust",
-            "stars": 237258,
+            "stars": 237357,
             "latestVersion": "v2.6.7",
             "category": "AI 编程工具"
           },
           {
-            "id": "github_browser-use_browser-use",
-            "name": "browser-use/browser-use",
-            "description": "Stealth browser infrastructure for AI agents.",
-            "url": "https://github.com/browser-use/browser-use",
-            "language": "Python",
-            "stars": 124589,
-            "latestVersion": "1.0.12",
+            "id": "github_openclaw_openclaw",
+            "name": "openclaw/openclaw",
+            "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+            "url": "https://github.com/openclaw/openclaw",
+            "language": "TypeScript",
+            "stars": 397007,
+            "latestVersion": "v2026.12.23",
             "category": "AI Agent"
           },
           {
-            "id": "github_langchain-ai_langgraph",
-            "name": "langchain-ai/langgraph",
-            "description": "Build resilient agents.",
-            "url": "https://github.com/langchain-ai/langgraph",
+            "id": "github_langgenius_dify",
+            "name": "langgenius/dify",
+            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
+            "url": "https://github.com/langgenius/dify",
             "language": "Python",
-            "stars": 46921,
-            "latestVersion": "1.3.6",
-            "category": "AI 编程框架"
+            "stars": 163903,
+            "latestVersion": "1.21.1",
+            "category": "AI 自动化工具"
           },
           {
             "id": "github_anthropics_claude-code",
@@ -492,12 +483,85 @@
             "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows…",
             "url": "https://github.com/anthropics/claude-code",
             "language": "TypeScript",
-            "stars": 160814,
+            "stars": 160844,
             "latestVersion": "v2.1.358",
             "category": "AI 编程工具"
+          },
+          {
+            "id": "github_langchain-ai_langgraph",
+            "name": "langchain-ai/langgraph",
+            "description": "Build resilient agents.",
+            "url": "https://github.com/langchain-ai/langgraph",
+            "language": "Python",
+            "stars": 46943,
+            "latestVersion": "checkpointpostgres==3.3.1",
+            "category": "AI 编程框架"
           }
         ],
         "worthReading": [
+          {
+            "id": "v2ex_1268485",
+            "title": "GPT/Gemini Plus / Pro 正价代充 Codex 额度充值 平稳运行 4 月+",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "tokyo11",
+            "summary": "GPT Plus / Pro 订阅代充值 💰 GPT Plus：120 元/月 gemini Pro 代充 Codex 额度充值 ✅ 充值到您自己的账号，支持续费 ✅ 全流程自助 有问题联系客服 16 小时在线 ✅ OpenAI 官方直充，长期稳定使用 ✅ 质保 30 天订阅，包售后服务 已帮 V 友代充超过 150 例 🌐 自助充值网站： https://tokyo112.com/ 支持沉浸式全程自助充值。 需…",
+            "originalUrl": "https://www.v2ex.com/t/1268485",
+            "publishedAt": "2026-12-29T06:31:31.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "Gemini",
+              "AI 编程实战",
+              "网站开发",
+              "问题"
+            ]
+          },
+          {
+            "id": "v2ex_1268477",
+            "title": "开源：给 Codex 写了个 GEO Skill，研究一下用户怎么问 AI，AI 又怎么搜",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "bysocket",
+            "summary": "以前写代码 & SEO 建站，研究用户在 Google 搜什么。 现在做 GEO，还得研究用户怎么问 AI，以及 AI 拿着这些问题又去搜了什么。 索性写了个工具，开源了。 GitHub：https://github.com/JeffLi1993/aeo-prompt-research 支持 Skill、MCP、CLI，安装后一句话就能跑。 ```bash npx skills add https://github.…",
+            "originalUrl": "https://www.v2ex.com/t/1268477",
+            "publishedAt": "2026-12-29T06:13:37.000Z",
+            "likes": null,
+            "replies": 4,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "AI 编程实战",
+              "网站开发",
+              "问题",
+              "OpenAI"
+            ]
+          },
+          {
+            "id": "cnblogs_1159a4d0ec2718",
+            "title": "Conflua 开发历程之四：同一个频道里混搭四家智能体——Codex、Antigravity、Grok Build 与 Claude Code - leoninew",
+            "sourceId": "cnblogs",
+            "sourceName": "博客园",
+            "author": "leoninew",
+            "summary": "AI 生成声明：本文内容由 AI 生成或经 AI 辅助完成，请注意甄别。 目录系列目录混搭才是多 Agent 协作最好玩的地方一、四种工具，三种截然不同的接法二、都说同一种普通话（ACP），两家照样各有口音三、为什么让 Claude Code 单走原生通道？四、装好、配好、分代理：日常怎么省心管四家",
+            "originalUrl": "https://www.cnblogs.com/leoninew/p/24065429",
+            "publishedAt": "2026-12-29T00:58:00.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Antigravity",
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "Grok",
+              "AI 编程实战"
+            ]
+          },
           {
             "id": "v2ex_1268264",
             "title": "做了个免费的 AI 订阅 163 国官方比价 + 浏览器纯本地 API 测速 / ChatGPT Session 解析工具（含免鉴权 MCP）",
@@ -538,68 +602,6 @@
               "Gemini CLI",
               "Claude",
               "Gemini"
-            ]
-          },
-          {
-            "id": "juejin_7724012861504323624",
-            "title": "你的 Claude 额度到 1 月 4 日早上都只算一半：哪些人拿不到，Codex 那边每天在重置",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "afumu",
-            "summary": "Claude 用量到 1 月 4 日 08:00 只算一半，Codex 圣诞连着重置三次，Antigravity 平安夜也送了一次。谁有份、谁不算，全换算成北京时间。",
-            "originalUrl": "https://juejin.cn/post/7724012861504323624",
-            "publishedAt": "2026-12-28T05:01:09.000Z",
-            "likes": 0,
-            "replies": 0,
-            "views": 140,
-            "tags": [
-              "Antigravity",
-              "Codex",
-              "Claude",
-              "AI 编程实战",
-              "AI Agent",
-              "额度"
-            ]
-          },
-          {
-            "id": "v2ex_1267970",
-            "title": "独立开发出海 2 周实测：做了 98 个 GEO 页面，今天用 ChatGPT 测了 20 个问题，为什么只有 1 个拿了全屏独占推荐卡？（附真实数据复盘）",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "shua6715",
-            "summary": "做了一个面向 Claude / ChatGPT / Cursor / Bolt.new 的远程托管创意 MCP 服务 **Idea Grasp**（一个 URL 接入 83 个 AI 视频/生图/配音/音乐/3D 工具，按量付费、0 月租）。 上线刚满 2 周，目前 Ahrefs **DR 2**（64 个外链域名），站内一共写了 **98 个公开 SEO / GEO 页面**（对比页、模型实测页、各客户端接入指南、…",
-            "originalUrl": "https://www.v2ex.com/t/1267970",
-            "publishedAt": "2026-12-27T09:48:24.000Z",
-            "likes": null,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "Cursor",
-              "其他工具",
-              "GPT",
-              "Claude",
-              "AI 编程实战",
-              "SaaS 产品"
-            ]
-          },
-          {
-            "id": "cnblogs_5f6a91d9884346",
-            "title": "568 篇论文、347 个开源项目：我做了一份智能体开发环境（ADE）全景合集 - SkySeraph",
-            "sourceId": "cnblogs",
-            "sourceName": "博客园",
-            "author": "SkySeraph",
-            "summary": "一、IDE 正在变成别的东西 2024 年，SWE-agent 把大模型称作\"一种需要专属接口的新终端用户\"；到 2026 年，Warp 自称\"从终端诞生的智能体开发环境\"，Cursor 和 Claude Code 已经是很多人每天开工的地方，Orca、T3-Code 这类多智能体工作台一茬茬冒出来",
-            "originalUrl": "https://www.cnblogs.com/skyseraph/p/24091539",
-            "publishedAt": "2026-12-27T08:41:00.000Z",
-            "likes": null,
-            "replies": null,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Cursor",
-              "Claude",
-              "AI 编程实战",
-              "AI Agent"
             ]
           }
         ]

@@ -1,81 +1,81 @@
 {
-  "updatedAt": "2026-12-28T22:22:33.220Z",
+  "updatedAt": "2026-12-29T06:59:59.407Z",
   "trending": [
     {
-      "keyword": "AI Agent",
-      "count": 233
+      "keyword": "AI 编程实战",
+      "count": 243
     },
     {
-      "keyword": "AI 编程实战",
-      "count": 226
+      "keyword": "AI Agent",
+      "count": 243
     },
     {
       "keyword": "GPT",
-      "count": 222
+      "count": 231
     },
     {
       "keyword": "Claude",
-      "count": 221
+      "count": 229
     },
     {
       "keyword": "开源项目",
-      "count": 145
+      "count": 149
     },
     {
       "keyword": "分享",
-      "count": 134
+      "count": 141
     },
     {
       "keyword": "Codex",
-      "count": 123
+      "count": 132
     },
     {
       "keyword": "沸点",
-      "count": 107
+      "count": 108
     },
     {
       "keyword": "Gemini",
-      "count": 102
+      "count": 106
     },
     {
       "keyword": "人工智能",
-      "count": 87
-    },
-    {
-      "keyword": "Claude Code",
-      "count": 77
+      "count": 92
     },
     {
       "keyword": "问题",
-      "count": 77
+      "count": 86
     },
     {
       "keyword": "网站开发",
-      "count": 74
+      "count": 81
+    },
+    {
+      "keyword": "Claude Code",
+      "count": 80
     },
     {
       "keyword": "分享创造",
-      "count": 74
+      "count": 77
     },
     {
       "keyword": "后端开发",
-      "count": 66
+      "count": 69
     },
     {
       "keyword": "开源",
-      "count": 63
+      "count": 66
     },
     {
       "keyword": "大模型生态圈",
-      "count": 63
+      "count": 62
     },
     {
       "keyword": "DeepSeek",
-      "count": 54
+      "count": 57
     },
     {
       "keyword": "OpenAI",
-      "count": 54
+      "count": 56
     },
     {
       "keyword": "blog",
@@ -83,19 +83,19 @@
     },
     {
       "keyword": "额度",
-      "count": 48
+      "count": 50
     },
     {
       "keyword": "订阅",
-      "count": 46
-    },
-    {
-      "keyword": "推广",
-      "count": 46
+      "count": 48
     },
     {
       "keyword": "更新",
-      "count": 45
+      "count": 47
+    },
+    {
+      "keyword": "推广",
+      "count": 47
     }
   ],
   "suggestedKeywords": [
