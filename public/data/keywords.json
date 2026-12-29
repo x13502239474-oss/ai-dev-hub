@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-29T17:12:10.661Z",
+  "updatedAt": "2026-12-29T23:30:43.493Z",
   "trending": [
     {
       "keyword": "AI Agent",
-      "count": 248
+      "count": 249
     },
     {
       "keyword": "AI 编程实战",
       "count": 248
     },
     {
-      "keyword": "GPT",
-      "count": 235
+      "keyword": "Claude",
+      "count": 236
     },
     {
-      "keyword": "Claude",
+      "keyword": "GPT",
       "count": 235
     },
     {
@@ -23,7 +23,7 @@
     },
     {
       "keyword": "分享",
-      "count": 145
+      "count": 144
     },
     {
       "keyword": "Codex",
@@ -82,16 +82,16 @@
       "count": 53
     },
     {
-      "keyword": "额度",
+      "keyword": "推广",
       "count": 50
     },
     {
-      "keyword": "推广",
-      "count": 49
+      "keyword": "订阅",
+      "count": 50
     },
     {
-      "keyword": "订阅",
-      "count": 49
+      "keyword": "额度",
+      "count": 50
     },
     {
       "keyword": "更新",

@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-29T17:12:10.660Z",
+  "updatedAt": "2026-12-29T23:30:43.493Z",
   "latestDate": "2026-12-30",
   "digests": [
     {
       "date": "2026-12-30",
-      "generatedAt": "2026-12-29T17:12:10.660Z",
+      "generatedAt": "2026-12-29T23:30:43.492Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 143 条真实社区帖子与 90 个开源项目自动汇总生成。",
+      "notice": "基于 134 条真实社区帖子与 90 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 143,
-        "recent48hCount": 143,
+        "totalPostsEvaluated": 134,
+        "recent48hCount": 134,
         "sourcesCount": 9,
         "projectsCount": 5
       },
@@ -44,8 +44,8 @@
             "originalUrl": "https://eleduck.com/posts/ZXf858",
             "publishedAt": "2026-12-28T15:44:12.896Z",
             "likes": 1,
-            "replies": 55,
-            "views": 784,
+            "replies": 59,
+            "views": 870,
             "tags": [
               "AI Agent",
               "AI 自动化",
@@ -99,9 +99,9 @@
             "summary": "",
             "originalUrl": "https://blog.csdn.net/yelangkingwuzuhu/article/details/173137702",
             "publishedAt": "2026-12-28T10:00:00.000Z",
-            "likes": 24,
+            "likes": 26,
             "replies": 11,
-            "views": 1735,
+            "views": 1745,
             "tags": [
               "DeepSeek",
               "网站开发",
@@ -139,7 +139,7 @@
             "publishedAt": "2026-12-29T13:26:30.000Z",
             "likes": 1,
             "replies": 0,
-            "views": 23,
+            "views": 47,
             "tags": [
               "Claude Code",
               "Claude",
@@ -284,8 +284,8 @@
             "originalUrl": "https://eleduck.com/posts/ZXf858",
             "publishedAt": "2026-12-28T15:44:12.896Z",
             "likes": 1,
-            "replies": 55,
-            "views": 784,
+            "replies": 59,
+            "views": 870,
             "tags": [
               "AI Agent",
               "AI 自动化",
@@ -350,7 +350,7 @@
             "publishedAt": "2026-12-29T13:26:30.000Z",
             "likes": 1,
             "replies": 0,
-            "views": 23,
+            "views": 47,
             "tags": [
               "Claude Code",
               "Claude",
@@ -452,19 +452,9 @@
             "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
             "url": "https://github.com/openclaw/openclaw",
             "language": "TypeScript",
-            "stars": 397023,
+            "stars": 397049,
             "latestVersion": "v2026.12.23",
             "category": "AI Agent"
-          },
-          {
-            "id": "github_vercel_ai",
-            "name": "vercel/ai",
-            "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
-            "url": "https://github.com/vercel/ai",
-            "language": "TypeScript",
-            "stars": 28789,
-            "latestVersion": "@ai-sdk/vue@3.0.355",
-            "category": "AI 编程框架"
           },
           {
             "id": "github_anomalyco_opencode",
@@ -472,19 +462,9 @@
             "description": "The open source coding agent.",
             "url": "https://github.com/anomalyco/opencode",
             "language": "Rust",
-            "stars": 237516,
+            "stars": 237633,
             "latestVersion": "v2.7.0",
             "category": "AI 编程工具"
-          },
-          {
-            "id": "github_langgenius_dify",
-            "name": "langgenius/dify",
-            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
-            "url": "https://github.com/langgenius/dify",
-            "language": "Python",
-            "stars": 163945,
-            "latestVersion": "1.21.1",
-            "category": "AI 自动化工具"
           },
           {
             "id": "github_anthropics_claude-code",
@@ -492,8 +472,28 @@
             "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows…",
             "url": "https://github.com/anthropics/claude-code",
             "language": "TypeScript",
-            "stars": 160894,
+            "stars": 160913,
             "latestVersion": "v2.1.358",
+            "category": "AI 编程工具"
+          },
+          {
+            "id": "github_vercel_ai",
+            "name": "vercel/ai",
+            "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
+            "url": "https://github.com/vercel/ai",
+            "language": "TypeScript",
+            "stars": 28793,
+            "latestVersion": "@ai-sdk/vue@3.0.355",
+            "category": "AI 编程框架"
+          },
+          {
+            "id": "github_google-gemini_gemini-cli",
+            "name": "google-gemini/gemini-cli",
+            "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+            "url": "https://github.com/google-gemini/gemini-cli",
+            "language": "TypeScript",
+            "stars": 110391,
+            "latestVersion": "v0.74.1",
             "category": "AI 编程工具"
           }
         ],
@@ -509,7 +509,7 @@
             "publishedAt": "2026-12-29T13:26:30.000Z",
             "likes": 1,
             "replies": 0,
-            "views": 23,
+            "views": 47,
             "tags": [
               "Claude Code",
               "Claude",
