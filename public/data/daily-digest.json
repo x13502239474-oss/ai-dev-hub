@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-29T23:30:43.493Z",
+  "updatedAt": "2026-12-30T06:09:48.027Z",
   "latestDate": "2026-12-30",
   "digests": [
     {
       "date": "2026-12-30",
-      "generatedAt": "2026-12-29T23:30:43.492Z",
+      "generatedAt": "2026-12-30T06:09:48.026Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 134 条真实社区帖子与 90 个开源项目自动汇总生成。",
+      "notice": "基于 157 条真实社区帖子与 90 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 134,
-        "recent48hCount": 134,
-        "sourcesCount": 9,
+        "totalPostsEvaluated": 157,
+        "recent48hCount": 157,
+        "sourcesCount": 8,
         "projectsCount": 5
       },
       "sections": {
@@ -44,8 +44,8 @@
             "originalUrl": "https://eleduck.com/posts/ZXf858",
             "publishedAt": "2026-12-28T15:44:12.896Z",
             "likes": 1,
-            "replies": 59,
-            "views": 870,
+            "replies": 61,
+            "views": 1031,
             "tags": [
               "AI Agent",
               "AI 自动化",
@@ -73,21 +73,19 @@
             ]
           },
           {
-            "id": "v2ex_1268067",
-            "title": "1.2 折 deepseek-v4.1-flash-1214，新号送 5¥测试，首充 10 ¥ 再送 10¥",
+            "id": "v2ex_1268544",
+            "title": "虽然我也痛恨 anthropic，但悲观的觉得，A/的地位可能会越来越稳",
             "sourceId": "v2ex",
             "sourceName": "V2EX",
-            "author": "aimuz",
-            "summary": "https://v2ex.com/t/1264013 https://v2ex.com/t/1264800 经过多轮测试与调优，平台目前已趋于稳定，现开启一波亏本推广以进行大流量压测。所有渠道均接入正规平台（主要为 Fireworks、DeepInfra、Modal 等正价上游，全面保障高并发下的稳定性、原始输出质量与数据隐私安全。 **绝对零数据保留** 本次推广福利如下： - 新用户注册后留下 ID，直接赠送 5…",
-            "originalUrl": "https://www.v2ex.com/t/1268067",
-            "publishedAt": "2026-12-28T01:46:28.000Z",
+            "author": "kkryyes",
+            "summary": "别看现在国内外对 anthropic 喊打喊杀，但我觉得 A/可能就会在这种舆论狂潮中越来越稳。 负面舆论有时候比正面舆论传播效率更高。 想想谷歌刚诞生那几年，天天上负面头条，最后不也是全球统治力爆棚了。A/这波同理。",
+            "originalUrl": "https://www.v2ex.com/t/1268544",
+            "publishedAt": "2026-12-29T09:09:25.000Z",
             "likes": null,
-            "replies": 95,
+            "replies": 71,
             "views": null,
             "tags": [
-              "DeepSeek",
-              "后端开发",
-              "推广"
+              "Claude"
             ]
           },
           {
@@ -99,9 +97,9 @@
             "summary": "",
             "originalUrl": "https://blog.csdn.net/yelangkingwuzuhu/article/details/173137702",
             "publishedAt": "2026-12-28T10:00:00.000Z",
-            "likes": 26,
-            "replies": 11,
-            "views": 1745,
+            "likes": 27,
+            "replies": 23,
+            "views": 2075,
             "tags": [
               "DeepSeek",
               "网站开发",
@@ -110,24 +108,68 @@
             ]
           },
           {
-            "id": "v2ex_1268083",
-            "title": "dsh 桌面版目前如何，比 zcode，minimax code 如何？",
+            "id": "v2ex_1268285",
+            "title": "人在外面，Codex 等待批准？现在打开微信就能处理了！",
             "sourceId": "v2ex",
             "sourceName": "V2EX",
-            "author": "junwind",
-            "summary": "",
-            "originalUrl": "https://www.v2ex.com/t/1268083",
-            "publishedAt": "2026-12-28T02:05:20.000Z",
+            "author": "joinwell52",
+            "summary": "微信桥 0.3.9 把 Codex 的部分原生审批接到了微信里。 出门前让 Codex 整理销售报告，路上才发现它在等你确认能不能读取另一个目录的表格。现在可以在个人微信点开申请，核对后选「允许一次」。如果下一步它要覆盖原表，可以单独拒绝。 我们用只读命令测了一次。17:00:31 电脑收到手机的允许决定，17:00:32 原命令返回时间和进程信息，没有重新提交任务。 电脑需保持在线，配置好 HTTPS 转发并信任审…",
+            "originalUrl": "https://www.v2ex.com/t/1268285",
+            "publishedAt": "2026-12-28T11:35:12.000Z",
             "likes": null,
-            "replies": 70,
+            "replies": 11,
             "views": null,
             "tags": [
-              "MiniMax",
-              "程序员"
+              "Codex",
+              "GPT",
+              "AI 编程实战",
+              "OpenAI"
             ]
           }
         ],
         "toolUpdates": [
+          {
+            "id": "juejin_pin_7724754631506935848",
+            "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "科技热点",
+            "summary": "#每日快讯# Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本 GitHub 表示，Copilot Fusion 将多模型编排、基于轮次的自适应推理强度、智能路由和提示词缓存优化结合在一起，能够在大幅降低成本的同时提升代码智能体的表现。 在智能体编程中，解决你问题的最佳答案可能需要不止一个模型。Copilot Fusion 不是为每…",
+            "originalUrl": "https://juejin.cn/pin/7724754631506935848",
+            "publishedAt": "2026-12-30T06:00:13.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Copilot",
+              "AI Agent",
+              "开源项目",
+              "问题",
+              "解决",
+              "沸点"
+            ]
+          },
+          {
+            "id": "v2ex_1268750",
+            "title": "同时开 4 个 Claude Code / Codex 会话切窗口太崩了，我做了个刘海审批器",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "wxgj2001",
+            "summary": "起因很实在：平时同时跑两三个 Claude Code 会话，再开个 Cursor / Codex，最耗精力的不是等它跑，是它卡在等你「允许」一个命令或看计划，而你根本不知道哪个标签页在等你。 所以做了 **XIsland**（原生 macOS，Apple Silicon，macOS 14+），把活跃任务收进屏幕顶部的刘海面板里： - 在支持审批的接入方式上直接看变更/计划并点「允许 / 拒绝」，少切几十次窗口 - 审…",
+            "originalUrl": "https://www.v2ex.com/t/1268750",
+            "publishedAt": "2026-12-30T05:31:42.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "Claude",
+              "AI 编程实战",
+              "分享"
+            ]
+          },
           {
             "id": "juejin_7724614148994957363",
             "title": "Claude 之父教你用 Claude",
@@ -189,48 +231,6 @@
               "网站开发",
               "问题",
               "OpenAI"
-            ]
-          },
-          {
-            "id": "cnblogs_1159a4d0ec2718",
-            "title": "Conflua 开发历程之四：同一个频道里混搭四家智能体——Codex、Antigravity、Grok Build 与 Claude Code - leoninew",
-            "sourceId": "cnblogs",
-            "sourceName": "博客园",
-            "author": "leoninew",
-            "summary": "AI 生成声明：本文内容由 AI 生成或经 AI 辅助完成，请注意甄别。 目录系列目录混搭才是多 Agent 协作最好玩的地方一、四种工具，三种截然不同的接法二、都说同一种普通话（ACP），两家照样各有口音三、为什么让 Claude Code 单走原生通道？四、装好、配好、分代理：日常怎么省心管四家",
-            "originalUrl": "https://www.cnblogs.com/leoninew/p/24065429",
-            "publishedAt": "2026-12-29T00:58:00.000Z",
-            "likes": null,
-            "replies": null,
-            "views": null,
-            "tags": [
-              "Antigravity",
-              "Claude Code",
-              "Codex",
-              "Claude",
-              "Grok",
-              "AI 编程实战"
-            ]
-          },
-          {
-            "id": "v2ex_1268264",
-            "title": "做了个免费的 AI 订阅 163 国官方比价 + 浏览器纯本地 API 测速 / ChatGPT Session 解析工具（含免鉴权 MCP）",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "lonegunman",
-            "summary": "平时自己和朋友同时用 ChatGPT Plus、Claude Code、Cursor 和各家模型 API，每次续费或者换模型的时候都很头疼： 1. 不同国家 Apple App Store 官方定价差 10%–25%，每次都要现查汇率和含税口径； 2. 到底买 $20/月 套餐还是按量调 API 划算，算上 Prompt Caching 经常懒得手算； 3. 换 OpenAI 兼容中转接口时，晚高峰首字延迟 TTFT…",
-            "originalUrl": "https://www.v2ex.com/t/1268264",
-            "publishedAt": "2026-12-28T09:26:01.000Z",
-            "likes": null,
-            "replies": 1,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Cursor",
-              "GPT",
-              "Claude",
-              "AI 编程实战",
-              "MCP"
             ]
           }
         ],
@@ -275,6 +275,27 @@
             ]
           },
           {
+            "id": "oschina_467fb67861be0c",
+            "title": "开源 Rust 工作台 MateOne v0.3.2 发布：统一纳管 30 款 AI CLI，内置替代 IDEA/Navicat/SecureCRT/Postman/K8s 的全套研发面板",
+            "sourceId": "oschina",
+            "sourceName": "开源中国 OSCHINA",
+            "author": null,
+            "summary": "先低头看一眼你现在电脑的 Dock 或任务栏： 开着 3 个终端 Tab——左边 Claude Code、中间 Codex、右边 Gemini 或 Kimi，每换一个工具就要记一套命令参数、环境变量和登录态； 挂着一个吃掉 4GB 内存的重型 IDE，往往只是为了看一眼 200 行 Git Diff 和 Blame； 开着数据库客户端、SSH 工具、API 调试软件，浏览器里还常...",
+            "originalUrl": "https://www.oschina.net/news/504635",
+            "publishedAt": "2026-12-29T14:02:53.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "Gemini",
+              "Kimi",
+              "AI 编程实战"
+            ]
+          },
+          {
             "id": "eleduck_ZXf858",
             "title": "远程找大模型微调/LoRA，也找 Dify/n8n/AI Agent 开发",
             "sourceId": "eleduck",
@@ -284,8 +305,8 @@
             "originalUrl": "https://eleduck.com/posts/ZXf858",
             "publishedAt": "2026-12-28T15:44:12.896Z",
             "likes": 1,
-            "replies": 59,
-            "views": 870,
+            "replies": 61,
+            "views": 1031,
             "tags": [
               "AI Agent",
               "AI 自动化",
@@ -315,30 +336,51 @@
               "AI Agent",
               "分享"
             ]
-          },
-          {
-            "id": "oschina_c988f90fd403c5",
-            "title": "Claude Code 负责人分享工作流：95% 的活交给 Projects，审批交给另一个 Claude",
-            "sourceId": "oschina",
-            "sourceName": "开源中国 OSCHINA",
-            "author": null,
-            "summary": "Claude Code 负责人 Boris Cherny 近日发了一条推文串，分享自己现在怎么用 Claude Code。开篇写的是：「我在 2024 年创建了 Claude Code。此后团队打造了很多新功能，模型也强了很多。距上次分享我的用法之后变了很多，现在的我用法和一年前不一样。」 据介绍，他现在 95% 的工作在 Projects 里完成，剩下 5% 用 Tag，已...",
-            "originalUrl": "https://www.oschina.net/news/504599",
-            "publishedAt": "2026-12-28T11:25:59.000Z",
-            "likes": null,
-            "replies": null,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Claude",
-              "AI 编程实战",
-              "AI 自动化",
-              "分享",
-              "开源"
-            ]
           }
         ],
         "devPractices": [
+          {
+            "id": "juejin_pin_7724754631506935848",
+            "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "科技热点",
+            "summary": "#每日快讯# Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本 GitHub 表示，Copilot Fusion 将多模型编排、基于轮次的自适应推理强度、智能路由和提示词缓存优化结合在一起，能够在大幅降低成本的同时提升代码智能体的表现。 在智能体编程中，解决你问题的最佳答案可能需要不止一个模型。Copilot Fusion 不是为每…",
+            "originalUrl": "https://juejin.cn/pin/7724754631506935848",
+            "publishedAt": "2026-12-30T06:00:13.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Copilot",
+              "AI Agent",
+              "开源项目",
+              "问题",
+              "解决",
+              "沸点"
+            ]
+          },
+          {
+            "id": "v2ex_1268750",
+            "title": "同时开 4 个 Claude Code / Codex 会话切窗口太崩了，我做了个刘海审批器",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "wxgj2001",
+            "summary": "起因很实在：平时同时跑两三个 Claude Code 会话，再开个 Cursor / Codex，最耗精力的不是等它跑，是它卡在等你「允许」一个命令或看计划，而你根本不知道哪个标签页在等你。 所以做了 **XIsland**（原生 macOS，Apple Silicon，macOS 14+），把活跃任务收进屏幕顶部的刘海面板里： - 在支持审批的接入方式上直接看变更/计划并点「允许 / 拒绝」，少切几十次窗口 - 审…",
+            "originalUrl": "https://www.v2ex.com/t/1268750",
+            "publishedAt": "2026-12-30T05:31:42.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "Claude",
+              "AI 编程实战",
+              "分享"
+            ]
+          },
           {
             "id": "juejin_7724614148994957363",
             "title": "Claude 之父教你用 Claude",
@@ -400,48 +442,6 @@
               "网站开发",
               "问题",
               "OpenAI"
-            ]
-          },
-          {
-            "id": "cnblogs_1159a4d0ec2718",
-            "title": "Conflua 开发历程之四：同一个频道里混搭四家智能体——Codex、Antigravity、Grok Build 与 Claude Code - leoninew",
-            "sourceId": "cnblogs",
-            "sourceName": "博客园",
-            "author": "leoninew",
-            "summary": "AI 生成声明：本文内容由 AI 生成或经 AI 辅助完成，请注意甄别。 目录系列目录混搭才是多 Agent 协作最好玩的地方一、四种工具，三种截然不同的接法二、都说同一种普通话（ACP），两家照样各有口音三、为什么让 Claude Code 单走原生通道？四、装好、配好、分代理：日常怎么省心管四家",
-            "originalUrl": "https://www.cnblogs.com/leoninew/p/24065429",
-            "publishedAt": "2026-12-29T00:58:00.000Z",
-            "likes": null,
-            "replies": null,
-            "views": null,
-            "tags": [
-              "Antigravity",
-              "Claude Code",
-              "Codex",
-              "Claude",
-              "Grok",
-              "AI 编程实战"
-            ]
-          },
-          {
-            "id": "v2ex_1268264",
-            "title": "做了个免费的 AI 订阅 163 国官方比价 + 浏览器纯本地 API 测速 / ChatGPT Session 解析工具（含免鉴权 MCP）",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "lonegunman",
-            "summary": "平时自己和朋友同时用 ChatGPT Plus、Claude Code、Cursor 和各家模型 API，每次续费或者换模型的时候都很头疼： 1. 不同国家 Apple App Store 官方定价差 10%–25%，每次都要现查汇率和含税口径； 2. 到底买 $20/月 套餐还是按量调 API 划算，算上 Prompt Caching 经常懒得手算； 3. 换 OpenAI 兼容中转接口时，晚高峰首字延迟 TTFT…",
-            "originalUrl": "https://www.v2ex.com/t/1268264",
-            "publishedAt": "2026-12-28T09:26:01.000Z",
-            "likes": null,
-            "replies": 1,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Cursor",
-              "GPT",
-              "Claude",
-              "AI 编程实战",
-              "MCP"
             ]
           }
         ],
@@ -452,9 +452,19 @@
             "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
             "url": "https://github.com/openclaw/openclaw",
             "language": "TypeScript",
-            "stars": 397049,
+            "stars": 397068,
             "latestVersion": "v2026.12.23",
             "category": "AI Agent"
+          },
+          {
+            "id": "github_langgenius_dify",
+            "name": "langgenius/dify",
+            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
+            "url": "https://github.com/langgenius/dify",
+            "language": "Python",
+            "stars": 163964,
+            "latestVersion": "1.21.1",
+            "category": "AI 自动化工具"
           },
           {
             "id": "github_anomalyco_opencode",
@@ -462,9 +472,19 @@
             "description": "The open source coding agent.",
             "url": "https://github.com/anomalyco/opencode",
             "language": "Rust",
-            "stars": 237633,
+            "stars": 237724,
             "latestVersion": "v2.7.0",
             "category": "AI 编程工具"
+          },
+          {
+            "id": "github_langchain-ai_langgraph",
+            "name": "langchain-ai/langgraph",
+            "description": "Build resilient agents.",
+            "url": "https://github.com/langchain-ai/langgraph",
+            "language": "Python",
+            "stars": 46992,
+            "latestVersion": "checkpointpostgres==3.3.1",
+            "category": "AI 编程框架"
           },
           {
             "id": "github_anthropics_claude-code",
@@ -472,32 +492,54 @@
             "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows…",
             "url": "https://github.com/anthropics/claude-code",
             "language": "TypeScript",
-            "stars": 160913,
+            "stars": 160950,
             "latestVersion": "v2.1.358",
-            "category": "AI 编程工具"
-          },
-          {
-            "id": "github_vercel_ai",
-            "name": "vercel/ai",
-            "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
-            "url": "https://github.com/vercel/ai",
-            "language": "TypeScript",
-            "stars": 28793,
-            "latestVersion": "@ai-sdk/vue@3.0.355",
-            "category": "AI 编程框架"
-          },
-          {
-            "id": "github_google-gemini_gemini-cli",
-            "name": "google-gemini/gemini-cli",
-            "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-            "url": "https://github.com/google-gemini/gemini-cli",
-            "language": "TypeScript",
-            "stars": 110391,
-            "latestVersion": "v0.74.1",
             "category": "AI 编程工具"
           }
         ],
         "worthReading": [
+          {
+            "id": "juejin_pin_7724754631506935848",
+            "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "科技热点",
+            "summary": "#每日快讯# Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本 GitHub 表示，Copilot Fusion 将多模型编排、基于轮次的自适应推理强度、智能路由和提示词缓存优化结合在一起，能够在大幅降低成本的同时提升代码智能体的表现。 在智能体编程中，解决你问题的最佳答案可能需要不止一个模型。Copilot Fusion 不是为每…",
+            "originalUrl": "https://juejin.cn/pin/7724754631506935848",
+            "publishedAt": "2026-12-30T06:00:13.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Copilot",
+              "AI Agent",
+              "开源项目",
+              "问题",
+              "解决",
+              "沸点"
+            ]
+          },
+          {
+            "id": "v2ex_1268750",
+            "title": "同时开 4 个 Claude Code / Codex 会话切窗口太崩了，我做了个刘海审批器",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "wxgj2001",
+            "summary": "起因很实在：平时同时跑两三个 Claude Code 会话，再开个 Cursor / Codex，最耗精力的不是等它跑，是它卡在等你「允许」一个命令或看计划，而你根本不知道哪个标签页在等你。 所以做了 **XIsland**（原生 macOS，Apple Silicon，macOS 14+），把活跃任务收进屏幕顶部的刘海面板里： - 在支持审批的接入方式上直接看变更/计划并点「允许 / 拒绝」，少切几十次窗口 - 审…",
+            "originalUrl": "https://www.v2ex.com/t/1268750",
+            "publishedAt": "2026-12-30T05:31:42.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "Claude",
+              "AI 编程实战",
+              "分享"
+            ]
+          },
           {
             "id": "juejin_7724614148994957363",
             "title": "Claude 之父教你用 Claude",
@@ -559,48 +601,6 @@
               "网站开发",
               "问题",
               "OpenAI"
-            ]
-          },
-          {
-            "id": "cnblogs_1159a4d0ec2718",
-            "title": "Conflua 开发历程之四：同一个频道里混搭四家智能体——Codex、Antigravity、Grok Build 与 Claude Code - leoninew",
-            "sourceId": "cnblogs",
-            "sourceName": "博客园",
-            "author": "leoninew",
-            "summary": "AI 生成声明：本文内容由 AI 生成或经 AI 辅助完成，请注意甄别。 目录系列目录混搭才是多 Agent 协作最好玩的地方一、四种工具，三种截然不同的接法二、都说同一种普通话（ACP），两家照样各有口音三、为什么让 Claude Code 单走原生通道？四、装好、配好、分代理：日常怎么省心管四家",
-            "originalUrl": "https://www.cnblogs.com/leoninew/p/24065429",
-            "publishedAt": "2026-12-29T00:58:00.000Z",
-            "likes": null,
-            "replies": null,
-            "views": null,
-            "tags": [
-              "Antigravity",
-              "Claude Code",
-              "Codex",
-              "Claude",
-              "Grok",
-              "AI 编程实战"
-            ]
-          },
-          {
-            "id": "v2ex_1268264",
-            "title": "做了个免费的 AI 订阅 163 国官方比价 + 浏览器纯本地 API 测速 / ChatGPT Session 解析工具（含免鉴权 MCP）",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "lonegunman",
-            "summary": "平时自己和朋友同时用 ChatGPT Plus、Claude Code、Cursor 和各家模型 API，每次续费或者换模型的时候都很头疼： 1. 不同国家 Apple App Store 官方定价差 10%–25%，每次都要现查汇率和含税口径； 2. 到底买 $20/月 套餐还是按量调 API 划算，算上 Prompt Caching 经常懒得手算； 3. 换 OpenAI 兼容中转接口时，晚高峰首字延迟 TTFT…",
-            "originalUrl": "https://www.v2ex.com/t/1268264",
-            "publishedAt": "2026-12-28T09:26:01.000Z",
-            "likes": null,
-            "replies": 1,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Cursor",
-              "GPT",
-              "Claude",
-              "AI 编程实战",
-              "MCP"
             ]
           }
         ]
