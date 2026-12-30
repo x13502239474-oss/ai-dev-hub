@@ -1,7 +1,610 @@
 {
-  "updatedAt": "2026-12-30T14:11:21.288Z",
-  "latestDate": "2026-12-30",
+  "updatedAt": "2026-12-30T23:40:38.055Z",
+  "latestDate": "2026-12-31",
   "digests": [
+    {
+      "date": "2026-12-31",
+      "generatedAt": "2026-12-30T23:40:38.055Z",
+      "windowLabel": "最近 48 小时",
+      "insufficientData": false,
+      "notice": "基于 148 条真实社区帖子与 90 个开源项目自动汇总生成。",
+      "stats": {
+        "totalPostsEvaluated": 148,
+        "recent48hCount": 148,
+        "sourcesCount": 8,
+        "projectsCount": 5
+      },
+      "sections": {
+        "hotDiscussions": [
+          {
+            "id": "v2ex_1268683",
+            "title": "平常使用 codex 时，梯子需要开 tun 模式吗？开了 tun 模式问题好多",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "itechnology",
+            "summary": "你们平常用 codex 的时候会开启梯子的 tun 模式吗？ 担心 ChatGPT 封号，所以我每次都是用 tun 模式，但我发现用 tun 模式问题很大，网络时不时会连接不上，微信有时候也会加载不出图片、发不出消息（即使我在全局扩展脚本中已经把相关的域名设置为直连），改成系统代理模式就完全正常。 最关键是即使开了 tun 模式，codex 也经常出现“正在重新连接”的情况，我以为是被降智了，测了一下，又没被降智。",
+            "originalUrl": "https://www.v2ex.com/t/1268683",
+            "publishedAt": "2026-12-30T02:15:38.000Z",
+            "likes": null,
+            "replies": 61,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "AI 编程实战",
+              "问题",
+              "OpenAI"
+            ]
+          },
+          {
+            "id": "csdn_173251565",
+            "title": "2026高德空间智能开发者大赛：AI agent 城市沙盘 CitySandbox 全栈技术拆解",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "青霄客",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/qq_36034945/article/details/173251565",
+            "publishedAt": "2026-12-30T05:00:00.000Z",
+            "likes": 32,
+            "replies": 0,
+            "views": 8793,
+            "tags": [
+              "AI Agent",
+              "blog"
+            ]
+          },
+          {
+            "id": "v2ex_1268835",
+            "title": "我拥有 ChatGPT Pro、Google AI Pro、Cursor Pro，Token 用不完，有点创意和想象力但不多，也没有生产资料，我现在只有迷茫。",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "FringJX",
+            "summary": "如标题所述，最近一直在工作之余尝试用 Ai 做点小东西、自媒体，反复实验了一些东西，一点流量都没有，想赚一点工作之外的收入基本上宣告失败。 这真的是认知有问题吗？有点迷茫了，程序员行业已经这样了，这辈子还能赚到养老钱吗？ 所做的一些尝试 https://me.yayalu.top 目前为止收入不到 200 人民币",
+            "originalUrl": "https://www.v2ex.com/t/1268835",
+            "publishedAt": "2026-12-30T09:22:24.000Z",
+            "likes": null,
+            "replies": 16,
+            "views": null,
+            "tags": [
+              "Cursor",
+              "GPT",
+              "AI 编程实战",
+              "项目变现",
+              "问题",
+              "收入"
+            ]
+          },
+          {
+            "id": "v2ex_1268544",
+            "title": "虽然我也痛恨 anthropic，但悲观的觉得，A/的地位可能会越来越稳",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "kkryyes",
+            "summary": "别看现在国内外对 anthropic 喊打喊杀，但我觉得 A/可能就会在这种舆论狂潮中越来越稳。 负面舆论有时候比正面舆论传播效率更高。 想想谷歌刚诞生那几年，天天上负面头条，最后不也是全球统治力爆棚了。A/这波同理。",
+            "originalUrl": "https://www.v2ex.com/t/1268544",
+            "publishedAt": "2026-12-29T09:09:25.000Z",
+            "likes": null,
+            "replies": 71,
+            "views": null,
+            "tags": [
+              "Claude"
+            ]
+          },
+          {
+            "id": "csdn_173006876",
+            "title": "本地大模型落地实战-嵌入模型微调：用售后问答对提升领域召回——bge-m3 查询适配层小涨未过噪声底，0.6B 训成嵌入器仍远不如原样 bge-m3",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "张彦峰ZYF",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/xiaofeng10330111/article/details/173006876",
+            "publishedAt": "2026-12-30T13:00:00.000Z",
+            "likes": 15,
+            "replies": 12,
+            "views": 340,
+            "tags": [
+              "实战",
+              "blog"
+            ]
+          },
+          {
+            "id": "v2ex_1268477",
+            "title": "开源：给 Codex 写了个 GEO Skill，研究一下用户怎么问 AI，AI 又怎么搜",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "bysocket",
+            "summary": "以前写代码 & SEO 建站，研究用户在 Google 搜什么。 现在做 GEO，还得研究用户怎么问 AI，以及 AI 拿着这些问题又去搜了什么。 索性写了个工具，开源了。 GitHub：https://github.com/JeffLi1993/aeo-prompt-research 支持 Skill、MCP、CLI，安装后一句话就能跑。 ```bash npx skills add https://github.…",
+            "originalUrl": "https://www.v2ex.com/t/1268477",
+            "publishedAt": "2026-12-29T06:13:37.000Z",
+            "likes": null,
+            "replies": 4,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "AI 编程实战",
+              "网站开发",
+              "问题",
+              "OpenAI"
+            ]
+          }
+        ],
+        "toolUpdates": [
+          {
+            "id": "v2ex_1268898",
+            "title": "[送 30 个 14 天 Pro 体验] 给之前做的「红研」插件开源了零 Cookie 本地 MCP，直接让 Claude Code / Cursor / 豆包分析小红书、抖音、B 站和 YouTube",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "zhangxun",
+            "summary": "三周前在 /go/create 发过自己独立开发的浏览器侧栏插件「红研」，当时还只能看小红书和抖音，收到不少 V 友很实在的建议。这二十多天把呼声最高的两件事啃下来了，今天开源了配套的本地 MCP，顺便给 V 友送 30 个 14 天专业版体验名额求拍砖。 一、支持平台扩到了五端，顺手做了离线省钱方案 现在已经支持小红书、抖音、B 站（支持多 P 课程分集按集隔离）、YouTube（按同频道近期中位数算 Outlie…",
+            "originalUrl": "https://www.v2ex.com/t/1268898",
+            "publishedAt": "2026-12-30T16:07:50.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Cursor",
+              "Claude",
+              "豆包",
+              "AI 编程实战",
+              "MCP"
+            ]
+          },
+          {
+            "id": "juejin_pin_7724967312226713626",
+            "title": "用了一个多月 Orca（MIT 开源，GitHub 22.4 万星），后台跑出 11,066 次智能体、76 天工时、3,159 个 PR，把给…",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "孟健AI编程",
+            "summary": "#AI 编程# 用了一个多月 Orca（MIT 开源，GitHub 22.4 万星），后台跑出 11,066 次智能体、76 天工时、3,159 个 PR，把给新手的 0 到 1 上手要点和 4 个真踩过的坑浓缩成一条沸点： 核心玩法就两条： 1. 把贵的旗舰模型（Claude / Codex）当主控只拆活、看汇报、拍板，体力活派给包月的 Kimi K3.1 Pro / GLM-5.4 / Grok 4.7（我实测…",
+            "originalUrl": "https://juejin.cn/pin/7724967312226713626",
+            "publishedAt": "2026-12-30T14:02:03.000Z",
+            "likes": 4,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Codex",
+              "Claude",
+              "Kimi",
+              "GLM",
+              "Grok",
+              "AI 编程实战"
+            ]
+          },
+          {
+            "id": "v2ex_1268840",
+            "title": "[开源] 我做了一个原生 Mac + iPhone 终端，可以躺在沙发上继续指挥 Claude Code 和 Codex 写代码",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "charsdavy",
+            "summary": "仓库地址：https://github.com/charsdavy/tentacle",
+            "originalUrl": "https://www.v2ex.com/t/1268840",
+            "publishedAt": "2026-12-30T09:37:23.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "AI Agent 智能体"
+            ]
+          },
+          {
+            "id": "juejin_7724853367696818212",
+            "title": "前端 AI 编程环境搭建（VSCode+Claude+DS）",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "时光足迹",
+            "summary": "本文搭建一套 VSCode + Claude Code + CC Switch + DeepSeek的前端 AI 开发环境，并附上前端工程师常用的插件与 Skills 清单",
+            "originalUrl": "https://juejin.cn/post/7724853367696818212",
+            "publishedAt": "2026-12-30T06:34:35.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 101,
+            "tags": [
+              "Claude Code",
+              "Claude",
+              "DeepSeek",
+              "AI 编程实战",
+              "AI Skills",
+              "前端"
+            ]
+          },
+          {
+            "id": "juejin_pin_7724754631506935848",
+            "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "科技热点",
+            "summary": "#每日快讯# Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本 GitHub 表示，Copilot Fusion 将多模型编排、基于轮次的自适应推理强度、智能路由和提示词缓存优化结合在一起，能够在大幅降低成本的同时提升代码智能体的表现。 在智能体编程中，解决你问题的最佳答案可能需要不止一个模型。Copilot Fusion 不是为每…",
+            "originalUrl": "https://juejin.cn/pin/7724754631506935848",
+            "publishedAt": "2026-12-30T06:00:13.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Copilot",
+              "AI Agent",
+              "开源项目",
+              "问题",
+              "解决",
+              "沸点"
+            ]
+          }
+        ],
+        "modelDiscussions": [
+          {
+            "id": "cnblogs_1159a4d0ec2718",
+            "title": "Conflua 开发历程之四：同一个频道里混搭四家智能体——Codex、Antigravity、Grok Build 与 Claude Code - leoninew",
+            "sourceId": "cnblogs",
+            "sourceName": "博客园",
+            "author": "leoninew",
+            "summary": "AI 生成声明：本文内容由 AI 生成或经 AI 辅助完成，请注意甄别。 目录系列目录混搭才是多 Agent 协作最好玩的地方一、四种工具，三种截然不同的接法二、都说同一种普通话（ACP），两家照样各有口音三、为什么让 Claude Code 单走原生通道？四、装好、配好、分代理：日常怎么省心管四家",
+            "originalUrl": "https://www.cnblogs.com/leoninew/p/24065429",
+            "publishedAt": "2026-12-29T00:58:00.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Antigravity",
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "Grok",
+              "AI 编程实战"
+            ]
+          },
+          {
+            "id": "oschina_467fb67861be0c",
+            "title": "开源 Rust 工作台 MateOne v0.3.2 发布：统一纳管 30 款 AI CLI，内置替代 IDEA/Navicat/SecureCRT/Postman/K8s 的全套研发面板",
+            "sourceId": "oschina",
+            "sourceName": "开源中国 OSCHINA",
+            "author": null,
+            "summary": "先低头看一眼你现在电脑的 Dock 或任务栏： 开着 3 个终端 Tab——左边 Claude Code、中间 Codex、右边 Gemini 或 Kimi，每换一个工具就要记一套命令参数、环境变量和登录态； 挂着一个吃掉 4GB 内存的重型 IDE，往往只是为了看一眼 200 行 Git Diff 和 Blame； 开着数据库客户端、SSH 工具、API 调试软件，浏览器里还常...",
+            "originalUrl": "https://www.oschina.net/news/504635",
+            "publishedAt": "2026-12-29T14:02:53.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "Gemini",
+              "Kimi",
+              "AI 编程实战"
+            ]
+          },
+          {
+            "id": "oschina_a87c8c2bf25a6d",
+            "title": "微软用 AI 重写 Windows 11 内置“图库”应用，代码命名出现“VibePhotos”",
+            "sourceId": "oschina",
+            "sourceName": "开源中国 OSCHINA",
+            "author": null,
+            "summary": "Windows 工程师近日分享了用 AI 重构 Windows 11 内置照片应用\"Gallery\"的经历，并表示最开始用的是 Claude Code，之后才转到 GitHub Copilot。 据工程师描述，2024 年底，团队已经在 VS Code 里用 GitHub Copilot 搭过一个玩具级的 WebGL 画廊；2025 年初又试过把每张照片当成页面上的独立元素。那时候的 agentic 编程既...",
+            "originalUrl": "https://www.oschina.net/news/504634/windows11-photos-app-front-end-rebuilt-with-ai-agents",
+            "publishedAt": "2026-12-29T10:59:47.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Copilot",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "分享"
+            ]
+          },
+          {
+            "id": "v2ex_1268683",
+            "title": "平常使用 codex 时，梯子需要开 tun 模式吗？开了 tun 模式问题好多",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "itechnology",
+            "summary": "你们平常用 codex 的时候会开启梯子的 tun 模式吗？ 担心 ChatGPT 封号，所以我每次都是用 tun 模式，但我发现用 tun 模式问题很大，网络时不时会连接不上，微信有时候也会加载不出图片、发不出消息（即使我在全局扩展脚本中已经把相关的域名设置为直连），改成系统代理模式就完全正常。 最关键是即使开了 tun 模式，codex 也经常出现“正在重新连接”的情况，我以为是被降智了，测了一下，又没被降智。",
+            "originalUrl": "https://www.v2ex.com/t/1268683",
+            "publishedAt": "2026-12-30T02:15:38.000Z",
+            "likes": null,
+            "replies": 61,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "AI 编程实战",
+              "问题",
+              "OpenAI"
+            ]
+          },
+          {
+            "id": "v2ex_1268544",
+            "title": "虽然我也痛恨 anthropic，但悲观的觉得，A/的地位可能会越来越稳",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "kkryyes",
+            "summary": "别看现在国内外对 anthropic 喊打喊杀，但我觉得 A/可能就会在这种舆论狂潮中越来越稳。 负面舆论有时候比正面舆论传播效率更高。 想想谷歌刚诞生那几年，天天上负面头条，最后不也是全球统治力爆棚了。A/这波同理。",
+            "originalUrl": "https://www.v2ex.com/t/1268544",
+            "publishedAt": "2026-12-29T09:09:25.000Z",
+            "likes": null,
+            "replies": 71,
+            "views": null,
+            "tags": [
+              "Claude"
+            ]
+          }
+        ],
+        "devPractices": [
+          {
+            "id": "v2ex_1268898",
+            "title": "[送 30 个 14 天 Pro 体验] 给之前做的「红研」插件开源了零 Cookie 本地 MCP，直接让 Claude Code / Cursor / 豆包分析小红书、抖音、B 站和 YouTube",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "zhangxun",
+            "summary": "三周前在 /go/create 发过自己独立开发的浏览器侧栏插件「红研」，当时还只能看小红书和抖音，收到不少 V 友很实在的建议。这二十多天把呼声最高的两件事啃下来了，今天开源了配套的本地 MCP，顺便给 V 友送 30 个 14 天专业版体验名额求拍砖。 一、支持平台扩到了五端，顺手做了离线省钱方案 现在已经支持小红书、抖音、B 站（支持多 P 课程分集按集隔离）、YouTube（按同频道近期中位数算 Outlie…",
+            "originalUrl": "https://www.v2ex.com/t/1268898",
+            "publishedAt": "2026-12-30T16:07:50.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Cursor",
+              "Claude",
+              "豆包",
+              "AI 编程实战",
+              "MCP"
+            ]
+          },
+          {
+            "id": "juejin_pin_7724967312226713626",
+            "title": "用了一个多月 Orca（MIT 开源，GitHub 22.4 万星），后台跑出 11,066 次智能体、76 天工时、3,159 个 PR，把给…",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "孟健AI编程",
+            "summary": "#AI 编程# 用了一个多月 Orca（MIT 开源，GitHub 22.4 万星），后台跑出 11,066 次智能体、76 天工时、3,159 个 PR，把给新手的 0 到 1 上手要点和 4 个真踩过的坑浓缩成一条沸点： 核心玩法就两条： 1. 把贵的旗舰模型（Claude / Codex）当主控只拆活、看汇报、拍板，体力活派给包月的 Kimi K3.1 Pro / GLM-5.4 / Grok 4.7（我实测…",
+            "originalUrl": "https://juejin.cn/pin/7724967312226713626",
+            "publishedAt": "2026-12-30T14:02:03.000Z",
+            "likes": 4,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Codex",
+              "Claude",
+              "Kimi",
+              "GLM",
+              "Grok",
+              "AI 编程实战"
+            ]
+          },
+          {
+            "id": "v2ex_1268840",
+            "title": "[开源] 我做了一个原生 Mac + iPhone 终端，可以躺在沙发上继续指挥 Claude Code 和 Codex 写代码",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "charsdavy",
+            "summary": "仓库地址：https://github.com/charsdavy/tentacle",
+            "originalUrl": "https://www.v2ex.com/t/1268840",
+            "publishedAt": "2026-12-30T09:37:23.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "AI Agent 智能体"
+            ]
+          },
+          {
+            "id": "juejin_7724853367696818212",
+            "title": "前端 AI 编程环境搭建（VSCode+Claude+DS）",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "时光足迹",
+            "summary": "本文搭建一套 VSCode + Claude Code + CC Switch + DeepSeek的前端 AI 开发环境，并附上前端工程师常用的插件与 Skills 清单",
+            "originalUrl": "https://juejin.cn/post/7724853367696818212",
+            "publishedAt": "2026-12-30T06:34:35.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 101,
+            "tags": [
+              "Claude Code",
+              "Claude",
+              "DeepSeek",
+              "AI 编程实战",
+              "AI Skills",
+              "前端"
+            ]
+          },
+          {
+            "id": "juejin_pin_7724754631506935848",
+            "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "科技热点",
+            "summary": "#每日快讯# Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本 GitHub 表示，Copilot Fusion 将多模型编排、基于轮次的自适应推理强度、智能路由和提示词缓存优化结合在一起，能够在大幅降低成本的同时提升代码智能体的表现。 在智能体编程中，解决你问题的最佳答案可能需要不止一个模型。Copilot Fusion 不是为每…",
+            "originalUrl": "https://juejin.cn/pin/7724754631506935848",
+            "publishedAt": "2026-12-30T06:00:13.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Copilot",
+              "AI Agent",
+              "开源项目",
+              "问题",
+              "解决",
+              "沸点"
+            ]
+          }
+        ],
+        "openSourceProjects": [
+          {
+            "id": "github_openclaw_openclaw",
+            "name": "openclaw/openclaw",
+            "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+            "url": "https://github.com/openclaw/openclaw",
+            "language": "TypeScript",
+            "stars": 397139,
+            "latestVersion": "v2026.12.23",
+            "category": "AI Agent"
+          },
+          {
+            "id": "github_anomalyco_opencode",
+            "name": "anomalyco/opencode",
+            "description": "The open source coding agent.",
+            "url": "https://github.com/anomalyco/opencode",
+            "language": "Rust",
+            "stars": 238002,
+            "latestVersion": "v2.7.0",
+            "category": "AI 编程工具"
+          },
+          {
+            "id": "github_modelcontextprotocol_servers",
+            "name": "modelcontextprotocol/servers",
+            "description": "Model Context Protocol Reference Servers",
+            "url": "https://github.com/modelcontextprotocol/servers",
+            "language": "TypeScript",
+            "stars": 93318,
+            "latestVersion": "v2.10.0",
+            "category": "MCP Servers"
+          },
+          {
+            "id": "github_langchain-ai_langgraph",
+            "name": "langchain-ai/langgraph",
+            "description": "Build resilient agents.",
+            "url": "https://github.com/langchain-ai/langgraph",
+            "language": "Python",
+            "stars": 47037,
+            "latestVersion": "checkpointpostgres==3.3.1",
+            "category": "AI 编程框架"
+          },
+          {
+            "id": "github_google-gemini_gemini-cli",
+            "name": "google-gemini/gemini-cli",
+            "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+            "url": "https://github.com/google-gemini/gemini-cli",
+            "language": "TypeScript",
+            "stars": 110451,
+            "latestVersion": "v0.74.1",
+            "category": "AI 编程工具"
+          }
+        ],
+        "worthReading": [
+          {
+            "id": "v2ex_1268898",
+            "title": "[送 30 个 14 天 Pro 体验] 给之前做的「红研」插件开源了零 Cookie 本地 MCP，直接让 Claude Code / Cursor / 豆包分析小红书、抖音、B 站和 YouTube",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "zhangxun",
+            "summary": "三周前在 /go/create 发过自己独立开发的浏览器侧栏插件「红研」，当时还只能看小红书和抖音，收到不少 V 友很实在的建议。这二十多天把呼声最高的两件事啃下来了，今天开源了配套的本地 MCP，顺便给 V 友送 30 个 14 天专业版体验名额求拍砖。 一、支持平台扩到了五端，顺手做了离线省钱方案 现在已经支持小红书、抖音、B 站（支持多 P 课程分集按集隔离）、YouTube（按同频道近期中位数算 Outlie…",
+            "originalUrl": "https://www.v2ex.com/t/1268898",
+            "publishedAt": "2026-12-30T16:07:50.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Cursor",
+              "Claude",
+              "豆包",
+              "AI 编程实战",
+              "MCP"
+            ]
+          },
+          {
+            "id": "juejin_pin_7724967312226713626",
+            "title": "用了一个多月 Orca（MIT 开源，GitHub 22.4 万星），后台跑出 11,066 次智能体、76 天工时、3,159 个 PR，把给…",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "孟健AI编程",
+            "summary": "#AI 编程# 用了一个多月 Orca（MIT 开源，GitHub 22.4 万星），后台跑出 11,066 次智能体、76 天工时、3,159 个 PR，把给新手的 0 到 1 上手要点和 4 个真踩过的坑浓缩成一条沸点： 核心玩法就两条： 1. 把贵的旗舰模型（Claude / Codex）当主控只拆活、看汇报、拍板，体力活派给包月的 Kimi K3.1 Pro / GLM-5.4 / Grok 4.7（我实测…",
+            "originalUrl": "https://juejin.cn/pin/7724967312226713626",
+            "publishedAt": "2026-12-30T14:02:03.000Z",
+            "likes": 4,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Codex",
+              "Claude",
+              "Kimi",
+              "GLM",
+              "Grok",
+              "AI 编程实战"
+            ]
+          },
+          {
+            "id": "v2ex_1268840",
+            "title": "[开源] 我做了一个原生 Mac + iPhone 终端，可以躺在沙发上继续指挥 Claude Code 和 Codex 写代码",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "charsdavy",
+            "summary": "仓库地址：https://github.com/charsdavy/tentacle",
+            "originalUrl": "https://www.v2ex.com/t/1268840",
+            "publishedAt": "2026-12-30T09:37:23.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "AI Agent 智能体"
+            ]
+          },
+          {
+            "id": "juejin_7724853367696818212",
+            "title": "前端 AI 编程环境搭建（VSCode+Claude+DS）",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "时光足迹",
+            "summary": "本文搭建一套 VSCode + Claude Code + CC Switch + DeepSeek的前端 AI 开发环境，并附上前端工程师常用的插件与 Skills 清单",
+            "originalUrl": "https://juejin.cn/post/7724853367696818212",
+            "publishedAt": "2026-12-30T06:34:35.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 101,
+            "tags": [
+              "Claude Code",
+              "Claude",
+              "DeepSeek",
+              "AI 编程实战",
+              "AI Skills",
+              "前端"
+            ]
+          },
+          {
+            "id": "juejin_pin_7724754631506935848",
+            "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "科技热点",
+            "summary": "#每日快讯# Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本 GitHub 表示，Copilot Fusion 将多模型编排、基于轮次的自适应推理强度、智能路由和提示词缓存优化结合在一起，能够在大幅降低成本的同时提升代码智能体的表现。 在智能体编程中，解决你问题的最佳答案可能需要不止一个模型。Copilot Fusion 不是为每…",
+            "originalUrl": "https://juejin.cn/pin/7724754631506935848",
+            "publishedAt": "2026-12-30T06:00:13.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Copilot",
+              "AI Agent",
+              "开源项目",
+              "问题",
+              "解决",
+              "沸点"
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-30",
       "generatedAt": "2026-12-30T14:11:21.287Z",
