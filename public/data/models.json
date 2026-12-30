@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T06:09:47.972Z",
+  "updatedAt": "2026-12-30T14:11:21.243Z",
   "models": [
     {
       "id": "gpt",
@@ -17,7 +17,7 @@
         "o4-mini",
         "gpt"
       ],
-      "postCount": 240
+      "postCount": 244
     },
     {
       "id": "claude",
@@ -29,7 +29,7 @@
         "opus",
         "anthropic"
       ],
-      "postCount": 247
+      "postCount": 258
     },
     {
       "id": "gemini",
@@ -41,7 +41,7 @@
         "gemini 3",
         "google ai studio"
       ],
-      "postCount": 109
+      "postCount": 111
     },
     {
       "id": "deepseek",
@@ -53,7 +53,7 @@
         "deepseek-r1",
         "deepseek-v3"
       ],
-      "postCount": 60
+      "postCount": 64
     },
     {
       "id": "qwen",
@@ -66,7 +66,7 @@
         "qwen3",
         "qwen-coder"
       ],
-      "postCount": 21
+      "postCount": 22
     },
     {
       "id": "kimi",
@@ -78,7 +78,7 @@
         "月之暗面",
         "kimi k2"
       ],
-      "postCount": 21
+      "postCount": 22
     },
     {
       "id": "glm",
@@ -92,7 +92,7 @@
         "glm-4.5",
         "glm-5"
       ],
-      "postCount": 9
+      "postCount": 11
     },
     {
       "id": "minimax",
@@ -125,7 +125,7 @@
         "grok",
         "xai"
       ],
-      "postCount": 13
+      "postCount": 14
     },
     {
       "id": "llama",
@@ -167,7 +167,7 @@
         "本地部署",
         "vllm"
       ],
-      "postCount": 237
+      "postCount": 244
     }
   ]
 }

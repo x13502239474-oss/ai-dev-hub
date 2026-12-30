@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-30T06:09:48.027Z",
+  "updatedAt": "2026-12-30T14:11:21.288Z",
   "latestDate": "2026-12-30",
   "digests": [
     {
       "date": "2026-12-30",
-      "generatedAt": "2026-12-30T06:09:48.026Z",
+      "generatedAt": "2026-12-30T14:11:21.287Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 157 条真实社区帖子与 90 个开源项目自动汇总生成。",
+      "notice": "基于 156 条真实社区帖子与 90 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 157,
-        "recent48hCount": 157,
+        "totalPostsEvaluated": 156,
+        "recent48hCount": 156,
         "sourcesCount": 8,
         "projectsCount": 5
       },
@@ -35,6 +35,26 @@
             ]
           },
           {
+            "id": "v2ex_1268683",
+            "title": "平常使用 codex 时，梯子需要开 tun 模式吗？开了 tun 模式问题好多",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "itechnology",
+            "summary": "你们平常用 codex 的时候会开启梯子的 tun 模式吗？ 担心 ChatGPT 封号，所以我每次都是用 tun 模式，但我发现用 tun 模式问题很大，网络时不时会连接不上，微信有时候也会加载不出图片、发不出消息（即使我在全局扩展脚本中已经把相关的域名设置为直连），改成系统代理模式就完全正常。 最关键是即使开了 tun 模式，codex 也经常出现“正在重新连接”的情况，我以为是被降智了，测了一下，又没被降智。",
+            "originalUrl": "https://www.v2ex.com/t/1268683",
+            "publishedAt": "2026-12-30T02:15:38.000Z",
+            "likes": null,
+            "replies": 57,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "AI 编程实战",
+              "问题",
+              "OpenAI"
+            ]
+          },
+          {
             "id": "eleduck_ZXf858",
             "title": "远程找大模型微调/LoRA，也找 Dify/n8n/AI Agent 开发",
             "sourceId": "eleduck",
@@ -44,8 +64,8 @@
             "originalUrl": "https://eleduck.com/posts/ZXf858",
             "publishedAt": "2026-12-28T15:44:12.896Z",
             "likes": 1,
-            "replies": 61,
-            "views": 1031,
+            "replies": 62,
+            "views": 1273,
             "tags": [
               "AI Agent",
               "AI 自动化",
@@ -89,45 +109,91 @@
             ]
           },
           {
-            "id": "csdn_173137702",
-            "title": "一张地铁站照片如何生成可交互 3D 网页：WorkBuddy（DeepSeek-V4.1-Flash）+ EdgeOne Makers Skills 实录",
-            "sourceId": "csdn",
-            "sourceName": "CSDN",
-            "author": "夜郎king",
-            "summary": "",
-            "originalUrl": "https://blog.csdn.net/yelangkingwuzuhu/article/details/173137702",
-            "publishedAt": "2026-12-28T10:00:00.000Z",
-            "likes": 27,
-            "replies": 23,
-            "views": 2075,
-            "tags": [
-              "DeepSeek",
-              "网站开发",
-              "AI Skills",
-              "blog"
-            ]
-          },
-          {
-            "id": "v2ex_1268285",
-            "title": "人在外面，Codex 等待批准？现在打开微信就能处理了！",
+            "id": "v2ex_1268835",
+            "title": "我拥有 ChatGPT Pro、Google AI Pro、Cursor Pro，Token 用不完，有点创意和想象力但不多，也没有生产资料，我现在只有迷茫。",
             "sourceId": "v2ex",
             "sourceName": "V2EX",
-            "author": "joinwell52",
-            "summary": "微信桥 0.3.9 把 Codex 的部分原生审批接到了微信里。 出门前让 Codex 整理销售报告，路上才发现它在等你确认能不能读取另一个目录的表格。现在可以在个人微信点开申请，核对后选「允许一次」。如果下一步它要覆盖原表，可以单独拒绝。 我们用只读命令测了一次。17:00:31 电脑收到手机的允许决定，17:00:32 原命令返回时间和进程信息，没有重新提交任务。 电脑需保持在线，配置好 HTTPS 转发并信任审…",
-            "originalUrl": "https://www.v2ex.com/t/1268285",
-            "publishedAt": "2026-12-28T11:35:12.000Z",
+            "author": "FringJX",
+            "summary": "如标题所述，最近一直在工作之余尝试用 Ai 做点小东西、自媒体，反复实验了一些东西，一点流量都没有，想赚一点工作之外的收入基本上宣告失败。 这真的是认知有问题吗？有点迷茫了，程序员行业已经这样了，这辈子还能赚到养老钱吗？ 所做的一些尝试 https://me.yayalu.top 目前为止收入不到 200 人民币",
+            "originalUrl": "https://www.v2ex.com/t/1268835",
+            "publishedAt": "2026-12-30T09:22:24.000Z",
             "likes": null,
-            "replies": 11,
+            "replies": 16,
             "views": null,
             "tags": [
-              "Codex",
+              "Cursor",
               "GPT",
               "AI 编程实战",
-              "OpenAI"
+              "项目变现",
+              "问题",
+              "收入"
             ]
           }
         ],
         "toolUpdates": [
+          {
+            "id": "juejin_pin_7724967312226713626",
+            "title": "用了一个多月 Orca（MIT 开源，GitHub 22.4 万星），后台跑出 11,066 次智能体、76 天工时、3,159 个 PR，把给…",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "孟健AI编程",
+            "summary": "#AI 编程# 用了一个多月 Orca（MIT 开源，GitHub 22.4 万星），后台跑出 11,066 次智能体、76 天工时、3,159 个 PR，把给新手的 0 到 1 上手要点和 4 个真踩过的坑浓缩成一条沸点： 核心玩法就两条： 1. 把贵的旗舰模型（Claude / Codex）当主控只拆活、看汇报、拍板，体力活派给包月的 Kimi K3.1 Pro / GLM-5.4 / Grok 4.7（我实测…",
+            "originalUrl": "https://juejin.cn/pin/7724967312226713626",
+            "publishedAt": "2026-12-30T14:02:03.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Codex",
+              "Claude",
+              "Kimi",
+              "GLM",
+              "Grok",
+              "AI 编程实战"
+            ]
+          },
+          {
+            "id": "v2ex_1268840",
+            "title": "[开源] 我做了一个原生 Mac + iPhone 终端，可以躺在沙发上继续指挥 Claude Code 和 Codex 写代码",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "charsdavy",
+            "summary": "仓库地址：https://github.com/charsdavy/tentacle",
+            "originalUrl": "https://www.v2ex.com/t/1268840",
+            "publishedAt": "2026-12-30T09:37:23.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "AI Agent 智能体"
+            ]
+          },
+          {
+            "id": "juejin_7724853367696818212",
+            "title": "前端 AI 编程环境搭建（VSCode+Claude+DS）",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "时光足迹",
+            "summary": "本文搭建一套 VSCode + Claude Code + CC Switch + DeepSeek的前端 AI 开发环境，并附上前端工程师常用的插件与 Skills 清单",
+            "originalUrl": "https://juejin.cn/post/7724853367696818212",
+            "publishedAt": "2026-12-30T06:34:35.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 86,
+            "tags": [
+              "Claude Code",
+              "Claude",
+              "DeepSeek",
+              "AI 编程实战",
+              "AI Skills",
+              "前端"
+            ]
+          },
           {
             "id": "juejin_pin_7724754631506935848",
             "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
@@ -168,69 +234,6 @@
               "Claude",
               "AI 编程实战",
               "分享"
-            ]
-          },
-          {
-            "id": "juejin_7724614148994957363",
-            "title": "Claude 之父教你用 Claude",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "cxuanAI",
-            "summary": "Boris Cherny 分享 12 个 Claude Code 技巧：Projects 编排、云端运行、Auto 模式、自验证与 Routine 自动化，一整套新时代 AI 工程方法论。",
-            "originalUrl": "https://juejin.cn/post/7724614148994957363",
-            "publishedAt": "2026-12-29T13:26:30.000Z",
-            "likes": 1,
-            "replies": 0,
-            "views": 47,
-            "tags": [
-              "Claude Code",
-              "Claude",
-              "AI 编程实战",
-              "AI 自动化",
-              "分享",
-              "AI编程"
-            ]
-          },
-          {
-            "id": "v2ex_1268485",
-            "title": "GPT/Gemini Plus / Pro 正价代充 Codex 额度充值 平稳运行 4 月+",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "tokyo11",
-            "summary": "GPT Plus / Pro 订阅代充值 💰 GPT Plus：120 元/月 gemini Pro 代充 Codex 额度充值 ✅ 充值到您自己的账号，支持续费 ✅ 全流程自助 有问题联系客服 16 小时在线 ✅ OpenAI 官方直充，长期稳定使用 ✅ 质保 30 天订阅，包售后服务 已帮 V 友代充超过 150 例 🌐 自助充值网站： https://tokyo112.com/ 支持沉浸式全程自助充值。 需…",
-            "originalUrl": "https://www.v2ex.com/t/1268485",
-            "publishedAt": "2026-12-29T06:31:31.000Z",
-            "likes": null,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "Codex",
-              "GPT",
-              "Gemini",
-              "AI 编程实战",
-              "网站开发",
-              "问题"
-            ]
-          },
-          {
-            "id": "v2ex_1268477",
-            "title": "开源：给 Codex 写了个 GEO Skill，研究一下用户怎么问 AI，AI 又怎么搜",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "bysocket",
-            "summary": "以前写代码 & SEO 建站，研究用户在 Google 搜什么。 现在做 GEO，还得研究用户怎么问 AI，以及 AI 拿着这些问题又去搜了什么。 索性写了个工具，开源了。 GitHub：https://github.com/JeffLi1993/aeo-prompt-research 支持 Skill、MCP、CLI，安装后一句话就能跑。 ```bash npx skills add https://github.…",
-            "originalUrl": "https://www.v2ex.com/t/1268477",
-            "publishedAt": "2026-12-29T06:13:37.000Z",
-            "likes": null,
-            "replies": 4,
-            "views": null,
-            "tags": [
-              "Codex",
-              "GPT",
-              "AI 编程实战",
-              "网站开发",
-              "问题",
-              "OpenAI"
             ]
           }
         ],
@@ -305,8 +308,8 @@
             "originalUrl": "https://eleduck.com/posts/ZXf858",
             "publishedAt": "2026-12-28T15:44:12.896Z",
             "likes": 1,
-            "replies": 61,
-            "views": 1031,
+            "replies": 62,
+            "views": 1273,
             "tags": [
               "AI Agent",
               "AI 自动化",
@@ -340,6 +343,69 @@
         ],
         "devPractices": [
           {
+            "id": "juejin_pin_7724967312226713626",
+            "title": "用了一个多月 Orca（MIT 开源，GitHub 22.4 万星），后台跑出 11,066 次智能体、76 天工时、3,159 个 PR，把给…",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "孟健AI编程",
+            "summary": "#AI 编程# 用了一个多月 Orca（MIT 开源，GitHub 22.4 万星），后台跑出 11,066 次智能体、76 天工时、3,159 个 PR，把给新手的 0 到 1 上手要点和 4 个真踩过的坑浓缩成一条沸点： 核心玩法就两条： 1. 把贵的旗舰模型（Claude / Codex）当主控只拆活、看汇报、拍板，体力活派给包月的 Kimi K3.1 Pro / GLM-5.4 / Grok 4.7（我实测…",
+            "originalUrl": "https://juejin.cn/pin/7724967312226713626",
+            "publishedAt": "2026-12-30T14:02:03.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Codex",
+              "Claude",
+              "Kimi",
+              "GLM",
+              "Grok",
+              "AI 编程实战"
+            ]
+          },
+          {
+            "id": "v2ex_1268840",
+            "title": "[开源] 我做了一个原生 Mac + iPhone 终端，可以躺在沙发上继续指挥 Claude Code 和 Codex 写代码",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "charsdavy",
+            "summary": "仓库地址：https://github.com/charsdavy/tentacle",
+            "originalUrl": "https://www.v2ex.com/t/1268840",
+            "publishedAt": "2026-12-30T09:37:23.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "AI Agent 智能体"
+            ]
+          },
+          {
+            "id": "juejin_7724853367696818212",
+            "title": "前端 AI 编程环境搭建（VSCode+Claude+DS）",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "时光足迹",
+            "summary": "本文搭建一套 VSCode + Claude Code + CC Switch + DeepSeek的前端 AI 开发环境，并附上前端工程师常用的插件与 Skills 清单",
+            "originalUrl": "https://juejin.cn/post/7724853367696818212",
+            "publishedAt": "2026-12-30T06:34:35.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 86,
+            "tags": [
+              "Claude Code",
+              "Claude",
+              "DeepSeek",
+              "AI 编程实战",
+              "AI Skills",
+              "前端"
+            ]
+          },
+          {
             "id": "juejin_pin_7724754631506935848",
             "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
             "sourceId": "juejin",
@@ -379,69 +445,6 @@
               "Claude",
               "AI 编程实战",
               "分享"
-            ]
-          },
-          {
-            "id": "juejin_7724614148994957363",
-            "title": "Claude 之父教你用 Claude",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "cxuanAI",
-            "summary": "Boris Cherny 分享 12 个 Claude Code 技巧：Projects 编排、云端运行、Auto 模式、自验证与 Routine 自动化，一整套新时代 AI 工程方法论。",
-            "originalUrl": "https://juejin.cn/post/7724614148994957363",
-            "publishedAt": "2026-12-29T13:26:30.000Z",
-            "likes": 1,
-            "replies": 0,
-            "views": 47,
-            "tags": [
-              "Claude Code",
-              "Claude",
-              "AI 编程实战",
-              "AI 自动化",
-              "分享",
-              "AI编程"
-            ]
-          },
-          {
-            "id": "v2ex_1268485",
-            "title": "GPT/Gemini Plus / Pro 正价代充 Codex 额度充值 平稳运行 4 月+",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "tokyo11",
-            "summary": "GPT Plus / Pro 订阅代充值 💰 GPT Plus：120 元/月 gemini Pro 代充 Codex 额度充值 ✅ 充值到您自己的账号，支持续费 ✅ 全流程自助 有问题联系客服 16 小时在线 ✅ OpenAI 官方直充，长期稳定使用 ✅ 质保 30 天订阅，包售后服务 已帮 V 友代充超过 150 例 🌐 自助充值网站： https://tokyo112.com/ 支持沉浸式全程自助充值。 需…",
-            "originalUrl": "https://www.v2ex.com/t/1268485",
-            "publishedAt": "2026-12-29T06:31:31.000Z",
-            "likes": null,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "Codex",
-              "GPT",
-              "Gemini",
-              "AI 编程实战",
-              "网站开发",
-              "问题"
-            ]
-          },
-          {
-            "id": "v2ex_1268477",
-            "title": "开源：给 Codex 写了个 GEO Skill，研究一下用户怎么问 AI，AI 又怎么搜",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "bysocket",
-            "summary": "以前写代码 & SEO 建站，研究用户在 Google 搜什么。 现在做 GEO，还得研究用户怎么问 AI，以及 AI 拿着这些问题又去搜了什么。 索性写了个工具，开源了。 GitHub：https://github.com/JeffLi1993/aeo-prompt-research 支持 Skill、MCP、CLI，安装后一句话就能跑。 ```bash npx skills add https://github.…",
-            "originalUrl": "https://www.v2ex.com/t/1268477",
-            "publishedAt": "2026-12-29T06:13:37.000Z",
-            "likes": null,
-            "replies": 4,
-            "views": null,
-            "tags": [
-              "Codex",
-              "GPT",
-              "AI 编程实战",
-              "网站开发",
-              "问题",
-              "OpenAI"
             ]
           }
         ],
@@ -452,19 +455,9 @@
             "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
             "url": "https://github.com/openclaw/openclaw",
             "language": "TypeScript",
-            "stars": 397068,
+            "stars": 397101,
             "latestVersion": "v2026.12.23",
             "category": "AI Agent"
-          },
-          {
-            "id": "github_langgenius_dify",
-            "name": "langgenius/dify",
-            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
-            "url": "https://github.com/langgenius/dify",
-            "language": "Python",
-            "stars": 163964,
-            "latestVersion": "1.21.1",
-            "category": "AI 自动化工具"
           },
           {
             "id": "github_anomalyco_opencode",
@@ -472,19 +465,19 @@
             "description": "The open source coding agent.",
             "url": "https://github.com/anomalyco/opencode",
             "language": "Rust",
-            "stars": 237724,
+            "stars": 237868,
             "latestVersion": "v2.7.0",
             "category": "AI 编程工具"
           },
           {
-            "id": "github_langchain-ai_langgraph",
-            "name": "langchain-ai/langgraph",
-            "description": "Build resilient agents.",
-            "url": "https://github.com/langchain-ai/langgraph",
+            "id": "github_langgenius_dify",
+            "name": "langgenius/dify",
+            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
+            "url": "https://github.com/langgenius/dify",
             "language": "Python",
-            "stars": 46992,
-            "latestVersion": "checkpointpostgres==3.3.1",
-            "category": "AI 编程框架"
+            "stars": 163988,
+            "latestVersion": "1.21.1",
+            "category": "AI 自动化工具"
           },
           {
             "id": "github_anthropics_claude-code",
@@ -492,12 +485,85 @@
             "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows…",
             "url": "https://github.com/anthropics/claude-code",
             "language": "TypeScript",
-            "stars": 160950,
+            "stars": 160985,
             "latestVersion": "v2.1.358",
             "category": "AI 编程工具"
+          },
+          {
+            "id": "github_vercel_ai",
+            "name": "vercel/ai",
+            "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
+            "url": "https://github.com/vercel/ai",
+            "language": "TypeScript",
+            "stars": 28806,
+            "latestVersion": "@ai-sdk/vue@3.0.356",
+            "category": "AI 编程框架"
           }
         ],
         "worthReading": [
+          {
+            "id": "juejin_pin_7724967312226713626",
+            "title": "用了一个多月 Orca（MIT 开源，GitHub 22.4 万星），后台跑出 11,066 次智能体、76 天工时、3,159 个 PR，把给…",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "孟健AI编程",
+            "summary": "#AI 编程# 用了一个多月 Orca（MIT 开源，GitHub 22.4 万星），后台跑出 11,066 次智能体、76 天工时、3,159 个 PR，把给新手的 0 到 1 上手要点和 4 个真踩过的坑浓缩成一条沸点： 核心玩法就两条： 1. 把贵的旗舰模型（Claude / Codex）当主控只拆活、看汇报、拍板，体力活派给包月的 Kimi K3.1 Pro / GLM-5.4 / Grok 4.7（我实测…",
+            "originalUrl": "https://juejin.cn/pin/7724967312226713626",
+            "publishedAt": "2026-12-30T14:02:03.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Codex",
+              "Claude",
+              "Kimi",
+              "GLM",
+              "Grok",
+              "AI 编程实战"
+            ]
+          },
+          {
+            "id": "v2ex_1268840",
+            "title": "[开源] 我做了一个原生 Mac + iPhone 终端，可以躺在沙发上继续指挥 Claude Code 和 Codex 写代码",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "charsdavy",
+            "summary": "仓库地址：https://github.com/charsdavy/tentacle",
+            "originalUrl": "https://www.v2ex.com/t/1268840",
+            "publishedAt": "2026-12-30T09:37:23.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "AI Agent 智能体"
+            ]
+          },
+          {
+            "id": "juejin_7724853367696818212",
+            "title": "前端 AI 编程环境搭建（VSCode+Claude+DS）",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "时光足迹",
+            "summary": "本文搭建一套 VSCode + Claude Code + CC Switch + DeepSeek的前端 AI 开发环境，并附上前端工程师常用的插件与 Skills 清单",
+            "originalUrl": "https://juejin.cn/post/7724853367696818212",
+            "publishedAt": "2026-12-30T06:34:35.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 86,
+            "tags": [
+              "Claude Code",
+              "Claude",
+              "DeepSeek",
+              "AI 编程实战",
+              "AI Skills",
+              "前端"
+            ]
+          },
           {
             "id": "juejin_pin_7724754631506935848",
             "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
@@ -538,69 +604,6 @@
               "Claude",
               "AI 编程实战",
               "分享"
-            ]
-          },
-          {
-            "id": "juejin_7724614148994957363",
-            "title": "Claude 之父教你用 Claude",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "cxuanAI",
-            "summary": "Boris Cherny 分享 12 个 Claude Code 技巧：Projects 编排、云端运行、Auto 模式、自验证与 Routine 自动化，一整套新时代 AI 工程方法论。",
-            "originalUrl": "https://juejin.cn/post/7724614148994957363",
-            "publishedAt": "2026-12-29T13:26:30.000Z",
-            "likes": 1,
-            "replies": 0,
-            "views": 47,
-            "tags": [
-              "Claude Code",
-              "Claude",
-              "AI 编程实战",
-              "AI 自动化",
-              "分享",
-              "AI编程"
-            ]
-          },
-          {
-            "id": "v2ex_1268485",
-            "title": "GPT/Gemini Plus / Pro 正价代充 Codex 额度充值 平稳运行 4 月+",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "tokyo11",
-            "summary": "GPT Plus / Pro 订阅代充值 💰 GPT Plus：120 元/月 gemini Pro 代充 Codex 额度充值 ✅ 充值到您自己的账号，支持续费 ✅ 全流程自助 有问题联系客服 16 小时在线 ✅ OpenAI 官方直充，长期稳定使用 ✅ 质保 30 天订阅，包售后服务 已帮 V 友代充超过 150 例 🌐 自助充值网站： https://tokyo112.com/ 支持沉浸式全程自助充值。 需…",
-            "originalUrl": "https://www.v2ex.com/t/1268485",
-            "publishedAt": "2026-12-29T06:31:31.000Z",
-            "likes": null,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "Codex",
-              "GPT",
-              "Gemini",
-              "AI 编程实战",
-              "网站开发",
-              "问题"
-            ]
-          },
-          {
-            "id": "v2ex_1268477",
-            "title": "开源：给 Codex 写了个 GEO Skill，研究一下用户怎么问 AI，AI 又怎么搜",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "bysocket",
-            "summary": "以前写代码 & SEO 建站，研究用户在 Google 搜什么。 现在做 GEO，还得研究用户怎么问 AI，以及 AI 拿着这些问题又去搜了什么。 索性写了个工具，开源了。 GitHub：https://github.com/JeffLi1993/aeo-prompt-research 支持 Skill、MCP、CLI，安装后一句话就能跑。 ```bash npx skills add https://github.…",
-            "originalUrl": "https://www.v2ex.com/t/1268477",
-            "publishedAt": "2026-12-29T06:13:37.000Z",
-            "likes": null,
-            "replies": 4,
-            "views": null,
-            "tags": [
-              "Codex",
-              "GPT",
-              "AI 编程实战",
-              "网站开发",
-              "问题",
-              "OpenAI"
             ]
           }
         ]
