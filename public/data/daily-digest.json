@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-30T23:40:38.055Z",
+  "updatedAt": "2026-12-31T06:09:05.526Z",
   "latestDate": "2026-12-31",
   "digests": [
     {
       "date": "2026-12-31",
-      "generatedAt": "2026-12-30T23:40:38.055Z",
+      "generatedAt": "2026-12-31T06:09:05.525Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 148 条真实社区帖子与 90 个开源项目自动汇总生成。",
+      "notice": "基于 164 条真实社区帖子与 90 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 148,
-        "recent48hCount": 148,
+        "totalPostsEvaluated": 164,
+        "recent48hCount": 164,
         "sourcesCount": 8,
         "projectsCount": 5
       },
@@ -45,9 +45,9 @@
             "summary": "",
             "originalUrl": "https://blog.csdn.net/qq_36034945/article/details/173251565",
             "publishedAt": "2026-12-30T05:00:00.000Z",
-            "likes": 32,
+            "likes": 35,
             "replies": 0,
-            "views": 8793,
+            "views": 10532,
             "tags": [
               "AI Agent",
               "blog"
@@ -108,28 +108,68 @@
             ]
           },
           {
-            "id": "v2ex_1268477",
-            "title": "开源：给 Codex 写了个 GEO Skill，研究一下用户怎么问 AI，AI 又怎么搜",
+            "id": "v2ex_1268925",
+            "title": "做个验证码识别的小接口，AI 不给我干。",
             "sourceId": "v2ex",
             "sourceName": "V2EX",
-            "author": "bysocket",
-            "summary": "以前写代码 & SEO 建站，研究用户在 Google 搜什么。 现在做 GEO，还得研究用户怎么问 AI，以及 AI 拿着这些问题又去搜了什么。 索性写了个工具，开源了。 GitHub：https://github.com/JeffLi1993/aeo-prompt-research 支持 Skill、MCP、CLI，安装后一句话就能跑。 ```bash npx skills add https://github.…",
-            "originalUrl": "https://www.v2ex.com/t/1268477",
-            "publishedAt": "2026-12-29T06:13:37.000Z",
+            "author": "tuutoo",
+            "summary": "刚开始我把一个网站的验证码图片下载来，然后直接发给 Gemini 识别，成功了以后。 我就让它写一个识别验证码的小接口，结果它主动的在 Prompt 里加了提示词限制. 说如果识别到是验证码，就返回 restricted_image 的错误。。。。 连哄带骗，就是不肯改代码。气死我了，最后只能手工删除所有相关代码了。 看看下面的交流过程，气死我了。后面气的我把对话删除了，所以现在是在 Orca 的 Log 里找的。…",
+            "originalUrl": "https://www.v2ex.com/t/1268925",
+            "publishedAt": "2026-12-31T00:40:04.000Z",
             "likes": null,
-            "replies": 4,
+            "replies": 34,
             "views": null,
             "tags": [
-              "Codex",
-              "GPT",
-              "AI 编程实战",
+              "Gemini",
               "网站开发",
-              "问题",
-              "OpenAI"
+              "后端开发",
+              "程序员"
             ]
           }
         ],
         "toolUpdates": [
+          {
+            "id": "v2ex_1269050",
+            "title": "StochEdge：Claude 5.6/Fable & GPT-6 原生协议 API 网关（0 注入 / 低价缓存读）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "StochEdge",
+            "summary": "**StochEdge**（ https://www.stochedge.com ）是一个面向 AI 编程场景的闭源大模型 API 网关，主要服务日常使用 Claude Code、Codex CLI、OpenCode、Cline 等工具的开发者与小团队。 写代码跑长上下文，最容易踩坑的是隐蔽提示词注入、思考签名丢失、缓存频繁掉命中或被偷换模型。StochEdge 不拼低价，重点保证原生协议透传、0 注入与缓存可用性：…",
+            "originalUrl": "https://www.v2ex.com/t/1269050",
+            "publishedAt": "2026-12-31T05:46:22.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cline",
+              "OpenCode",
+              "GPT",
+              "Claude"
+            ]
+          },
+          {
+            "id": "juejin_7725054417531863081",
+            "title": "GLM‑5.3‑Flash 白嫖500万免费额度！智谱 API 接入 Claude Code + CC Switch配置教程",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "极客小俊GEEKERJUN",
+            "summary": "前言 之前我们安装claude code一直在使用国外的Agnes AI服务 但最近我发现这个服务无法正常连通，没办法继续稳定使用, 不能总因为这些问题来耽搁我们学习AI工具吧~ 所以为让我们的工作能",
+            "originalUrl": "https://juejin.cn/post/7725054417531863081",
+            "publishedAt": "2026-12-31T04:56:53.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 39,
+            "tags": [
+              "Claude Code",
+              "Claude",
+              "GLM",
+              "AI 编程实战",
+              "问题",
+              "教程"
+            ]
+          },
           {
             "id": "v2ex_1268898",
             "title": "[送 30 个 14 天 Pro 体验] 给之前做的「红研」插件开源了零 Cookie 本地 MCP，直接让 Claude Code / Cursor / 豆包分析小红书、抖音、B 站和 YouTube",
@@ -192,72 +232,9 @@
               "AI Agent",
               "AI Agent 智能体"
             ]
-          },
-          {
-            "id": "juejin_7724853367696818212",
-            "title": "前端 AI 编程环境搭建（VSCode+Claude+DS）",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "时光足迹",
-            "summary": "本文搭建一套 VSCode + Claude Code + CC Switch + DeepSeek的前端 AI 开发环境，并附上前端工程师常用的插件与 Skills 清单",
-            "originalUrl": "https://juejin.cn/post/7724853367696818212",
-            "publishedAt": "2026-12-30T06:34:35.000Z",
-            "likes": 0,
-            "replies": 0,
-            "views": 101,
-            "tags": [
-              "Claude Code",
-              "Claude",
-              "DeepSeek",
-              "AI 编程实战",
-              "AI Skills",
-              "前端"
-            ]
-          },
-          {
-            "id": "juejin_pin_7724754631506935848",
-            "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "科技热点",
-            "summary": "#每日快讯# Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本 GitHub 表示，Copilot Fusion 将多模型编排、基于轮次的自适应推理强度、智能路由和提示词缓存优化结合在一起，能够在大幅降低成本的同时提升代码智能体的表现。 在智能体编程中，解决你问题的最佳答案可能需要不止一个模型。Copilot Fusion 不是为每…",
-            "originalUrl": "https://juejin.cn/pin/7724754631506935848",
-            "publishedAt": "2026-12-30T06:00:13.000Z",
-            "likes": 0,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "Copilot",
-              "AI Agent",
-              "开源项目",
-              "问题",
-              "解决",
-              "沸点"
-            ]
           }
         ],
         "modelDiscussions": [
-          {
-            "id": "cnblogs_1159a4d0ec2718",
-            "title": "Conflua 开发历程之四：同一个频道里混搭四家智能体——Codex、Antigravity、Grok Build 与 Claude Code - leoninew",
-            "sourceId": "cnblogs",
-            "sourceName": "博客园",
-            "author": "leoninew",
-            "summary": "AI 生成声明：本文内容由 AI 生成或经 AI 辅助完成，请注意甄别。 目录系列目录混搭才是多 Agent 协作最好玩的地方一、四种工具，三种截然不同的接法二、都说同一种普通话（ACP），两家照样各有口音三、为什么让 Claude Code 单走原生通道？四、装好、配好、分代理：日常怎么省心管四家",
-            "originalUrl": "https://www.cnblogs.com/leoninew/p/24065429",
-            "publishedAt": "2026-12-29T00:58:00.000Z",
-            "likes": null,
-            "replies": null,
-            "views": null,
-            "tags": [
-              "Antigravity",
-              "Claude Code",
-              "Codex",
-              "Claude",
-              "Grok",
-              "AI 编程实战"
-            ]
-          },
           {
             "id": "oschina_467fb67861be0c",
             "title": "开源 Rust 工作台 MateOne v0.3.2 发布：统一纳管 30 款 AI CLI，内置替代 IDEA/Navicat/SecureCRT/Postman/K8s 的全套研发面板",
@@ -335,9 +312,70 @@
             "tags": [
               "Claude"
             ]
+          },
+          {
+            "id": "v2ex_1268925",
+            "title": "做个验证码识别的小接口，AI 不给我干。",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "tuutoo",
+            "summary": "刚开始我把一个网站的验证码图片下载来，然后直接发给 Gemini 识别，成功了以后。 我就让它写一个识别验证码的小接口，结果它主动的在 Prompt 里加了提示词限制. 说如果识别到是验证码，就返回 restricted_image 的错误。。。。 连哄带骗，就是不肯改代码。气死我了，最后只能手工删除所有相关代码了。 看看下面的交流过程，气死我了。后面气的我把对话删除了，所以现在是在 Orca 的 Log 里找的。…",
+            "originalUrl": "https://www.v2ex.com/t/1268925",
+            "publishedAt": "2026-12-31T00:40:04.000Z",
+            "likes": null,
+            "replies": 34,
+            "views": null,
+            "tags": [
+              "Gemini",
+              "网站开发",
+              "后端开发",
+              "程序员"
+            ]
           }
         ],
         "devPractices": [
+          {
+            "id": "v2ex_1269050",
+            "title": "StochEdge：Claude 5.6/Fable & GPT-6 原生协议 API 网关（0 注入 / 低价缓存读）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "StochEdge",
+            "summary": "**StochEdge**（ https://www.stochedge.com ）是一个面向 AI 编程场景的闭源大模型 API 网关，主要服务日常使用 Claude Code、Codex CLI、OpenCode、Cline 等工具的开发者与小团队。 写代码跑长上下文，最容易踩坑的是隐蔽提示词注入、思考签名丢失、缓存频繁掉命中或被偷换模型。StochEdge 不拼低价，重点保证原生协议透传、0 注入与缓存可用性：…",
+            "originalUrl": "https://www.v2ex.com/t/1269050",
+            "publishedAt": "2026-12-31T05:46:22.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cline",
+              "OpenCode",
+              "GPT",
+              "Claude"
+            ]
+          },
+          {
+            "id": "juejin_7725054417531863081",
+            "title": "GLM‑5.3‑Flash 白嫖500万免费额度！智谱 API 接入 Claude Code + CC Switch配置教程",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "极客小俊GEEKERJUN",
+            "summary": "前言 之前我们安装claude code一直在使用国外的Agnes AI服务 但最近我发现这个服务无法正常连通，没办法继续稳定使用, 不能总因为这些问题来耽搁我们学习AI工具吧~ 所以为让我们的工作能",
+            "originalUrl": "https://juejin.cn/post/7725054417531863081",
+            "publishedAt": "2026-12-31T04:56:53.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 39,
+            "tags": [
+              "Claude Code",
+              "Claude",
+              "GLM",
+              "AI 编程实战",
+              "问题",
+              "教程"
+            ]
+          },
           {
             "id": "v2ex_1268898",
             "title": "[送 30 个 14 天 Pro 体验] 给之前做的「红研」插件开源了零 Cookie 本地 MCP，直接让 Claude Code / Cursor / 豆包分析小红书、抖音、B 站和 YouTube",
@@ -399,48 +437,6 @@
               "AI 编程实战",
               "AI Agent",
               "AI Agent 智能体"
-            ]
-          },
-          {
-            "id": "juejin_7724853367696818212",
-            "title": "前端 AI 编程环境搭建（VSCode+Claude+DS）",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "时光足迹",
-            "summary": "本文搭建一套 VSCode + Claude Code + CC Switch + DeepSeek的前端 AI 开发环境，并附上前端工程师常用的插件与 Skills 清单",
-            "originalUrl": "https://juejin.cn/post/7724853367696818212",
-            "publishedAt": "2026-12-30T06:34:35.000Z",
-            "likes": 0,
-            "replies": 0,
-            "views": 101,
-            "tags": [
-              "Claude Code",
-              "Claude",
-              "DeepSeek",
-              "AI 编程实战",
-              "AI Skills",
-              "前端"
-            ]
-          },
-          {
-            "id": "juejin_pin_7724754631506935848",
-            "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "科技热点",
-            "summary": "#每日快讯# Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本 GitHub 表示，Copilot Fusion 将多模型编排、基于轮次的自适应推理强度、智能路由和提示词缓存优化结合在一起，能够在大幅降低成本的同时提升代码智能体的表现。 在智能体编程中，解决你问题的最佳答案可能需要不止一个模型。Copilot Fusion 不是为每…",
-            "originalUrl": "https://juejin.cn/pin/7724754631506935848",
-            "publishedAt": "2026-12-30T06:00:13.000Z",
-            "likes": 0,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "Copilot",
-              "AI Agent",
-              "开源项目",
-              "问题",
-              "解决",
-              "沸点"
             ]
           }
         ],
@@ -451,8 +447,8 @@
             "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
             "url": "https://github.com/openclaw/openclaw",
             "language": "TypeScript",
-            "stars": 397139,
-            "latestVersion": "v2026.12.23",
+            "stars": 397165,
+            "latestVersion": "v2026.12.24",
             "category": "AI Agent"
           },
           {
@@ -461,9 +457,19 @@
             "description": "The open source coding agent.",
             "url": "https://github.com/anomalyco/opencode",
             "language": "Rust",
-            "stars": 238002,
+            "stars": 238092,
             "latestVersion": "v2.7.0",
             "category": "AI 编程工具"
+          },
+          {
+            "id": "github_langgenius_dify",
+            "name": "langgenius/dify",
+            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
+            "url": "https://github.com/langgenius/dify",
+            "language": "Python",
+            "stars": 164016,
+            "latestVersion": "1.21.1",
+            "category": "AI 自动化工具"
           },
           {
             "id": "github_modelcontextprotocol_servers",
@@ -471,7 +477,7 @@
             "description": "Model Context Protocol Reference Servers",
             "url": "https://github.com/modelcontextprotocol/servers",
             "language": "TypeScript",
-            "stars": 93318,
+            "stars": 93331,
             "latestVersion": "v2.10.0",
             "category": "MCP Servers"
           },
@@ -481,22 +487,54 @@
             "description": "Build resilient agents.",
             "url": "https://github.com/langchain-ai/langgraph",
             "language": "Python",
-            "stars": 47037,
+            "stars": 47050,
             "latestVersion": "checkpointpostgres==3.3.1",
             "category": "AI 编程框架"
-          },
-          {
-            "id": "github_google-gemini_gemini-cli",
-            "name": "google-gemini/gemini-cli",
-            "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-            "url": "https://github.com/google-gemini/gemini-cli",
-            "language": "TypeScript",
-            "stars": 110451,
-            "latestVersion": "v0.74.1",
-            "category": "AI 编程工具"
           }
         ],
         "worthReading": [
+          {
+            "id": "v2ex_1269050",
+            "title": "StochEdge：Claude 5.6/Fable & GPT-6 原生协议 API 网关（0 注入 / 低价缓存读）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "StochEdge",
+            "summary": "**StochEdge**（ https://www.stochedge.com ）是一个面向 AI 编程场景的闭源大模型 API 网关，主要服务日常使用 Claude Code、Codex CLI、OpenCode、Cline 等工具的开发者与小团队。 写代码跑长上下文，最容易踩坑的是隐蔽提示词注入、思考签名丢失、缓存频繁掉命中或被偷换模型。StochEdge 不拼低价，重点保证原生协议透传、0 注入与缓存可用性：…",
+            "originalUrl": "https://www.v2ex.com/t/1269050",
+            "publishedAt": "2026-12-31T05:46:22.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cline",
+              "OpenCode",
+              "GPT",
+              "Claude"
+            ]
+          },
+          {
+            "id": "juejin_7725054417531863081",
+            "title": "GLM‑5.3‑Flash 白嫖500万免费额度！智谱 API 接入 Claude Code + CC Switch配置教程",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "极客小俊GEEKERJUN",
+            "summary": "前言 之前我们安装claude code一直在使用国外的Agnes AI服务 但最近我发现这个服务无法正常连通，没办法继续稳定使用, 不能总因为这些问题来耽搁我们学习AI工具吧~ 所以为让我们的工作能",
+            "originalUrl": "https://juejin.cn/post/7725054417531863081",
+            "publishedAt": "2026-12-31T04:56:53.000Z",
+            "likes": 0,
+            "replies": 0,
+            "views": 39,
+            "tags": [
+              "Claude Code",
+              "Claude",
+              "GLM",
+              "AI 编程实战",
+              "问题",
+              "教程"
+            ]
+          },
           {
             "id": "v2ex_1268898",
             "title": "[送 30 个 14 天 Pro 体验] 给之前做的「红研」插件开源了零 Cookie 本地 MCP，直接让 Claude Code / Cursor / 豆包分析小红书、抖音、B 站和 YouTube",
@@ -558,48 +596,6 @@
               "AI 编程实战",
               "AI Agent",
               "AI Agent 智能体"
-            ]
-          },
-          {
-            "id": "juejin_7724853367696818212",
-            "title": "前端 AI 编程环境搭建（VSCode+Claude+DS）",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "时光足迹",
-            "summary": "本文搭建一套 VSCode + Claude Code + CC Switch + DeepSeek的前端 AI 开发环境，并附上前端工程师常用的插件与 Skills 清单",
-            "originalUrl": "https://juejin.cn/post/7724853367696818212",
-            "publishedAt": "2026-12-30T06:34:35.000Z",
-            "likes": 0,
-            "replies": 0,
-            "views": 101,
-            "tags": [
-              "Claude Code",
-              "Claude",
-              "DeepSeek",
-              "AI 编程实战",
-              "AI Skills",
-              "前端"
-            ]
-          },
-          {
-            "id": "juejin_pin_7724754631506935848",
-            "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "科技热点",
-            "summary": "#每日快讯# Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本 GitHub 表示，Copilot Fusion 将多模型编排、基于轮次的自适应推理强度、智能路由和提示词缓存优化结合在一起，能够在大幅降低成本的同时提升代码智能体的表现。 在智能体编程中，解决你问题的最佳答案可能需要不止一个模型。Copilot Fusion 不是为每…",
-            "originalUrl": "https://juejin.cn/pin/7724754631506935848",
-            "publishedAt": "2026-12-30T06:00:13.000Z",
-            "likes": 0,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "Copilot",
-              "AI Agent",
-              "开源项目",
-              "问题",
-              "解决",
-              "沸点"
             ]
           }
         ]
