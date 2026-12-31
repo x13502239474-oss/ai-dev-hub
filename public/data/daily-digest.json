@@ -1,7 +1,604 @@
 {
-  "updatedAt": "2026-12-31T14:24:19.521Z",
-  "latestDate": "2026-12-31",
+  "updatedAt": "2026-12-31T21:22:17.824Z",
+  "latestDate": "2027-01-01",
   "digests": [
+    {
+      "date": "2027-01-01",
+      "generatedAt": "2026-12-31T21:22:17.824Z",
+      "windowLabel": "最近 48 小时",
+      "insufficientData": false,
+      "notice": "基于 167 条真实社区帖子与 90 个开源项目自动汇总生成。",
+      "stats": {
+        "totalPostsEvaluated": 167,
+        "recent48hCount": 167,
+        "sourcesCount": 8,
+        "projectsCount": 5
+      },
+      "sections": {
+        "hotDiscussions": [
+          {
+            "id": "v2ex_1268683",
+            "title": "平常使用 codex 时，梯子需要开 tun 模式吗？开了 tun 模式问题好多",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "itechnology",
+            "summary": "你们平常用 codex 的时候会开启梯子的 tun 模式吗？ 担心 ChatGPT 封号，所以我每次都是用 tun 模式，但我发现用 tun 模式问题很大，网络时不时会连接不上，微信有时候也会加载不出图片、发不出消息（即使我在全局扩展脚本中已经把相关的域名设置为直连），改成系统代理模式就完全正常。 最关键是即使开了 tun 模式，codex 也经常出现“正在重新连接”的情况，我以为是被降智了，测了一下，又没被降智。",
+            "originalUrl": "https://www.v2ex.com/t/1268683",
+            "publishedAt": "2026-12-30T02:15:38.000Z",
+            "likes": null,
+            "replies": 61,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "AI 编程实战",
+              "问题",
+              "OpenAI"
+            ]
+          },
+          {
+            "id": "v2ex_1268945",
+            "title": "收了几天 claude 解封号了，揭秘下收这个是做什么",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "5ibug",
+            "summary": "已经有好几个 v 友联系我出号了，也收了一些，这个论坛目前应该是收不到了，所以揭秘下我收这个做什么。 先说答案，给国内大厂跑蒸馏。 由于目前 claude 的额度翻倍 一月四号结束，现在 max 5h 能出 300$额度，ultra 7d 能出 4000 刀额度，按照 3 元一刀算那就是一万二，所以我都是升级 ultra，跑一个 7d 就回本并且血赚。 翻倍活动结束后额度砍半。 还有就是为什么要收解封号 新号跑蒸馏基…",
+            "originalUrl": "https://www.v2ex.com/t/1268945",
+            "publishedAt": "2026-12-31T01:47:00.000Z",
+            "likes": null,
+            "replies": 120,
+            "views": null,
+            "tags": [
+              "Claude",
+              "额度"
+            ]
+          },
+          {
+            "id": "v2ex_1269135",
+            "title": "有必要 claude 吗？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "Finest",
+            "summary": "目前公司提供的 ds 已经能解决我工作上的所有开发, token 不限量 同事自己买了 claude max，推荐我也开一下，说效率和质量都更好 有没有这个必要？",
+            "originalUrl": "https://www.v2ex.com/t/1269135",
+            "publishedAt": "2026-12-31T09:48:18.000Z",
+            "likes": null,
+            "replies": 22,
+            "views": null,
+            "tags": [
+              "GPT",
+              "Claude",
+              "推荐",
+              "解决",
+              "OpenAI"
+            ]
+          },
+          {
+            "id": "csdn_173251565",
+            "title": "2026高德空间智能开发者大赛：AI agent 城市沙盘 CitySandbox 全栈技术拆解",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "青霄客",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/qq_36034945/article/details/173251565",
+            "publishedAt": "2026-12-30T05:00:00.000Z",
+            "likes": 39,
+            "replies": 0,
+            "views": 10811,
+            "tags": [
+              "AI Agent",
+              "blog"
+            ]
+          },
+          {
+            "id": "v2ex_1268835",
+            "title": "我拥有 ChatGPT Pro、Google AI Pro、Cursor Pro，Token 用不完，有点创意和想象力但不多，也没有生产资料，我现在只有迷茫。",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "FringJX",
+            "summary": "如标题所述，最近一直在工作之余尝试用 Ai 做点小东西、自媒体，反复实验了一些东西，一点流量都没有，想赚一点工作之外的收入基本上宣告失败。 这真的是认知有问题吗？有点迷茫了，程序员行业已经这样了，这辈子还能赚到养老钱吗？ 所做的一些尝试 https://me.yayalu.top 目前为止收入不到 200 人民币",
+            "originalUrl": "https://www.v2ex.com/t/1268835",
+            "publishedAt": "2026-12-30T09:22:24.000Z",
+            "likes": null,
+            "replies": 16,
+            "views": null,
+            "tags": [
+              "Cursor",
+              "GPT",
+              "AI 编程实战",
+              "项目变现",
+              "问题",
+              "收入"
+            ]
+          },
+          {
+            "id": "v2ex_1269061",
+            "title": "2027 年大家都准备订阅哪个 AI 套餐？先说我自己，比较穷，只能在 20 美元的档位里选。目前用 ChatGPT Plus，2027 年准备换成 Google AI Pro。",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "OkayBroker",
+            "summary": "",
+            "originalUrl": "https://www.v2ex.com/t/1269061",
+            "publishedAt": "2026-12-31T06:22:34.000Z",
+            "likes": null,
+            "replies": 48,
+            "views": null,
+            "tags": [
+              "GPT",
+              "订阅",
+              "程序员"
+            ]
+          }
+        ],
+        "toolUpdates": [
+          {
+            "id": "v2ex_1269050",
+            "title": "StochEdge：Claude 5.6/Fable & GPT-6 原生协议 API 网关（0 注入 / 低价缓存读）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "StochEdge",
+            "summary": "**StochEdge**（ https://www.stochedge.com ）是一个面向 AI 编程场景的闭源大模型 API 网关，主要服务日常使用 Claude Code、Codex CLI、OpenCode、Cline 等工具的开发者与小团队。 写代码跑长上下文，最容易踩坑的是隐蔽提示词注入、思考签名丢失、缓存频繁掉命中或被偷换模型。StochEdge 不拼低价，重点保证原生协议透传、0 注入与缓存可用性：…",
+            "originalUrl": "https://www.v2ex.com/t/1269050",
+            "publishedAt": "2026-12-31T05:46:22.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cline",
+              "OpenCode",
+              "GPT",
+              "Claude"
+            ]
+          },
+          {
+            "id": "juejin_7725054417531863081",
+            "title": "GLM‑5.3‑Flash 白嫖500万免费额度！智谱 API 接入 Claude Code + CC Switch配置教程",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "极客小俊GEEKERJUN",
+            "summary": "前言 之前我们安装claude code一直在使用国外的Agnes AI服务 但最近我发现这个服务无法正常连通，没办法继续稳定使用, 不能总因为这些问题来耽搁我们学习AI工具吧~ 所以为让我们的工作能",
+            "originalUrl": "https://juejin.cn/post/7725054417531863081",
+            "publishedAt": "2026-12-31T04:56:53.000Z",
+            "likes": 1,
+            "replies": 0,
+            "views": 123,
+            "tags": [
+              "Claude Code",
+              "Claude",
+              "GLM",
+              "AI 编程实战",
+              "问题",
+              "教程"
+            ]
+          },
+          {
+            "id": "v2ex_1268898",
+            "title": "[送 30 个 14 天 Pro 体验] 给之前做的「红研」插件开源了零 Cookie 本地 MCP，直接让 Claude Code / Cursor / 豆包分析小红书、抖音、B 站和 YouTube",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "zhangxun",
+            "summary": "三周前在 /go/create 发过自己独立开发的浏览器侧栏插件「红研」，当时还只能看小红书和抖音，收到不少 V 友很实在的建议。这二十多天把呼声最高的两件事啃下来了，今天开源了配套的本地 MCP，顺便给 V 友送 30 个 14 天专业版体验名额求拍砖。 一、支持平台扩到了五端，顺手做了离线省钱方案 现在已经支持小红书、抖音、B 站（支持多 P 课程分集按集隔离）、YouTube（按同频道近期中位数算 Outlie…",
+            "originalUrl": "https://www.v2ex.com/t/1268898",
+            "publishedAt": "2026-12-30T16:07:50.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Cursor",
+              "Claude",
+              "豆包",
+              "AI 编程实战",
+              "MCP"
+            ]
+          },
+          {
+            "id": "juejin_pin_7724967312226713626",
+            "title": "用了一个多月 Orca（MIT 开源，GitHub 22.4 万星），后台跑出 11,066 次智能体、76 天工时、3,159 个 PR，把给…",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "孟健AI编程",
+            "summary": "#AI 编程# 用了一个多月 Orca（MIT 开源，GitHub 22.4 万星），后台跑出 11,066 次智能体、76 天工时、3,159 个 PR，把给新手的 0 到 1 上手要点和 4 个真踩过的坑浓缩成一条沸点： 核心玩法就两条： 1. 把贵的旗舰模型（Claude / Codex）当主控只拆活、看汇报、拍板，体力活派给包月的 Kimi K3.1 Pro / GLM-5.4 / Grok 4.7（我实测…",
+            "originalUrl": "https://juejin.cn/pin/7724967312226713626",
+            "publishedAt": "2026-12-30T14:02:03.000Z",
+            "likes": 4,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Codex",
+              "Claude",
+              "Kimi",
+              "GLM",
+              "Grok",
+              "AI 编程实战"
+            ]
+          },
+          {
+            "id": "v2ex_1268840",
+            "title": "[开源] 我做了一个原生 Mac + iPhone 终端，可以躺在沙发上继续指挥 Claude Code 和 Codex 写代码",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "charsdavy",
+            "summary": "仓库地址：https://github.com/charsdavy/tentacle",
+            "originalUrl": "https://www.v2ex.com/t/1268840",
+            "publishedAt": "2026-12-30T09:37:23.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "AI Agent 智能体"
+            ]
+          }
+        ],
+        "modelDiscussions": [
+          {
+            "id": "v2ex_1268945",
+            "title": "收了几天 claude 解封号了，揭秘下收这个是做什么",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "5ibug",
+            "summary": "已经有好几个 v 友联系我出号了，也收了一些，这个论坛目前应该是收不到了，所以揭秘下我收这个做什么。 先说答案，给国内大厂跑蒸馏。 由于目前 claude 的额度翻倍 一月四号结束，现在 max 5h 能出 300$额度，ultra 7d 能出 4000 刀额度，按照 3 元一刀算那就是一万二，所以我都是升级 ultra，跑一个 7d 就回本并且血赚。 翻倍活动结束后额度砍半。 还有就是为什么要收解封号 新号跑蒸馏基…",
+            "originalUrl": "https://www.v2ex.com/t/1268945",
+            "publishedAt": "2026-12-31T01:47:00.000Z",
+            "likes": null,
+            "replies": 120,
+            "views": null,
+            "tags": [
+              "Claude",
+              "额度"
+            ]
+          },
+          {
+            "id": "infoq_bb95e419b0aa1b",
+            "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+            "sourceId": "infoq",
+            "sourceName": "InfoQ 中文",
+            "author": "林绮蓓",
+            "summary": "点击查看原文>",
+            "originalUrl": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH",
+            "publishedAt": "2026-12-31T22:53:46.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Claude",
+              "AI 编程实战",
+              "解决"
+            ]
+          },
+          {
+            "id": "infoq_03187109a2516c",
+            "title": "Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
+            "sourceId": "infoq",
+            "sourceName": "InfoQ 中文",
+            "author": "Tina",
+            "summary": "点击查看原文>",
+            "originalUrl": "https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4",
+            "publishedAt": "2026-12-31T19:04:31.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Claude",
+              "AI 编程实战"
+            ]
+          },
+          {
+            "id": "v2ex_1269061",
+            "title": "2027 年大家都准备订阅哪个 AI 套餐？先说我自己，比较穷，只能在 20 美元的档位里选。目前用 ChatGPT Plus，2027 年准备换成 Google AI Pro。",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "OkayBroker",
+            "summary": "",
+            "originalUrl": "https://www.v2ex.com/t/1269061",
+            "publishedAt": "2026-12-31T06:22:34.000Z",
+            "likes": null,
+            "replies": 48,
+            "views": null,
+            "tags": [
+              "GPT",
+              "订阅",
+              "程序员"
+            ]
+          },
+          {
+            "id": "v2ex_1268683",
+            "title": "平常使用 codex 时，梯子需要开 tun 模式吗？开了 tun 模式问题好多",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "itechnology",
+            "summary": "你们平常用 codex 的时候会开启梯子的 tun 模式吗？ 担心 ChatGPT 封号，所以我每次都是用 tun 模式，但我发现用 tun 模式问题很大，网络时不时会连接不上，微信有时候也会加载不出图片、发不出消息（即使我在全局扩展脚本中已经把相关的域名设置为直连），改成系统代理模式就完全正常。 最关键是即使开了 tun 模式，codex 也经常出现“正在重新连接”的情况，我以为是被降智了，测了一下，又没被降智。",
+            "originalUrl": "https://www.v2ex.com/t/1268683",
+            "publishedAt": "2026-12-30T02:15:38.000Z",
+            "likes": null,
+            "replies": 61,
+            "views": null,
+            "tags": [
+              "Codex",
+              "GPT",
+              "AI 编程实战",
+              "问题",
+              "OpenAI"
+            ]
+          }
+        ],
+        "devPractices": [
+          {
+            "id": "v2ex_1269050",
+            "title": "StochEdge：Claude 5.6/Fable & GPT-6 原生协议 API 网关（0 注入 / 低价缓存读）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "StochEdge",
+            "summary": "**StochEdge**（ https://www.stochedge.com ）是一个面向 AI 编程场景的闭源大模型 API 网关，主要服务日常使用 Claude Code、Codex CLI、OpenCode、Cline 等工具的开发者与小团队。 写代码跑长上下文，最容易踩坑的是隐蔽提示词注入、思考签名丢失、缓存频繁掉命中或被偷换模型。StochEdge 不拼低价，重点保证原生协议透传、0 注入与缓存可用性：…",
+            "originalUrl": "https://www.v2ex.com/t/1269050",
+            "publishedAt": "2026-12-31T05:46:22.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cline",
+              "OpenCode",
+              "GPT",
+              "Claude"
+            ]
+          },
+          {
+            "id": "juejin_7725054417531863081",
+            "title": "GLM‑5.3‑Flash 白嫖500万免费额度！智谱 API 接入 Claude Code + CC Switch配置教程",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "极客小俊GEEKERJUN",
+            "summary": "前言 之前我们安装claude code一直在使用国外的Agnes AI服务 但最近我发现这个服务无法正常连通，没办法继续稳定使用, 不能总因为这些问题来耽搁我们学习AI工具吧~ 所以为让我们的工作能",
+            "originalUrl": "https://juejin.cn/post/7725054417531863081",
+            "publishedAt": "2026-12-31T04:56:53.000Z",
+            "likes": 1,
+            "replies": 0,
+            "views": 123,
+            "tags": [
+              "Claude Code",
+              "Claude",
+              "GLM",
+              "AI 编程实战",
+              "问题",
+              "教程"
+            ]
+          },
+          {
+            "id": "v2ex_1268898",
+            "title": "[送 30 个 14 天 Pro 体验] 给之前做的「红研」插件开源了零 Cookie 本地 MCP，直接让 Claude Code / Cursor / 豆包分析小红书、抖音、B 站和 YouTube",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "zhangxun",
+            "summary": "三周前在 /go/create 发过自己独立开发的浏览器侧栏插件「红研」，当时还只能看小红书和抖音，收到不少 V 友很实在的建议。这二十多天把呼声最高的两件事啃下来了，今天开源了配套的本地 MCP，顺便给 V 友送 30 个 14 天专业版体验名额求拍砖。 一、支持平台扩到了五端，顺手做了离线省钱方案 现在已经支持小红书、抖音、B 站（支持多 P 课程分集按集隔离）、YouTube（按同频道近期中位数算 Outlie…",
+            "originalUrl": "https://www.v2ex.com/t/1268898",
+            "publishedAt": "2026-12-30T16:07:50.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Cursor",
+              "Claude",
+              "豆包",
+              "AI 编程实战",
+              "MCP"
+            ]
+          },
+          {
+            "id": "juejin_pin_7724967312226713626",
+            "title": "用了一个多月 Orca（MIT 开源，GitHub 22.4 万星），后台跑出 11,066 次智能体、76 天工时、3,159 个 PR，把给…",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "孟健AI编程",
+            "summary": "#AI 编程# 用了一个多月 Orca（MIT 开源，GitHub 22.4 万星），后台跑出 11,066 次智能体、76 天工时、3,159 个 PR，把给新手的 0 到 1 上手要点和 4 个真踩过的坑浓缩成一条沸点： 核心玩法就两条： 1. 把贵的旗舰模型（Claude / Codex）当主控只拆活、看汇报、拍板，体力活派给包月的 Kimi K3.1 Pro / GLM-5.4 / Grok 4.7（我实测…",
+            "originalUrl": "https://juejin.cn/pin/7724967312226713626",
+            "publishedAt": "2026-12-30T14:02:03.000Z",
+            "likes": 4,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Codex",
+              "Claude",
+              "Kimi",
+              "GLM",
+              "Grok",
+              "AI 编程实战"
+            ]
+          },
+          {
+            "id": "v2ex_1268840",
+            "title": "[开源] 我做了一个原生 Mac + iPhone 终端，可以躺在沙发上继续指挥 Claude Code 和 Codex 写代码",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "charsdavy",
+            "summary": "仓库地址：https://github.com/charsdavy/tentacle",
+            "originalUrl": "https://www.v2ex.com/t/1268840",
+            "publishedAt": "2026-12-30T09:37:23.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "AI Agent 智能体"
+            ]
+          }
+        ],
+        "openSourceProjects": [
+          {
+            "id": "github_openclaw_openclaw",
+            "name": "openclaw/openclaw",
+            "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+            "url": "https://github.com/openclaw/openclaw",
+            "language": "TypeScript",
+            "stars": 397204,
+            "latestVersion": "v2026.12.25",
+            "category": "AI Agent"
+          },
+          {
+            "id": "github_anomalyco_opencode",
+            "name": "anomalyco/opencode",
+            "description": "The open source coding agent.",
+            "url": "https://github.com/anomalyco/opencode",
+            "language": "Rust",
+            "stars": 238327,
+            "latestVersion": "v2.7.0",
+            "category": "AI 编程工具"
+          },
+          {
+            "id": "github_vercel_ai",
+            "name": "vercel/ai",
+            "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
+            "url": "https://github.com/vercel/ai",
+            "language": "TypeScript",
+            "stars": 28832,
+            "latestVersion": "@ai-sdk/deepgram@2.1.3",
+            "category": "AI 编程框架"
+          },
+          {
+            "id": "github_anthropics_claude-code",
+            "name": "anthropics/claude-code",
+            "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows…",
+            "url": "https://github.com/anthropics/claude-code",
+            "language": "TypeScript",
+            "stars": 161122,
+            "latestVersion": "v2.1.358",
+            "category": "AI 编程工具"
+          },
+          {
+            "id": "github_continuedev_continue",
+            "name": "continuedev/continue",
+            "description": "open-source coding agent",
+            "url": "https://github.com/continuedev/continue",
+            "language": "TypeScript",
+            "stars": 36764,
+            "latestVersion": "v2.0.0-vscode",
+            "category": "AI 编程工具"
+          }
+        ],
+        "worthReading": [
+          {
+            "id": "v2ex_1269050",
+            "title": "StochEdge：Claude 5.6/Fable & GPT-6 原生协议 API 网关（0 注入 / 低价缓存读）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "StochEdge",
+            "summary": "**StochEdge**（ https://www.stochedge.com ）是一个面向 AI 编程场景的闭源大模型 API 网关，主要服务日常使用 Claude Code、Codex CLI、OpenCode、Cline 等工具的开发者与小团队。 写代码跑长上下文，最容易踩坑的是隐蔽提示词注入、思考签名丢失、缓存频繁掉命中或被偷换模型。StochEdge 不拼低价，重点保证原生协议透传、0 注入与缓存可用性：…",
+            "originalUrl": "https://www.v2ex.com/t/1269050",
+            "publishedAt": "2026-12-31T05:46:22.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cline",
+              "OpenCode",
+              "GPT",
+              "Claude"
+            ]
+          },
+          {
+            "id": "juejin_7725054417531863081",
+            "title": "GLM‑5.3‑Flash 白嫖500万免费额度！智谱 API 接入 Claude Code + CC Switch配置教程",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "极客小俊GEEKERJUN",
+            "summary": "前言 之前我们安装claude code一直在使用国外的Agnes AI服务 但最近我发现这个服务无法正常连通，没办法继续稳定使用, 不能总因为这些问题来耽搁我们学习AI工具吧~ 所以为让我们的工作能",
+            "originalUrl": "https://juejin.cn/post/7725054417531863081",
+            "publishedAt": "2026-12-31T04:56:53.000Z",
+            "likes": 1,
+            "replies": 0,
+            "views": 123,
+            "tags": [
+              "Claude Code",
+              "Claude",
+              "GLM",
+              "AI 编程实战",
+              "问题",
+              "教程"
+            ]
+          },
+          {
+            "id": "v2ex_1268898",
+            "title": "[送 30 个 14 天 Pro 体验] 给之前做的「红研」插件开源了零 Cookie 本地 MCP，直接让 Claude Code / Cursor / 豆包分析小红书、抖音、B 站和 YouTube",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "zhangxun",
+            "summary": "三周前在 /go/create 发过自己独立开发的浏览器侧栏插件「红研」，当时还只能看小红书和抖音，收到不少 V 友很实在的建议。这二十多天把呼声最高的两件事啃下来了，今天开源了配套的本地 MCP，顺便给 V 友送 30 个 14 天专业版体验名额求拍砖。 一、支持平台扩到了五端，顺手做了离线省钱方案 现在已经支持小红书、抖音、B 站（支持多 P 课程分集按集隔离）、YouTube（按同频道近期中位数算 Outlie…",
+            "originalUrl": "https://www.v2ex.com/t/1268898",
+            "publishedAt": "2026-12-30T16:07:50.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Cursor",
+              "Claude",
+              "豆包",
+              "AI 编程实战",
+              "MCP"
+            ]
+          },
+          {
+            "id": "juejin_pin_7724967312226713626",
+            "title": "用了一个多月 Orca（MIT 开源，GitHub 22.4 万星），后台跑出 11,066 次智能体、76 天工时、3,159 个 PR，把给…",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "孟健AI编程",
+            "summary": "#AI 编程# 用了一个多月 Orca（MIT 开源，GitHub 22.4 万星），后台跑出 11,066 次智能体、76 天工时、3,159 个 PR，把给新手的 0 到 1 上手要点和 4 个真踩过的坑浓缩成一条沸点： 核心玩法就两条： 1. 把贵的旗舰模型（Claude / Codex）当主控只拆活、看汇报、拍板，体力活派给包月的 Kimi K3.1 Pro / GLM-5.4 / Grok 4.7（我实测…",
+            "originalUrl": "https://juejin.cn/pin/7724967312226713626",
+            "publishedAt": "2026-12-30T14:02:03.000Z",
+            "likes": 4,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Codex",
+              "Claude",
+              "Kimi",
+              "GLM",
+              "Grok",
+              "AI 编程实战"
+            ]
+          },
+          {
+            "id": "v2ex_1268840",
+            "title": "[开源] 我做了一个原生 Mac + iPhone 终端，可以躺在沙发上继续指挥 Claude Code 和 Codex 写代码",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "charsdavy",
+            "summary": "仓库地址：https://github.com/charsdavy/tentacle",
+            "originalUrl": "https://www.v2ex.com/t/1268840",
+            "publishedAt": "2026-12-30T09:37:23.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent",
+              "AI Agent 智能体"
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-31",
       "generatedAt": "2026-12-31T14:24:19.520Z",
