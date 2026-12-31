@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-31T06:09:05.526Z",
+  "updatedAt": "2026-12-31T14:24:19.521Z",
   "latestDate": "2026-12-31",
   "digests": [
     {
       "date": "2026-12-31",
-      "generatedAt": "2026-12-31T06:09:05.525Z",
+      "generatedAt": "2026-12-31T14:24:19.520Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 164 条真实社区帖子与 90 个开源项目自动汇总生成。",
+      "notice": "基于 159 条真实社区帖子与 90 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 164,
-        "recent48hCount": 164,
+        "totalPostsEvaluated": 159,
+        "recent48hCount": 159,
         "sourcesCount": 8,
         "projectsCount": 5
       },
@@ -37,6 +37,43 @@
             ]
           },
           {
+            "id": "v2ex_1268945",
+            "title": "收了几天 claude 解封号了，揭秘下收这个是做什么",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "5ibug",
+            "summary": "已经有好几个 v 友联系我出号了，也收了一些，这个论坛目前应该是收不到了，所以揭秘下我收这个做什么。 先说答案，给国内大厂跑蒸馏。 由于目前 claude 的额度翻倍 一月四号结束，现在 max 5h 能出 300$额度，ultra 7d 能出 4000 刀额度，按照 3 元一刀算那就是一万二，所以我都是升级 ultra，跑一个 7d 就回本并且血赚。 翻倍活动结束后额度砍半。 还有就是为什么要收解封号 新号跑蒸馏基…",
+            "originalUrl": "https://www.v2ex.com/t/1268945",
+            "publishedAt": "2026-12-31T01:47:00.000Z",
+            "likes": null,
+            "replies": 106,
+            "views": null,
+            "tags": [
+              "Claude",
+              "额度"
+            ]
+          },
+          {
+            "id": "v2ex_1269135",
+            "title": "有必要 claude 吗？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "Finest",
+            "summary": "目前公司提供的 ds 已经能解决我工作上的所有开发, token 不限量 同事自己买了 claude max，推荐我也开一下，说效率和质量都更好 有没有这个必要？",
+            "originalUrl": "https://www.v2ex.com/t/1269135",
+            "publishedAt": "2026-12-31T09:48:18.000Z",
+            "likes": null,
+            "replies": 22,
+            "views": null,
+            "tags": [
+              "GPT",
+              "Claude",
+              "推荐",
+              "解决",
+              "OpenAI"
+            ]
+          },
+          {
             "id": "csdn_173251565",
             "title": "2026高德空间智能开发者大赛：AI agent 城市沙盘 CitySandbox 全栈技术拆解",
             "sourceId": "csdn",
@@ -45,9 +82,9 @@
             "summary": "",
             "originalUrl": "https://blog.csdn.net/qq_36034945/article/details/173251565",
             "publishedAt": "2026-12-30T05:00:00.000Z",
-            "likes": 35,
+            "likes": 39,
             "replies": 0,
-            "views": 10532,
+            "views": 10741,
             "tags": [
               "AI Agent",
               "blog"
@@ -75,54 +112,20 @@
             ]
           },
           {
-            "id": "v2ex_1268544",
-            "title": "虽然我也痛恨 anthropic，但悲观的觉得，A/的地位可能会越来越稳",
+            "id": "v2ex_1269061",
+            "title": "2027 年大家都准备订阅哪个 AI 套餐？先说我自己，比较穷，只能在 20 美元的档位里选。目前用 ChatGPT Plus，2027 年准备换成 Google AI Pro。",
             "sourceId": "v2ex",
             "sourceName": "V2EX",
-            "author": "kkryyes",
-            "summary": "别看现在国内外对 anthropic 喊打喊杀，但我觉得 A/可能就会在这种舆论狂潮中越来越稳。 负面舆论有时候比正面舆论传播效率更高。 想想谷歌刚诞生那几年，天天上负面头条，最后不也是全球统治力爆棚了。A/这波同理。",
-            "originalUrl": "https://www.v2ex.com/t/1268544",
-            "publishedAt": "2026-12-29T09:09:25.000Z",
-            "likes": null,
-            "replies": 71,
-            "views": null,
-            "tags": [
-              "Claude"
-            ]
-          },
-          {
-            "id": "csdn_173006876",
-            "title": "本地大模型落地实战-嵌入模型微调：用售后问答对提升领域召回——bge-m3 查询适配层小涨未过噪声底，0.6B 训成嵌入器仍远不如原样 bge-m3",
-            "sourceId": "csdn",
-            "sourceName": "CSDN",
-            "author": "张彦峰ZYF",
+            "author": "OkayBroker",
             "summary": "",
-            "originalUrl": "https://blog.csdn.net/xiaofeng10330111/article/details/173006876",
-            "publishedAt": "2026-12-30T13:00:00.000Z",
-            "likes": 15,
-            "replies": 12,
-            "views": 340,
-            "tags": [
-              "实战",
-              "blog"
-            ]
-          },
-          {
-            "id": "v2ex_1268925",
-            "title": "做个验证码识别的小接口，AI 不给我干。",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "tuutoo",
-            "summary": "刚开始我把一个网站的验证码图片下载来，然后直接发给 Gemini 识别，成功了以后。 我就让它写一个识别验证码的小接口，结果它主动的在 Prompt 里加了提示词限制. 说如果识别到是验证码，就返回 restricted_image 的错误。。。。 连哄带骗，就是不肯改代码。气死我了，最后只能手工删除所有相关代码了。 看看下面的交流过程，气死我了。后面气的我把对话删除了，所以现在是在 Orca 的 Log 里找的。…",
-            "originalUrl": "https://www.v2ex.com/t/1268925",
-            "publishedAt": "2026-12-31T00:40:04.000Z",
+            "originalUrl": "https://www.v2ex.com/t/1269061",
+            "publishedAt": "2026-12-31T06:22:34.000Z",
             "likes": null,
-            "replies": 34,
+            "replies": 44,
             "views": null,
             "tags": [
-              "Gemini",
-              "网站开发",
-              "后端开发",
+              "GPT",
+              "订阅",
               "程序员"
             ]
           }
@@ -158,9 +161,9 @@
             "summary": "前言 之前我们安装claude code一直在使用国外的Agnes AI服务 但最近我发现这个服务无法正常连通，没办法继续稳定使用, 不能总因为这些问题来耽搁我们学习AI工具吧~ 所以为让我们的工作能",
             "originalUrl": "https://juejin.cn/post/7725054417531863081",
             "publishedAt": "2026-12-31T04:56:53.000Z",
-            "likes": 0,
+            "likes": 1,
             "replies": 0,
-            "views": 39,
+            "views": 123,
             "tags": [
               "Claude Code",
               "Claude",
@@ -236,45 +239,38 @@
         ],
         "modelDiscussions": [
           {
-            "id": "oschina_467fb67861be0c",
-            "title": "开源 Rust 工作台 MateOne v0.3.2 发布：统一纳管 30 款 AI CLI，内置替代 IDEA/Navicat/SecureCRT/Postman/K8s 的全套研发面板",
-            "sourceId": "oschina",
-            "sourceName": "开源中国 OSCHINA",
-            "author": null,
-            "summary": "先低头看一眼你现在电脑的 Dock 或任务栏： 开着 3 个终端 Tab——左边 Claude Code、中间 Codex、右边 Gemini 或 Kimi，每换一个工具就要记一套命令参数、环境变量和登录态； 挂着一个吃掉 4GB 内存的重型 IDE，往往只是为了看一眼 200 行 Git Diff 和 Blame； 开着数据库客户端、SSH 工具、API 调试软件，浏览器里还常...",
-            "originalUrl": "https://www.oschina.net/news/504635",
-            "publishedAt": "2026-12-29T14:02:53.000Z",
+            "id": "v2ex_1268945",
+            "title": "收了几天 claude 解封号了，揭秘下收这个是做什么",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "5ibug",
+            "summary": "已经有好几个 v 友联系我出号了，也收了一些，这个论坛目前应该是收不到了，所以揭秘下我收这个做什么。 先说答案，给国内大厂跑蒸馏。 由于目前 claude 的额度翻倍 一月四号结束，现在 max 5h 能出 300$额度，ultra 7d 能出 4000 刀额度，按照 3 元一刀算那就是一万二，所以我都是升级 ultra，跑一个 7d 就回本并且血赚。 翻倍活动结束后额度砍半。 还有就是为什么要收解封号 新号跑蒸馏基…",
+            "originalUrl": "https://www.v2ex.com/t/1268945",
+            "publishedAt": "2026-12-31T01:47:00.000Z",
             "likes": null,
-            "replies": null,
+            "replies": 106,
             "views": null,
             "tags": [
-              "Claude Code",
-              "Codex",
               "Claude",
-              "Gemini",
-              "Kimi",
-              "AI 编程实战"
+              "额度"
             ]
           },
           {
-            "id": "oschina_a87c8c2bf25a6d",
-            "title": "微软用 AI 重写 Windows 11 内置“图库”应用，代码命名出现“VibePhotos”",
-            "sourceId": "oschina",
-            "sourceName": "开源中国 OSCHINA",
-            "author": null,
-            "summary": "Windows 工程师近日分享了用 AI 重构 Windows 11 内置照片应用\"Gallery\"的经历，并表示最开始用的是 Claude Code，之后才转到 GitHub Copilot。 据工程师描述，2024 年底，团队已经在 VS Code 里用 GitHub Copilot 搭过一个玩具级的 WebGL 画廊；2025 年初又试过把每张照片当成页面上的独立元素。那时候的 agentic 编程既...",
-            "originalUrl": "https://www.oschina.net/news/504634/windows11-photos-app-front-end-rebuilt-with-ai-agents",
-            "publishedAt": "2026-12-29T10:59:47.000Z",
+            "id": "infoq_03187109a2516c",
+            "title": "Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
+            "sourceId": "infoq",
+            "sourceName": "InfoQ 中文",
+            "author": "Tina",
+            "summary": "点击查看原文>",
+            "originalUrl": "https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4",
+            "publishedAt": "2026-12-31T19:04:31.000Z",
             "likes": null,
             "replies": null,
             "views": null,
             "tags": [
               "Claude Code",
-              "Copilot",
               "Claude",
-              "AI 编程实战",
-              "AI Agent",
-              "分享"
+              "AI 编程实战"
             ]
           },
           {
@@ -298,19 +294,21 @@
             ]
           },
           {
-            "id": "v2ex_1268544",
-            "title": "虽然我也痛恨 anthropic，但悲观的觉得，A/的地位可能会越来越稳",
+            "id": "v2ex_1269061",
+            "title": "2027 年大家都准备订阅哪个 AI 套餐？先说我自己，比较穷，只能在 20 美元的档位里选。目前用 ChatGPT Plus，2027 年准备换成 Google AI Pro。",
             "sourceId": "v2ex",
             "sourceName": "V2EX",
-            "author": "kkryyes",
-            "summary": "别看现在国内外对 anthropic 喊打喊杀，但我觉得 A/可能就会在这种舆论狂潮中越来越稳。 负面舆论有时候比正面舆论传播效率更高。 想想谷歌刚诞生那几年，天天上负面头条，最后不也是全球统治力爆棚了。A/这波同理。",
-            "originalUrl": "https://www.v2ex.com/t/1268544",
-            "publishedAt": "2026-12-29T09:09:25.000Z",
+            "author": "OkayBroker",
+            "summary": "",
+            "originalUrl": "https://www.v2ex.com/t/1269061",
+            "publishedAt": "2026-12-31T06:22:34.000Z",
             "likes": null,
-            "replies": 71,
+            "replies": 44,
             "views": null,
             "tags": [
-              "Claude"
+              "GPT",
+              "订阅",
+              "程序员"
             ]
           },
           {
@@ -364,9 +362,9 @@
             "summary": "前言 之前我们安装claude code一直在使用国外的Agnes AI服务 但最近我发现这个服务无法正常连通，没办法继续稳定使用, 不能总因为这些问题来耽搁我们学习AI工具吧~ 所以为让我们的工作能",
             "originalUrl": "https://juejin.cn/post/7725054417531863081",
             "publishedAt": "2026-12-31T04:56:53.000Z",
-            "likes": 0,
+            "likes": 1,
             "replies": 0,
-            "views": 39,
+            "views": 123,
             "tags": [
               "Claude Code",
               "Claude",
@@ -442,44 +440,34 @@
         ],
         "openSourceProjects": [
           {
-            "id": "github_openclaw_openclaw",
-            "name": "openclaw/openclaw",
-            "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
-            "url": "https://github.com/openclaw/openclaw",
-            "language": "TypeScript",
-            "stars": 397165,
-            "latestVersion": "v2026.12.24",
-            "category": "AI Agent"
-          },
-          {
             "id": "github_anomalyco_opencode",
             "name": "anomalyco/opencode",
             "description": "The open source coding agent.",
             "url": "https://github.com/anomalyco/opencode",
             "language": "Rust",
-            "stars": 238092,
+            "stars": 238215,
             "latestVersion": "v2.7.0",
             "category": "AI 编程工具"
           },
           {
-            "id": "github_langgenius_dify",
-            "name": "langgenius/dify",
-            "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb…",
-            "url": "https://github.com/langgenius/dify",
-            "language": "Python",
-            "stars": 164016,
-            "latestVersion": "1.21.1",
-            "category": "AI 自动化工具"
+            "id": "github_openclaw_openclaw",
+            "name": "openclaw/openclaw",
+            "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+            "url": "https://github.com/openclaw/openclaw",
+            "language": "TypeScript",
+            "stars": 397192,
+            "latestVersion": "v2026.12.25",
+            "category": "AI Agent"
           },
           {
-            "id": "github_modelcontextprotocol_servers",
-            "name": "modelcontextprotocol/servers",
-            "description": "Model Context Protocol Reference Servers",
-            "url": "https://github.com/modelcontextprotocol/servers",
+            "id": "github_google-gemini_gemini-cli",
+            "name": "google-gemini/gemini-cli",
+            "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+            "url": "https://github.com/google-gemini/gemini-cli",
             "language": "TypeScript",
-            "stars": 93331,
-            "latestVersion": "v2.10.0",
-            "category": "MCP Servers"
+            "stars": 110483,
+            "latestVersion": "v0.74.1",
+            "category": "AI 编程工具"
           },
           {
             "id": "github_langchain-ai_langgraph",
@@ -487,8 +475,18 @@
             "description": "Build resilient agents.",
             "url": "https://github.com/langchain-ai/langgraph",
             "language": "Python",
-            "stars": 47050,
+            "stars": 47063,
             "latestVersion": "checkpointpostgres==3.3.1",
+            "category": "AI 编程框架"
+          },
+          {
+            "id": "github_vercel_ai",
+            "name": "vercel/ai",
+            "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
+            "url": "https://github.com/vercel/ai",
+            "language": "TypeScript",
+            "stars": 28829,
+            "latestVersion": "@ai-sdk/vue@3.0.356",
             "category": "AI 编程框架"
           }
         ],
@@ -523,9 +521,9 @@
             "summary": "前言 之前我们安装claude code一直在使用国外的Agnes AI服务 但最近我发现这个服务无法正常连通，没办法继续稳定使用, 不能总因为这些问题来耽搁我们学习AI工具吧~ 所以为让我们的工作能",
             "originalUrl": "https://juejin.cn/post/7725054417531863081",
             "publishedAt": "2026-12-31T04:56:53.000Z",
-            "likes": 0,
+            "likes": 1,
             "replies": 0,
-            "views": 39,
+            "views": 123,
             "tags": [
               "Claude Code",
               "Claude",

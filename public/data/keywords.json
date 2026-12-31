@@ -1,37 +1,37 @@
 {
-  "updatedAt": "2026-12-31T06:09:05.527Z",
+  "updatedAt": "2026-12-31T14:24:19.522Z",
   "trending": [
     {
       "keyword": "AI Agent",
-      "count": 284
+      "count": 289
     },
     {
       "keyword": "AI 编程实战",
-      "count": 281
+      "count": 286
     },
     {
       "keyword": "Claude",
-      "count": 267
+      "count": 274
     },
     {
       "keyword": "GPT",
-      "count": 256
+      "count": 264
     },
     {
       "keyword": "开源项目",
-      "count": 171
+      "count": 172
     },
     {
       "keyword": "分享",
-      "count": 164
+      "count": 168
     },
     {
       "keyword": "Codex",
-      "count": 149
+      "count": 151
     },
     {
       "keyword": "沸点",
-      "count": 122
+      "count": 125
     },
     {
       "keyword": "Gemini",
@@ -39,63 +39,63 @@
     },
     {
       "keyword": "问题",
-      "count": 109
+      "count": 110
     },
     {
       "keyword": "人工智能",
-      "count": 101
+      "count": 104
     },
     {
       "keyword": "Claude Code",
-      "count": 92
+      "count": 94
     },
     {
       "keyword": "网站开发",
-      "count": 90
+      "count": 94
     },
     {
       "keyword": "分享创造",
-      "count": 88
+      "count": 90
     },
     {
       "keyword": "后端开发",
-      "count": 84
-    },
-    {
-      "keyword": "开源",
-      "count": 73
+      "count": 85
     },
     {
       "keyword": "DeepSeek",
-      "count": 72
+      "count": 74
+    },
+    {
+      "keyword": "开源",
+      "count": 74
     },
     {
       "keyword": "大模型生态圈",
-      "count": 67
+      "count": 69
     },
     {
       "keyword": "OpenAI",
-      "count": 64
+      "count": 66
     },
     {
       "keyword": "额度",
-      "count": 58
+      "count": 59
+    },
+    {
+      "keyword": "推广",
+      "count": 57
+    },
+    {
+      "keyword": "订阅",
+      "count": 57
     },
     {
       "keyword": "blog",
       "count": 57
     },
     {
-      "keyword": "订阅",
-      "count": 56
-    },
-    {
-      "keyword": "推广",
-      "count": 55
-    },
-    {
       "keyword": "程序员",
-      "count": 52
+      "count": 53
     }
   ],
   "suggestedKeywords": [
