@@ -1,41 +1,21 @@
 {
-  "updatedAt": "2026-12-31T21:22:17.824Z",
+  "updatedAt": "2027-01-01T06:43:23.744Z",
   "latestDate": "2027-01-01",
   "digests": [
     {
       "date": "2027-01-01",
-      "generatedAt": "2026-12-31T21:22:17.824Z",
+      "generatedAt": "2027-01-01T06:43:23.744Z",
       "windowLabel": "最近 48 小时",
       "insufficientData": false,
-      "notice": "基于 167 条真实社区帖子与 90 个开源项目自动汇总生成。",
+      "notice": "基于 155 条真实社区帖子与 90 个开源项目自动汇总生成。",
       "stats": {
-        "totalPostsEvaluated": 167,
-        "recent48hCount": 167,
+        "totalPostsEvaluated": 155,
+        "recent48hCount": 155,
         "sourcesCount": 8,
         "projectsCount": 5
       },
       "sections": {
         "hotDiscussions": [
-          {
-            "id": "v2ex_1268683",
-            "title": "平常使用 codex 时，梯子需要开 tun 模式吗？开了 tun 模式问题好多",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "itechnology",
-            "summary": "你们平常用 codex 的时候会开启梯子的 tun 模式吗？ 担心 ChatGPT 封号，所以我每次都是用 tun 模式，但我发现用 tun 模式问题很大，网络时不时会连接不上，微信有时候也会加载不出图片、发不出消息（即使我在全局扩展脚本中已经把相关的域名设置为直连），改成系统代理模式就完全正常。 最关键是即使开了 tun 模式，codex 也经常出现“正在重新连接”的情况，我以为是被降智了，测了一下，又没被降智。",
-            "originalUrl": "https://www.v2ex.com/t/1268683",
-            "publishedAt": "2026-12-30T02:15:38.000Z",
-            "likes": null,
-            "replies": 61,
-            "views": null,
-            "tags": [
-              "Codex",
-              "GPT",
-              "AI 编程实战",
-              "问题",
-              "OpenAI"
-            ]
-          },
           {
             "id": "v2ex_1268945",
             "title": "收了几天 claude 解封号了，揭秘下收这个是做什么",
@@ -63,7 +43,7 @@
             "originalUrl": "https://www.v2ex.com/t/1269135",
             "publishedAt": "2026-12-31T09:48:18.000Z",
             "likes": null,
-            "replies": 22,
+            "replies": 30,
             "views": null,
             "tags": [
               "GPT",
@@ -71,23 +51,6 @@
               "推荐",
               "解决",
               "OpenAI"
-            ]
-          },
-          {
-            "id": "csdn_173251565",
-            "title": "2026高德空间智能开发者大赛：AI agent 城市沙盘 CitySandbox 全栈技术拆解",
-            "sourceId": "csdn",
-            "sourceName": "CSDN",
-            "author": "青霄客",
-            "summary": "",
-            "originalUrl": "https://blog.csdn.net/qq_36034945/article/details/173251565",
-            "publishedAt": "2026-12-30T05:00:00.000Z",
-            "likes": 39,
-            "replies": 0,
-            "views": 10811,
-            "tags": [
-              "AI Agent",
-              "blog"
             ]
           },
           {
@@ -128,9 +91,68 @@
               "订阅",
               "程序员"
             ]
+          },
+          {
+            "id": "csdn_173006876",
+            "title": "本地大模型落地实战-嵌入模型微调：用售后问答对提升领域召回——bge-m3 查询适配层小涨未过噪声底，0.6B 训成嵌入器仍远不如原样 bge-m3",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "张彦峰ZYF",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/xiaofeng10330111/article/details/173006876",
+            "publishedAt": "2026-12-30T13:00:00.000Z",
+            "likes": 15,
+            "replies": 12,
+            "views": 340,
+            "tags": [
+              "实战",
+              "blog"
+            ]
+          },
+          {
+            "id": "juejin_7725054417531863081",
+            "title": "GLM‑5.3‑Flash 白嫖500万免费额度！智谱 API 接入 Claude Code + CC Switch配置教程",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "极客小俊GEEKERJUN",
+            "summary": "前言 之前我们安装claude code一直在使用国外的Agnes AI服务 但最近我发现这个服务无法正常连通，没办法继续稳定使用, 不能总因为这些问题来耽搁我们学习AI工具吧~ 所以为让我们的工作能",
+            "originalUrl": "https://juejin.cn/post/7725054417531863081",
+            "publishedAt": "2026-12-31T04:56:53.000Z",
+            "likes": 1,
+            "replies": 0,
+            "views": 123,
+            "tags": [
+              "Claude Code",
+              "Claude",
+              "GLM",
+              "AI 编程实战",
+              "问题",
+              "教程"
+            ]
           }
         ],
         "toolUpdates": [
+          {
+            "id": "v2ex_1269225",
+            "title": "折腾了个给 Claude Code / Cursor 用的 3D 游戏资产 MCP（6 道引擎质检、自动绑骨动作和可破坏碎裂，失败 0 扣费）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "Onlybaidian",
+            "summary": "大家好，最近在做独立游戏和 AI 编程工作流时一直被一个问题折磨： 现在 Claude Code / Codex / Cursor 写 Godot、Unity、Three.js 玩法代码已经很强了，但一到 3D 美术资产就卡壳——传统 AI 3D 平台导出的裸模型经常 20MB+、原点乱飘、满身悬空碎面、缺 AO 贴图，每次都要手动丢进 Blender 修半天，而且抽卡失败了积分照扣不误。 所以我独立折腾了一个 **…",
+            "originalUrl": "https://www.v2ex.com/t/1269225",
+            "publishedAt": "2027-01-01T03:47:23.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "Claude",
+              "AI 编程实战",
+              "MCP"
+            ]
+          },
           {
             "id": "v2ex_1269050",
             "title": "StochEdge：Claude 5.6/Fable & GPT-6 原生协议 API 网关（0 注入 / 低价缓存读）",
@@ -214,27 +236,6 @@
               "Grok",
               "AI 编程实战"
             ]
-          },
-          {
-            "id": "v2ex_1268840",
-            "title": "[开源] 我做了一个原生 Mac + iPhone 终端，可以躺在沙发上继续指挥 Claude Code 和 Codex 写代码",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "charsdavy",
-            "summary": "仓库地址：https://github.com/charsdavy/tentacle",
-            "originalUrl": "https://www.v2ex.com/t/1268840",
-            "publishedAt": "2026-12-30T09:37:23.000Z",
-            "likes": null,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Codex",
-              "Claude",
-              "AI 编程实战",
-              "AI Agent",
-              "AI Agent 智能体"
-            ]
           }
         ],
         "modelDiscussions": [
@@ -253,6 +254,27 @@
             "tags": [
               "Claude",
               "额度"
+            ]
+          },
+          {
+            "id": "cnblogs_f91b1a4b6b15dc",
+            "title": "GPT、Claude、Gemini 和 DeepSeek，程序员到底该用哪个？ - 大数据技术派",
+            "sourceId": "cnblogs",
+            "sourceName": "博客园",
+            "author": "大数据技术派",
+            "summary": "大家好，我是技术派。 目前网上有一股不好的风气，一部分人觉得用Claude就高人一等，这明显是不对的。 使用什么大模型，取决于自己的使用场景，还有个原因是很多人也没有梯子，比如价格也是个需要考量的因素，等等。 这节通过对比分析一下这几种大模型，来看看各种大模型都该怎么选。 举个例子。 假设周五下午五",
+            "originalUrl": "https://www.cnblogs.com/data-magnifier/p/24137878",
+            "publishedAt": "2027-01-01T03:10:00.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "GPT",
+              "Claude",
+              "Gemini",
+              "DeepSeek",
+              "对比",
+              "价格"
             ]
           },
           {
@@ -309,29 +331,30 @@
               "订阅",
               "程序员"
             ]
-          },
-          {
-            "id": "v2ex_1268683",
-            "title": "平常使用 codex 时，梯子需要开 tun 模式吗？开了 tun 模式问题好多",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "itechnology",
-            "summary": "你们平常用 codex 的时候会开启梯子的 tun 模式吗？ 担心 ChatGPT 封号，所以我每次都是用 tun 模式，但我发现用 tun 模式问题很大，网络时不时会连接不上，微信有时候也会加载不出图片、发不出消息（即使我在全局扩展脚本中已经把相关的域名设置为直连），改成系统代理模式就完全正常。 最关键是即使开了 tun 模式，codex 也经常出现“正在重新连接”的情况，我以为是被降智了，测了一下，又没被降智。",
-            "originalUrl": "https://www.v2ex.com/t/1268683",
-            "publishedAt": "2026-12-30T02:15:38.000Z",
-            "likes": null,
-            "replies": 61,
-            "views": null,
-            "tags": [
-              "Codex",
-              "GPT",
-              "AI 编程实战",
-              "问题",
-              "OpenAI"
-            ]
           }
         ],
         "devPractices": [
+          {
+            "id": "v2ex_1269225",
+            "title": "折腾了个给 Claude Code / Cursor 用的 3D 游戏资产 MCP（6 道引擎质检、自动绑骨动作和可破坏碎裂，失败 0 扣费）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "Onlybaidian",
+            "summary": "大家好，最近在做独立游戏和 AI 编程工作流时一直被一个问题折磨： 现在 Claude Code / Codex / Cursor 写 Godot、Unity、Three.js 玩法代码已经很强了，但一到 3D 美术资产就卡壳——传统 AI 3D 平台导出的裸模型经常 20MB+、原点乱飘、满身悬空碎面、缺 AO 贴图，每次都要手动丢进 Blender 修半天，而且抽卡失败了积分照扣不误。 所以我独立折腾了一个 **…",
+            "originalUrl": "https://www.v2ex.com/t/1269225",
+            "publishedAt": "2027-01-01T03:47:23.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "Claude",
+              "AI 编程实战",
+              "MCP"
+            ]
+          },
           {
             "id": "v2ex_1269050",
             "title": "StochEdge：Claude 5.6/Fable & GPT-6 原生协议 API 网关（0 注入 / 低价缓存读）",
@@ -415,27 +438,6 @@
               "Grok",
               "AI 编程实战"
             ]
-          },
-          {
-            "id": "v2ex_1268840",
-            "title": "[开源] 我做了一个原生 Mac + iPhone 终端，可以躺在沙发上继续指挥 Claude Code 和 Codex 写代码",
-            "sourceId": "v2ex",
-            "sourceName": "V2EX",
-            "author": "charsdavy",
-            "summary": "仓库地址：https://github.com/charsdavy/tentacle",
-            "originalUrl": "https://www.v2ex.com/t/1268840",
-            "publishedAt": "2026-12-30T09:37:23.000Z",
-            "likes": null,
-            "replies": 0,
-            "views": null,
-            "tags": [
-              "Claude Code",
-              "Codex",
-              "Claude",
-              "AI 编程实战",
-              "AI Agent",
-              "AI Agent 智能体"
-            ]
           }
         ],
         "openSourceProjects": [
@@ -445,9 +447,19 @@
             "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
             "url": "https://github.com/openclaw/openclaw",
             "language": "TypeScript",
-            "stars": 397204,
-            "latestVersion": "v2026.12.25",
+            "stars": 397221,
+            "latestVersion": "v2026.12.26",
             "category": "AI Agent"
+          },
+          {
+            "id": "github_langchain-ai_langgraph",
+            "name": "langchain-ai/langgraph",
+            "description": "Build resilient agents.",
+            "url": "https://github.com/langchain-ai/langgraph",
+            "language": "Python",
+            "stars": 47074,
+            "latestVersion": "checkpointpostgres==3.3.1",
+            "category": "AI 编程框架"
           },
           {
             "id": "github_anomalyco_opencode",
@@ -455,28 +467,18 @@
             "description": "The open source coding agent.",
             "url": "https://github.com/anomalyco/opencode",
             "language": "Rust",
-            "stars": 238327,
+            "stars": 238411,
             "latestVersion": "v2.7.0",
             "category": "AI 编程工具"
           },
           {
-            "id": "github_vercel_ai",
-            "name": "vercel/ai",
-            "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
-            "url": "https://github.com/vercel/ai",
+            "id": "github_google-gemini_gemini-cli",
+            "name": "google-gemini/gemini-cli",
+            "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+            "url": "https://github.com/google-gemini/gemini-cli",
             "language": "TypeScript",
-            "stars": 28832,
-            "latestVersion": "@ai-sdk/deepgram@2.1.3",
-            "category": "AI 编程框架"
-          },
-          {
-            "id": "github_anthropics_claude-code",
-            "name": "anthropics/claude-code",
-            "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows…",
-            "url": "https://github.com/anthropics/claude-code",
-            "language": "TypeScript",
-            "stars": 161122,
-            "latestVersion": "v2.1.358",
+            "stars": 110498,
+            "latestVersion": "v0.74.1",
             "category": "AI 编程工具"
           },
           {
@@ -485,12 +487,33 @@
             "description": "open-source coding agent",
             "url": "https://github.com/continuedev/continue",
             "language": "TypeScript",
-            "stars": 36764,
+            "stars": 36766,
             "latestVersion": "v2.0.0-vscode",
             "category": "AI 编程工具"
           }
         ],
         "worthReading": [
+          {
+            "id": "v2ex_1269225",
+            "title": "折腾了个给 Claude Code / Cursor 用的 3D 游戏资产 MCP（6 道引擎质检、自动绑骨动作和可破坏碎裂，失败 0 扣费）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "Onlybaidian",
+            "summary": "大家好，最近在做独立游戏和 AI 编程工作流时一直被一个问题折磨： 现在 Claude Code / Codex / Cursor 写 Godot、Unity、Three.js 玩法代码已经很强了，但一到 3D 美术资产就卡壳——传统 AI 3D 平台导出的裸模型经常 20MB+、原点乱飘、满身悬空碎面、缺 AO 贴图，每次都要手动丢进 Blender 修半天，而且抽卡失败了积分照扣不误。 所以我独立折腾了一个 **…",
+            "originalUrl": "https://www.v2ex.com/t/1269225",
+            "publishedAt": "2027-01-01T03:47:23.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "Claude",
+              "AI 编程实战",
+              "MCP"
+            ]
+          },
           {
             "id": "v2ex_1269050",
             "title": "StochEdge：Claude 5.6/Fable & GPT-6 原生协议 API 网关（0 注入 / 低价缓存读）",
@@ -510,27 +533,6 @@
               "OpenCode",
               "GPT",
               "Claude"
-            ]
-          },
-          {
-            "id": "juejin_7725054417531863081",
-            "title": "GLM‑5.3‑Flash 白嫖500万免费额度！智谱 API 接入 Claude Code + CC Switch配置教程",
-            "sourceId": "juejin",
-            "sourceName": "稀土掘金",
-            "author": "极客小俊GEEKERJUN",
-            "summary": "前言 之前我们安装claude code一直在使用国外的Agnes AI服务 但最近我发现这个服务无法正常连通，没办法继续稳定使用, 不能总因为这些问题来耽搁我们学习AI工具吧~ 所以为让我们的工作能",
-            "originalUrl": "https://juejin.cn/post/7725054417531863081",
-            "publishedAt": "2026-12-31T04:56:53.000Z",
-            "likes": 1,
-            "replies": 0,
-            "views": 123,
-            "tags": [
-              "Claude Code",
-              "Claude",
-              "GLM",
-              "AI 编程实战",
-              "问题",
-              "教程"
             ]
           },
           {
