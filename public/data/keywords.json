@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2027-01-01T17:20:32.281Z",
+  "updatedAt": "2027-01-01T23:32:33.997Z",
   "trending": [
     {
       "keyword": "AI Agent",
-      "count": 305
+      "count": 307
     },
     {
       "keyword": "AI 编程实战",
-      "count": 302
+      "count": 303
     },
     {
       "keyword": "Claude",
-      "count": 292
+      "count": 294
     },
     {
       "keyword": "GPT",
-      "count": 286
+      "count": 287
     },
     {
       "keyword": "开源项目",
-      "count": 179
+      "count": 180
     },
     {
       "keyword": "分享",
-      "count": 178
+      "count": 179
     },
     {
       "keyword": "Codex",
@@ -31,7 +31,7 @@
     },
     {
       "keyword": "沸点",
-      "count": 135
+      "count": 136
     },
     {
       "keyword": "问题",
@@ -39,11 +39,11 @@
     },
     {
       "keyword": "Gemini",
-      "count": 120
+      "count": 122
     },
     {
       "keyword": "人工智能",
-      "count": 110
+      "count": 111
     },
     {
       "keyword": "Claude Code",
@@ -63,11 +63,11 @@
     },
     {
       "keyword": "DeepSeek",
-      "count": 78
+      "count": 79
     },
     {
       "keyword": "大模型生态圈",
-      "count": 75
+      "count": 76
     },
     {
       "keyword": "开源",
@@ -82,12 +82,12 @@
       "count": 63
     },
     {
-      "keyword": "额度",
+      "keyword": "推广",
       "count": 62
     },
     {
-      "keyword": "推广",
-      "count": 61
+      "keyword": "额度",
+      "count": 62
     },
     {
       "keyword": "订阅",
@@ -95,7 +95,7 @@
     },
     {
       "keyword": "程序员",
-      "count": 56
+      "count": 58
     }
   ],
   "suggestedKeywords": [
