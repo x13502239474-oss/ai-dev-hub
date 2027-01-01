@@ -1,7 +1,609 @@
 {
-  "updatedAt": "2027-01-01T06:43:23.744Z",
-  "latestDate": "2027-01-01",
+  "updatedAt": "2027-01-01T17:20:32.280Z",
+  "latestDate": "2027-01-02",
   "digests": [
+    {
+      "date": "2027-01-02",
+      "generatedAt": "2027-01-01T17:20:32.280Z",
+      "windowLabel": "最近 48 小时",
+      "insufficientData": false,
+      "notice": "基于 143 条真实社区帖子与 90 个开源项目自动汇总生成。",
+      "stats": {
+        "totalPostsEvaluated": 143,
+        "recent48hCount": 143,
+        "sourcesCount": 8,
+        "projectsCount": 5
+      },
+      "sections": {
+        "hotDiscussions": [
+          {
+            "id": "v2ex_1269262",
+            "title": "[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "l534891619",
+            "summary": "感谢各位 V 友一直以来的支持！ 新年到来之际，为回馈社区，特意准备了一波元旦限时福利： 🎁 元旦专属福利 免费体验 Claude Opus 5.6 回帖送 $100 Claude Code 额度 限时活动，领取后 3 天内用完 参与方式 访问：https://freemodel.dev 活动时间：2027 年 1 月 1 日起，限时 3 天。 新的一年，祝各位 V 友新年快乐，代码无 Bug，Token 永远够用…",
+            "originalUrl": "https://www.v2ex.com/t/1269262",
+            "publishedAt": "2027-01-01T07:16:52.000Z",
+            "likes": null,
+            "replies": 130,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Claude",
+              "AI 编程实战",
+              "体验",
+              "免费",
+              "额度"
+            ]
+          },
+          {
+            "id": "v2ex_1268945",
+            "title": "收了几天 claude 解封号了，揭秘下收这个是做什么",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "5ibug",
+            "summary": "已经有好几个 v 友联系我出号了，也收了一些，这个论坛目前应该是收不到了，所以揭秘下我收这个做什么。 先说答案，给国内大厂跑蒸馏。 由于目前 claude 的额度翻倍 一月四号结束，现在 max 5h 能出 300$额度，ultra 7d 能出 4000 刀额度，按照 3 元一刀算那就是一万二，所以我都是升级 ultra，跑一个 7d 就回本并且血赚。 翻倍活动结束后额度砍半。 还有就是为什么要收解封号 新号跑蒸馏基…",
+            "originalUrl": "https://www.v2ex.com/t/1268945",
+            "publishedAt": "2026-12-31T01:47:00.000Z",
+            "likes": null,
+            "replies": 120,
+            "views": null,
+            "tags": [
+              "Claude",
+              "额度"
+            ]
+          },
+          {
+            "id": "v2ex_1269135",
+            "title": "有必要 claude 吗？",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "Finest",
+            "summary": "目前公司提供的 ds 已经能解决我工作上的所有开发, token 不限量 同事自己买了 claude max，推荐我也开一下，说效率和质量都更好 有没有这个必要？",
+            "originalUrl": "https://www.v2ex.com/t/1269135",
+            "publishedAt": "2026-12-31T09:48:18.000Z",
+            "likes": null,
+            "replies": 30,
+            "views": null,
+            "tags": [
+              "GPT",
+              "Claude",
+              "推荐",
+              "解决",
+              "OpenAI"
+            ]
+          },
+          {
+            "id": "v2ex_1269061",
+            "title": "2027 年大家都准备订阅哪个 AI 套餐？先说我自己，比较穷，只能在 20 美元的档位里选。目前用 ChatGPT Plus，2027 年准备换成 Google AI Pro。",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "OkayBroker",
+            "summary": "",
+            "originalUrl": "https://www.v2ex.com/t/1269061",
+            "publishedAt": "2026-12-31T06:22:34.000Z",
+            "likes": null,
+            "replies": 48,
+            "views": null,
+            "tags": [
+              "GPT",
+              "订阅",
+              "程序员"
+            ]
+          },
+          {
+            "id": "csdn_173339985",
+            "title": "OpenAI 连环暴击后，通用大模型会吃掉具身智能吗？一边集体失眠，一边狂奔落地",
+            "sourceId": "csdn",
+            "sourceName": "CSDN",
+            "author": "唐门教主",
+            "summary": "",
+            "originalUrl": "https://blog.csdn.net/tangxiaoyin/article/details/173339985",
+            "publishedAt": "2027-01-01T15:00:00.000Z",
+            "likes": 6,
+            "replies": 0,
+            "views": 585,
+            "tags": [
+              "GPT",
+              "blog"
+            ]
+          },
+          {
+            "id": "juejin_7725054417531863081",
+            "title": "GLM‑5.3‑Flash 白嫖500万免费额度！智谱 API 接入 Claude Code + CC Switch配置教程",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "极客小俊GEEKERJUN",
+            "summary": "前言 之前我们安装claude code一直在使用国外的Agnes AI服务 但最近我发现这个服务无法正常连通，没办法继续稳定使用, 不能总因为这些问题来耽搁我们学习AI工具吧~ 所以为让我们的工作能",
+            "originalUrl": "https://juejin.cn/post/7725054417531863081",
+            "publishedAt": "2026-12-31T04:56:53.000Z",
+            "likes": 1,
+            "replies": 0,
+            "views": 123,
+            "tags": [
+              "Claude Code",
+              "Claude",
+              "GLM",
+              "AI 编程实战",
+              "问题",
+              "教程"
+            ]
+          }
+        ],
+        "toolUpdates": [
+          {
+            "id": "juejin_pin_7725386304264355866",
+            "title": "oteam 的技能遵循 Agent Skills，核心是 SKILL.md，可以带脚本和参考资料。pi 会原生加载技能，codex 和 open…",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "fayfan2026",
+            "summary": "oteam 的技能遵循 Agent Skills，核心是 SKILL.md，可以带脚本和参考资料。pi 会原生加载技能，codex 和 opencode 通过提示词注入使用。技能可以分享给同事，或只在当前这一轮勾选。 https://github.com/oteam-ai/oteam",
+            "originalUrl": "https://juejin.cn/pin/7725386304264355866",
+            "publishedAt": "2027-01-01T12:40:32.000Z",
+            "likes": 1,
+            "replies": 1,
+            "views": null,
+            "tags": [
+              "Codex",
+              "OpenCode",
+              "AI 编程实战",
+              "AI Agent",
+              "分享",
+              "沸点"
+            ]
+          },
+          {
+            "id": "v2ex_1269225",
+            "title": "折腾了个给 Claude Code / Cursor 用的 3D 游戏资产 MCP（6 道引擎质检、自动绑骨动作和可破坏碎裂，失败 0 扣费）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "Onlybaidian",
+            "summary": "大家好，最近在做独立游戏和 AI 编程工作流时一直被一个问题折磨： 现在 Claude Code / Codex / Cursor 写 Godot、Unity、Three.js 玩法代码已经很强了，但一到 3D 美术资产就卡壳——传统 AI 3D 平台导出的裸模型经常 20MB+、原点乱飘、满身悬空碎面、缺 AO 贴图，每次都要手动丢进 Blender 修半天，而且抽卡失败了积分照扣不误。 所以我独立折腾了一个 **…",
+            "originalUrl": "https://www.v2ex.com/t/1269225",
+            "publishedAt": "2027-01-01T03:47:23.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "Claude",
+              "AI 编程实战",
+              "MCP"
+            ]
+          },
+          {
+            "id": "v2ex_1269050",
+            "title": "StochEdge：Claude 5.6/Fable & GPT-6 原生协议 API 网关（0 注入 / 低价缓存读）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "StochEdge",
+            "summary": "**StochEdge**（ https://www.stochedge.com ）是一个面向 AI 编程场景的闭源大模型 API 网关，主要服务日常使用 Claude Code、Codex CLI、OpenCode、Cline 等工具的开发者与小团队。 写代码跑长上下文，最容易踩坑的是隐蔽提示词注入、思考签名丢失、缓存频繁掉命中或被偷换模型。StochEdge 不拼低价，重点保证原生协议透传、0 注入与缓存可用性：…",
+            "originalUrl": "https://www.v2ex.com/t/1269050",
+            "publishedAt": "2026-12-31T05:46:22.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cline",
+              "OpenCode",
+              "GPT",
+              "Claude"
+            ]
+          },
+          {
+            "id": "juejin_7725054417531863081",
+            "title": "GLM‑5.3‑Flash 白嫖500万免费额度！智谱 API 接入 Claude Code + CC Switch配置教程",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "极客小俊GEEKERJUN",
+            "summary": "前言 之前我们安装claude code一直在使用国外的Agnes AI服务 但最近我发现这个服务无法正常连通，没办法继续稳定使用, 不能总因为这些问题来耽搁我们学习AI工具吧~ 所以为让我们的工作能",
+            "originalUrl": "https://juejin.cn/post/7725054417531863081",
+            "publishedAt": "2026-12-31T04:56:53.000Z",
+            "likes": 1,
+            "replies": 0,
+            "views": 123,
+            "tags": [
+              "Claude Code",
+              "Claude",
+              "GLM",
+              "AI 编程实战",
+              "问题",
+              "教程"
+            ]
+          },
+          {
+            "id": "v2ex_1269218",
+            "title": "继上周的 skill-trigger 之后，又写了个默认只读的本地面板 agent-xray，用来看清 Claude Code / Codex / Cursor 到底是谁在吃开局上下文",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "0xf1",
+            "summary": "上周在站里发了 `skill-trigger`（用来查单个目录下 `SKILL.md` 语法、常驻 Token 和触发词打架），没想到收到不少挺实在的反馈，还合了第一个社区 PR，顺便进了 `awesome-claude-code-mods` 和 `Awesome-AI-Agents`。 但我自己天天用 Claude Code、Codex 和 Cursor 切来切去时，很快发现光检查某一个 `skills/` 目录还…",
+            "originalUrl": "https://www.v2ex.com/t/1269218",
+            "publishedAt": "2027-01-01T03:13:22.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent"
+            ]
+          }
+        ],
+        "modelDiscussions": [
+          {
+            "id": "v2ex_1269262",
+            "title": "[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "l534891619",
+            "summary": "感谢各位 V 友一直以来的支持！ 新年到来之际，为回馈社区，特意准备了一波元旦限时福利： 🎁 元旦专属福利 免费体验 Claude Opus 5.6 回帖送 $100 Claude Code 额度 限时活动，领取后 3 天内用完 参与方式 访问：https://freemodel.dev 活动时间：2027 年 1 月 1 日起，限时 3 天。 新的一年，祝各位 V 友新年快乐，代码无 Bug，Token 永远够用…",
+            "originalUrl": "https://www.v2ex.com/t/1269262",
+            "publishedAt": "2027-01-01T07:16:52.000Z",
+            "likes": null,
+            "replies": 130,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Claude",
+              "AI 编程实战",
+              "体验",
+              "免费",
+              "额度"
+            ]
+          },
+          {
+            "id": "cnblogs_f91b1a4b6b15dc",
+            "title": "GPT、Claude、Gemini 和 DeepSeek，程序员到底该用哪个？ - 大数据技术派",
+            "sourceId": "cnblogs",
+            "sourceName": "博客园",
+            "author": "大数据技术派",
+            "summary": "大家好，我是技术派。 目前网上有一股不好的风气，一部分人觉得用Claude就高人一等，这明显是不对的。 使用什么大模型，取决于自己的使用场景，还有个原因是很多人也没有梯子，比如价格也是个需要考量的因素，等等。 这节通过对比分析一下这几种大模型，来看看各种大模型都该怎么选。 举个例子。 假设周五下午五",
+            "originalUrl": "https://www.cnblogs.com/data-magnifier/p/24137878",
+            "publishedAt": "2027-01-01T03:10:00.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "GPT",
+              "Claude",
+              "Gemini",
+              "DeepSeek",
+              "对比",
+              "价格"
+            ]
+          },
+          {
+            "id": "v2ex_1268945",
+            "title": "收了几天 claude 解封号了，揭秘下收这个是做什么",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "5ibug",
+            "summary": "已经有好几个 v 友联系我出号了，也收了一些，这个论坛目前应该是收不到了，所以揭秘下我收这个做什么。 先说答案，给国内大厂跑蒸馏。 由于目前 claude 的额度翻倍 一月四号结束，现在 max 5h 能出 300$额度，ultra 7d 能出 4000 刀额度，按照 3 元一刀算那就是一万二，所以我都是升级 ultra，跑一个 7d 就回本并且血赚。 翻倍活动结束后额度砍半。 还有就是为什么要收解封号 新号跑蒸馏基…",
+            "originalUrl": "https://www.v2ex.com/t/1268945",
+            "publishedAt": "2026-12-31T01:47:00.000Z",
+            "likes": null,
+            "replies": 120,
+            "views": null,
+            "tags": [
+              "Claude",
+              "额度"
+            ]
+          },
+          {
+            "id": "infoq_bb95e419b0aa1b",
+            "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+            "sourceId": "infoq",
+            "sourceName": "InfoQ 中文",
+            "author": "林绮蓓",
+            "summary": "点击查看原文>",
+            "originalUrl": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH",
+            "publishedAt": "2026-12-31T22:53:46.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Claude",
+              "AI 编程实战",
+              "解决"
+            ]
+          },
+          {
+            "id": "infoq_03187109a2516c",
+            "title": "Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
+            "sourceId": "infoq",
+            "sourceName": "InfoQ 中文",
+            "author": "Tina",
+            "summary": "点击查看原文>",
+            "originalUrl": "https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4",
+            "publishedAt": "2026-12-31T19:04:31.000Z",
+            "likes": null,
+            "replies": null,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Claude",
+              "AI 编程实战"
+            ]
+          }
+        ],
+        "devPractices": [
+          {
+            "id": "juejin_pin_7725386304264355866",
+            "title": "oteam 的技能遵循 Agent Skills，核心是 SKILL.md，可以带脚本和参考资料。pi 会原生加载技能，codex 和 open…",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "fayfan2026",
+            "summary": "oteam 的技能遵循 Agent Skills，核心是 SKILL.md，可以带脚本和参考资料。pi 会原生加载技能，codex 和 opencode 通过提示词注入使用。技能可以分享给同事，或只在当前这一轮勾选。 https://github.com/oteam-ai/oteam",
+            "originalUrl": "https://juejin.cn/pin/7725386304264355866",
+            "publishedAt": "2027-01-01T12:40:32.000Z",
+            "likes": 1,
+            "replies": 1,
+            "views": null,
+            "tags": [
+              "Codex",
+              "OpenCode",
+              "AI 编程实战",
+              "AI Agent",
+              "分享",
+              "沸点"
+            ]
+          },
+          {
+            "id": "v2ex_1269225",
+            "title": "折腾了个给 Claude Code / Cursor 用的 3D 游戏资产 MCP（6 道引擎质检、自动绑骨动作和可破坏碎裂，失败 0 扣费）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "Onlybaidian",
+            "summary": "大家好，最近在做独立游戏和 AI 编程工作流时一直被一个问题折磨： 现在 Claude Code / Codex / Cursor 写 Godot、Unity、Three.js 玩法代码已经很强了，但一到 3D 美术资产就卡壳——传统 AI 3D 平台导出的裸模型经常 20MB+、原点乱飘、满身悬空碎面、缺 AO 贴图，每次都要手动丢进 Blender 修半天，而且抽卡失败了积分照扣不误。 所以我独立折腾了一个 **…",
+            "originalUrl": "https://www.v2ex.com/t/1269225",
+            "publishedAt": "2027-01-01T03:47:23.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "Claude",
+              "AI 编程实战",
+              "MCP"
+            ]
+          },
+          {
+            "id": "v2ex_1269050",
+            "title": "StochEdge：Claude 5.6/Fable & GPT-6 原生协议 API 网关（0 注入 / 低价缓存读）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "StochEdge",
+            "summary": "**StochEdge**（ https://www.stochedge.com ）是一个面向 AI 编程场景的闭源大模型 API 网关，主要服务日常使用 Claude Code、Codex CLI、OpenCode、Cline 等工具的开发者与小团队。 写代码跑长上下文，最容易踩坑的是隐蔽提示词注入、思考签名丢失、缓存频繁掉命中或被偷换模型。StochEdge 不拼低价，重点保证原生协议透传、0 注入与缓存可用性：…",
+            "originalUrl": "https://www.v2ex.com/t/1269050",
+            "publishedAt": "2026-12-31T05:46:22.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cline",
+              "OpenCode",
+              "GPT",
+              "Claude"
+            ]
+          },
+          {
+            "id": "juejin_7725054417531863081",
+            "title": "GLM‑5.3‑Flash 白嫖500万免费额度！智谱 API 接入 Claude Code + CC Switch配置教程",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "极客小俊GEEKERJUN",
+            "summary": "前言 之前我们安装claude code一直在使用国外的Agnes AI服务 但最近我发现这个服务无法正常连通，没办法继续稳定使用, 不能总因为这些问题来耽搁我们学习AI工具吧~ 所以为让我们的工作能",
+            "originalUrl": "https://juejin.cn/post/7725054417531863081",
+            "publishedAt": "2026-12-31T04:56:53.000Z",
+            "likes": 1,
+            "replies": 0,
+            "views": 123,
+            "tags": [
+              "Claude Code",
+              "Claude",
+              "GLM",
+              "AI 编程实战",
+              "问题",
+              "教程"
+            ]
+          },
+          {
+            "id": "v2ex_1269218",
+            "title": "继上周的 skill-trigger 之后，又写了个默认只读的本地面板 agent-xray，用来看清 Claude Code / Codex / Cursor 到底是谁在吃开局上下文",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "0xf1",
+            "summary": "上周在站里发了 `skill-trigger`（用来查单个目录下 `SKILL.md` 语法、常驻 Token 和触发词打架），没想到收到不少挺实在的反馈，还合了第一个社区 PR，顺便进了 `awesome-claude-code-mods` 和 `Awesome-AI-Agents`。 但我自己天天用 Claude Code、Codex 和 Cursor 切来切去时，很快发现光检查某一个 `skills/` 目录还…",
+            "originalUrl": "https://www.v2ex.com/t/1269218",
+            "publishedAt": "2027-01-01T03:13:22.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent"
+            ]
+          }
+        ],
+        "openSourceProjects": [
+          {
+            "id": "github_openclaw_openclaw",
+            "name": "openclaw/openclaw",
+            "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+            "url": "https://github.com/openclaw/openclaw",
+            "language": "TypeScript",
+            "stars": 397246,
+            "latestVersion": "v2026.12.27",
+            "category": "AI Agent"
+          },
+          {
+            "id": "github_anomalyco_opencode",
+            "name": "anomalyco/opencode",
+            "description": "The open source coding agent.",
+            "url": "https://github.com/anomalyco/opencode",
+            "language": "Rust",
+            "stars": 238582,
+            "latestVersion": "v2.7.0",
+            "category": "AI 编程工具"
+          },
+          {
+            "id": "github_vercel_ai",
+            "name": "vercel/ai",
+            "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
+            "url": "https://github.com/vercel/ai",
+            "language": "TypeScript",
+            "stars": 28840,
+            "latestVersion": "@ai-sdk/deepgram@2.1.3",
+            "category": "AI 编程框架"
+          },
+          {
+            "id": "github_langchain-ai_langgraph",
+            "name": "langchain-ai/langgraph",
+            "description": "Build resilient agents.",
+            "url": "https://github.com/langchain-ai/langgraph",
+            "language": "Python",
+            "stars": 47097,
+            "latestVersion": "checkpointpostgres==3.3.1",
+            "category": "AI 编程框架"
+          },
+          {
+            "id": "github_google-gemini_gemini-cli",
+            "name": "google-gemini/gemini-cli",
+            "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+            "url": "https://github.com/google-gemini/gemini-cli",
+            "language": "TypeScript",
+            "stars": 110513,
+            "latestVersion": "v0.74.1",
+            "category": "AI 编程工具"
+          }
+        ],
+        "worthReading": [
+          {
+            "id": "juejin_pin_7725386304264355866",
+            "title": "oteam 的技能遵循 Agent Skills，核心是 SKILL.md，可以带脚本和参考资料。pi 会原生加载技能，codex 和 open…",
+            "sourceId": "juejin",
+            "sourceName": "稀土掘金",
+            "author": "fayfan2026",
+            "summary": "oteam 的技能遵循 Agent Skills，核心是 SKILL.md，可以带脚本和参考资料。pi 会原生加载技能，codex 和 opencode 通过提示词注入使用。技能可以分享给同事，或只在当前这一轮勾选。 https://github.com/oteam-ai/oteam",
+            "originalUrl": "https://juejin.cn/pin/7725386304264355866",
+            "publishedAt": "2027-01-01T12:40:32.000Z",
+            "likes": 1,
+            "replies": 1,
+            "views": null,
+            "tags": [
+              "Codex",
+              "OpenCode",
+              "AI 编程实战",
+              "AI Agent",
+              "分享",
+              "沸点"
+            ]
+          },
+          {
+            "id": "v2ex_1269225",
+            "title": "折腾了个给 Claude Code / Cursor 用的 3D 游戏资产 MCP（6 道引擎质检、自动绑骨动作和可破坏碎裂，失败 0 扣费）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "Onlybaidian",
+            "summary": "大家好，最近在做独立游戏和 AI 编程工作流时一直被一个问题折磨： 现在 Claude Code / Codex / Cursor 写 Godot、Unity、Three.js 玩法代码已经很强了，但一到 3D 美术资产就卡壳——传统 AI 3D 平台导出的裸模型经常 20MB+、原点乱飘、满身悬空碎面、缺 AO 贴图，每次都要手动丢进 Blender 修半天，而且抽卡失败了积分照扣不误。 所以我独立折腾了一个 **…",
+            "originalUrl": "https://www.v2ex.com/t/1269225",
+            "publishedAt": "2027-01-01T03:47:23.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "Claude",
+              "AI 编程实战",
+              "MCP"
+            ]
+          },
+          {
+            "id": "v2ex_1269050",
+            "title": "StochEdge：Claude 5.6/Fable & GPT-6 原生协议 API 网关（0 注入 / 低价缓存读）",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "StochEdge",
+            "summary": "**StochEdge**（ https://www.stochedge.com ）是一个面向 AI 编程场景的闭源大模型 API 网关，主要服务日常使用 Claude Code、Codex CLI、OpenCode、Cline 等工具的开发者与小团队。 写代码跑长上下文，最容易踩坑的是隐蔽提示词注入、思考签名丢失、缓存频繁掉命中或被偷换模型。StochEdge 不拼低价，重点保证原生协议透传、0 注入与缓存可用性：…",
+            "originalUrl": "https://www.v2ex.com/t/1269050",
+            "publishedAt": "2026-12-31T05:46:22.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cline",
+              "OpenCode",
+              "GPT",
+              "Claude"
+            ]
+          },
+          {
+            "id": "v2ex_1269218",
+            "title": "继上周的 skill-trigger 之后，又写了个默认只读的本地面板 agent-xray，用来看清 Claude Code / Codex / Cursor 到底是谁在吃开局上下文",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "0xf1",
+            "summary": "上周在站里发了 `skill-trigger`（用来查单个目录下 `SKILL.md` 语法、常驻 Token 和触发词打架），没想到收到不少挺实在的反馈，还合了第一个社区 PR，顺便进了 `awesome-claude-code-mods` 和 `Awesome-AI-Agents`。 但我自己天天用 Claude Code、Codex 和 Cursor 切来切去时，很快发现光检查某一个 `skills/` 目录还…",
+            "originalUrl": "https://www.v2ex.com/t/1269218",
+            "publishedAt": "2027-01-01T03:13:22.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Claude Code",
+              "Codex",
+              "Cursor",
+              "Claude",
+              "AI 编程实战",
+              "AI Agent"
+            ]
+          },
+          {
+            "id": "v2ex_1269162",
+            "title": "开源了三套确定性排盘引擎 + 本地 MCP：六爻纳甲 / 河洛理数 / 达摩一掌经",
+            "sourceId": "v2ex",
+            "sourceName": "V2EX",
+            "author": "kenvinqu",
+            "summary": "用大模型算六爻、一掌经的朋友应该都遇到过：文笔流畅，但纳甲世应、旬空、四宫起数第一步就错。我们把排盘层拆出来做成确定性程序，MIT 开源：github.com/buxinge ，npm @buxinge/mcp，Claude Desktop/Cursor 里 npx -y @buxinge/mcp 本地运行，零服务器。已上架官方 MCP Registry 和 Glama。欢迎拍砖、提 Issue，也想听听大家还希望支…",
+            "originalUrl": "https://www.v2ex.com/t/1269162",
+            "publishedAt": "2026-12-31T13:36:29.000Z",
+            "likes": null,
+            "replies": 0,
+            "views": null,
+            "tags": [
+              "Cursor",
+              "Claude",
+              "AI 编程实战",
+              "MCP",
+              "分享",
+              "分享创造"
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2027-01-01",
       "generatedAt": "2027-01-01T06:43:23.744Z",
