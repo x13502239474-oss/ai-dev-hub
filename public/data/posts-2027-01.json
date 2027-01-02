@@ -1,8 +1,614 @@
 {
   "month": "2027-01",
-  "updatedAt": "2027-01-01T23:32:33.500Z",
-  "count": 60,
+  "updatedAt": "2027-01-02T05:59:07.628Z",
+  "count": 82,
   "posts": [
+    {
+      "id": "v2ex_1269402",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "怎么防 AI Agent 越改越烂？拿它把 Mac 客户端压到 14.4M 的实录",
+      "author": "m175075367",
+      "originalUrl": "https://www.v2ex.com/t/1269402",
+      "summary": "上个月在 V 站发过一篇复盘，聊怎么靠 AI 把我自用的开源 Mac 代理客户端（Pax Connect，GPL-3.0）从 **960 MB 压到 230 MB**。 那篇发完后，很多朋友跟我有一样的体感：**AI 干前半段活儿特别猛**（到处都是明显冗余，随便指个方向就能砍掉一大截），**但一进入后半段深水区就容易翻车**——这时候你自己都不知道还能省哪儿，如果还只跟 Agent 说「帮我再优化一下内存」，它 9…",
+      "publishedAt": "2027-01-02T05:53:42.000Z",
+      "fetchedAt": "2027-01-02T05:58:33.110Z",
+      "updatedAt": "2027-01-02T05:58:33.110Z",
+      "category": "ai-agent",
+      "practiceCategories": [
+        "ai-agent",
+        "open-source"
+      ],
+      "discussionTopics": [],
+      "tags": [
+        "AI Agent",
+        "开源项目",
+        "复盘",
+        "程序员"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": null,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 22,
+      "popularityScore": 0
+    },
+    {
+      "id": "juejin_pin_7725485600687063103",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "国产大模型现在什么情况",
+      "author": "maierdan",
+      "originalUrl": "https://juejin.cn/pin/7725485600687063103",
+      "summary": "国产大模型现在什么情况",
+      "publishedAt": "2027-01-02T05:19:02.000Z",
+      "fetchedAt": "2027-01-02T05:58:28.654Z",
+      "updatedAt": "2027-01-02T05:58:28.654Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [],
+      "tags": [
+        "沸点"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 0,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 32,
+      "popularityScore": 0
+    },
+    {
+      "id": "juejin_pin_7725673773882015780",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "2026 年我在 TRAE 待了 656 天、122 天留下足迹，TRAE 一年更新了 228 个版本。年度报告里显示我超过了 86.90% 的…",
+      "author": "用户26612620500",
+      "originalUrl": "https://juejin.cn/pin/7725673773882015780",
+      "summary": "#AI用量排行榜# 2026 年我在 TRAE 待了 656 天、122 天留下足迹，TRAE 一年更新了 228 个版本。年度报告里显示我超过了 86.90% 的用户，最常在 17:00–18:00 出现。2027 继续用 AI 把想法做出来。",
+      "publishedAt": "2027-01-02T05:12:01.000Z",
+      "fetchedAt": "2027-01-02T05:58:28.654Z",
+      "updatedAt": "2027-01-02T05:58:28.654Z",
+      "category": "ai-tools",
+      "practiceCategories": [],
+      "discussionTopics": [
+        "updates"
+      ],
+      "tags": [
+        "Trae",
+        "更新",
+        "沸点",
+        "VibeLaunch"
+      ],
+      "tools": [
+        "trae"
+      ],
+      "models": [],
+      "likes": 0,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 44,
+      "popularityScore": 0
+    },
+    {
+      "id": "v2ex_1269397",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "[270102] GPT、Gemini 官方订阅代充 Plus115 也出协议",
+      "author": "Dream11",
+      "originalUrl": "https://www.v2ex.com/t/1269397",
+      "summary": "> ✅ **正规卡充** ｜ 🔒 **一卡一充** ｜ 🔄 **支持同卡续费** ｜ **质保订阅不质保封号，可开票** | GPT 订阅等级 | 🇵🇭 菲律宾区 | 🇨🇱 智利区 | | :--- | :---: | :---: | | **ChatGPT Plus** | **¥115** | - | | **ChatGPT Pro 100** | - | **¥625** | | **ChatGPT…",
+      "publishedAt": "2027-01-02T05:02:59.000Z",
+      "fetchedAt": "2027-01-02T05:58:33.110Z",
+      "updatedAt": "2027-01-02T05:58:33.110Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [
+        "pricing-quota"
+      ],
+      "tags": [
+        "GPT",
+        "Gemini",
+        "订阅",
+        "推广"
+      ],
+      "tools": [],
+      "models": [
+        "gpt",
+        "gemini"
+      ],
+      "likes": null,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 59,
+      "popularityScore": 0
+    },
+    {
+      "id": "juejin_pin_7725678699177279488",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "Opus 5.6 实测：失去用户的信任后的旗舰模型，再难 SOTA",
+      "author": "科技热点",
+      "originalUrl": "https://juejin.cn/pin/7725678699177279488",
+      "summary": "#每日快讯# Opus 5.6 实测：失去用户的信任后的旗舰模型，再难 SOTA 到了年底，硅谷的大模型牌局反而打得更激烈、不给竞争对手留喘气时间了。 OpenAI 前脚刚亮出前沿模型 GPT-Ada，Anthropic 后脚就在当地时间 12 月 21 日端出了 Claude Opus 5.6 和 Sonnet 5.6，距上一代 Opus 5.5 上线…",
+      "publishedAt": "2027-01-02T05:00:33.000Z",
+      "fetchedAt": "2027-01-02T05:58:28.654Z",
+      "updatedAt": "2027-01-02T05:58:28.654Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [
+        "indie-revenue"
+      ],
+      "tags": [
+        "GPT",
+        "Claude",
+        "实测",
+        "沸点",
+        "大模型生态圈"
+      ],
+      "tools": [],
+      "models": [
+        "gpt",
+        "claude",
+        "other-models"
+      ],
+      "likes": 0,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 56,
+      "popularityScore": 0
+    },
+    {
+      "id": "v2ex_1269390",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "Claude Opus 5.6 / Sonnet 5.6 避坑：budget_tokens 报 400 与 effort 控费",
+      "author": "linqianlee",
+      "originalUrl": "https://www.v2ex.com/t/1269390",
+      "summary": "Anthropic 在 12 月 21 日放出 **Claude Opus 5.6**（`claude-opus-5-6`）和 **Claude Sonnet 5.6**（`claude-sonnet-5-6`）之后，100 万上下文 + 128K 输出、单价还维持在和 5.5 持平的 `$4/$20` 与 `$2/$10`，很多团队第一时间把 **Claude Code** 和内部 Agent 切了过去。结果实跑两…",
+      "publishedAt": "2027-01-02T04:46:35.000Z",
+      "fetchedAt": "2027-01-02T05:58:33.110Z",
+      "updatedAt": "2027-01-02T05:58:33.110Z",
+      "category": "ai-tools",
+      "practiceCategories": [
+        "ai-coding",
+        "ai-agent"
+      ],
+      "discussionTopics": [
+        "pricing-quota",
+        "pitfalls"
+      ],
+      "tags": [
+        "Claude Code",
+        "Claude",
+        "AI 编程实战",
+        "AI Agent",
+        "分享",
+        "避坑"
+      ],
+      "tools": [
+        "claude-code"
+      ],
+      "models": [
+        "claude"
+      ],
+      "likes": null,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 71,
+      "popularityScore": 0
+    },
+    {
+      "id": "v2ex_1269388",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "独立开发 APP 接入大模型，现在有没有靠谱的免费方案？",
+      "author": "ghmum",
+      "originalUrl": "https://www.v2ex.com/t/1269388",
+      "summary": "如题，自己最近在开发一个个人 APP，核心场景是**图片内容分析**（需要调用多模态/视觉大模型）。 产品的长期规划是**让用户自己填 API Key 或者登录账号**使用（BYOK 模式），这样后续我不需要承担用户的 Token 成本。但目前还在前期开发和测试验证阶段，想先找一些**免费**或者**低成本白嫖**的方案把流程跑通。 想请教一下各位大佬，目前针对图片分析/视觉理解，有哪些靠谱的免费路子？比如： 1.…",
+      "publishedAt": "2027-01-02T04:22:56.000Z",
+      "fetchedAt": "2027-01-02T05:58:33.110Z",
+      "updatedAt": "2027-01-02T05:58:33.110Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "indie-dev"
+      ],
+      "discussionTopics": [
+        "pricing-quota",
+        "indie-revenue"
+      ],
+      "tags": [
+        "独立开发",
+        "免费",
+        "问与答"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": null,
+      "replies": 1,
+      "views": null,
+      "relevanceScore": 42,
+      "popularityScore": 22
+    },
+    {
+      "id": "juejin_pin_7725678699177263104",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "马斯克的机器人又刷屏了，但两位工程师的发言里藏着2027年的行业趋势",
+      "author": "科技热点",
+      "originalUrl": "https://juejin.cn/pin/7725678699177263104",
+      "summary": "#每日快讯# 马斯克的机器人又刷屏了，但两位工程师的发言里藏着2027年的行业趋势 文 | 具身商业前哨 马斯克在X上说，再过一年左右，Optimus的球技很可能达到FIFA顶尖球员的水平。 2026年12月31日，特斯拉终于公布了第三代人形机器人Optimus Gen 3的首支演示视频。随后，特斯拉又单独放出了一场长约3分钟、未经剪辑的机器人足球赛。 …",
+      "publishedAt": "2027-01-02T04:20:11.000Z",
+      "fetchedAt": "2027-01-02T05:58:28.654Z",
+      "updatedAt": "2027-01-02T05:58:28.654Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [],
+      "tags": [
+        "沸点",
+        "大模型生态圈"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 1,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 23,
+      "popularityScore": 16
+    },
+    {
+      "id": "v2ex_1269386",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "想做跑付生意的人别相信 “国内大厂蒸馏”",
+      "author": "383394544",
+      "originalUrl": "https://www.v2ex.com/t/1269386",
+      "summary": "首先请对方定义什么是大厂，见过太多打着“国内大厂蒸馏”名义收号的骗子的人连国内模型厂的名字都报不全，只听过 deepseek 没听过 minimax 的比比皆是。 真大厂难道搞不定在海外找几十号人注冊账号？真大厂需要偷偷摸摸找民间不知名人士牽头？真大厂会不懂风控一天报废几百个号？你是黄乐吗就帮大厂打工？n 道贩子只是看你好骗想拿你的号接他们的号台而已。",
+      "publishedAt": "2027-01-02T04:15:41.000Z",
+      "fetchedAt": "2027-01-02T05:58:33.110Z",
+      "updatedAt": "2027-01-02T05:58:33.110Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [],
+      "tags": [
+        "Claude",
+        "DeepSeek",
+        "MiniMax"
+      ],
+      "tools": [],
+      "models": [
+        "claude",
+        "deepseek",
+        "minimax"
+      ],
+      "likes": null,
+      "replies": 2,
+      "views": null,
+      "relevanceScore": 64,
+      "popularityScore": 31
+    },
+    {
+      "id": "juejin_pin_7725654789254135843",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "苹果韩国官网承认应用商店存在违法行为；传京东 20 亿元支援追觅，半月前敲定；美国议员提议：禁止人工智能模型结婚｜极客早知道",
+      "author": "科技热点",
+      "originalUrl": "https://juejin.cn/pin/7725654789254135843",
+      "summary": "#每日快讯# 苹果韩国官网承认应用商店存在违法行为；传京东 20 亿元支援追觅，半月前敲定；美国议员提议：禁止人工智能模型结婚｜极客早知道 SpaceX 星舰第 16 次试飞实现「双捕获」，人类首次完整回收轨道级火箭 北京时间 12 月 23 日凌晨 3 时 45 分，SpaceX 星舰第二级飞船 Ship 43 成功被发射塔机械臂捕获。此次第 16 次…",
+      "publishedAt": "2027-01-02T04:10:11.000Z",
+      "fetchedAt": "2027-01-02T05:58:28.654Z",
+      "updatedAt": "2027-01-02T05:58:28.654Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [],
+      "tags": [
+        "沸点",
+        "大模型生态圈"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 1,
+      "replies": 2,
+      "views": null,
+      "relevanceScore": 23,
+      "popularityScore": 36
+    },
+    {
+      "id": "juejin_pin_7725672893115990050",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "AI 系统测试：新场景下的同源技术",
+      "author": "科技热点",
+      "originalUrl": "https://juejin.cn/pin/7725672893115990050",
+      "summary": "#每日快讯# AI 系统测试：新场景下的同源技术 Dominique Mühlbauer 在 Agile Testing Days 大会题为 “Back to the Basics” 的演讲中提出：测试的本质是收集信息，降低不确定性。AI 带来了新风险（幻觉、偏见、不确定性），但基于风险的测试本身没有变。他建议团队从单次执行的“通过/失败”判定转向统计阈…",
+      "publishedAt": "2027-01-02T04:00:10.000Z",
+      "fetchedAt": "2027-01-02T05:58:28.654Z",
+      "updatedAt": "2027-01-02T05:58:28.654Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [
+        "tool-comparison",
+        "pitfalls"
+      ],
+      "tags": [
+        "沸点",
+        "大模型生态圈"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 1,
+      "replies": 1,
+      "views": null,
+      "relevanceScore": 23,
+      "popularityScore": 29
+    },
+    {
+      "id": "juejin_pin_7725573452879478819",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "求 3 位独立开发者帮我跑一下两个开源项目的最小复现，离线本地运行，不需要 API Key。",
+      "author": "欧西",
+      "originalUrl": "https://juejin.cn/pin/7725573452879478819",
+      "summary": "求 3 位独立开发者帮我跑一下两个开源项目的最小复现，离线本地运行，不需要 API Key。 1）rag-agent-redteam-lab：约 1 分钟跑完 7/7 冒烟（RAG 投毒拦截 / 响应 DLP / fail-closed / 审计） https://github.com/1ouxilisi/rag-agent-redteam-lab/issues/28 2）ecommerce-compliance-m…",
+      "publishedAt": "2027-01-02T03:49:26.000Z",
+      "fetchedAt": "2027-01-02T05:58:28.654Z",
+      "updatedAt": "2027-01-02T05:58:28.654Z",
+      "category": "ai-agent",
+      "practiceCategories": [
+        "ai-agent",
+        "rag",
+        "indie-dev",
+        "open-source"
+      ],
+      "discussionTopics": [
+        "indie-revenue"
+      ],
+      "tags": [
+        "AI Agent",
+        "RAG",
+        "沸点"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": 2,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 27,
+      "popularityScore": 24
+    },
+    {
+      "id": "v2ex_1269379",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "ChatGPT 退订且过期 2 天了，但还能用 Astra。难道是过期时额度没用完？",
+      "author": "OkayBroker",
+      "originalUrl": "https://www.v2ex.com/t/1269379",
+      "summary": "",
+      "publishedAt": "2027-01-02T03:34:39.000Z",
+      "fetchedAt": "2027-01-02T05:58:33.110Z",
+      "updatedAt": "2027-01-02T05:58:33.110Z",
+      "category": "llm-models",
+      "practiceCategories": [],
+      "discussionTopics": [
+        "pricing-quota"
+      ],
+      "tags": [
+        "GPT",
+        "额度",
+        "OpenAI"
+      ],
+      "tools": [],
+      "models": [
+        "gpt"
+      ],
+      "likes": null,
+      "replies": 9,
+      "views": null,
+      "relevanceScore": 63,
+      "popularityScore": 50
+    },
+    {
+      "id": "cnblogs_d3c8f2dda9d7f1",
+      "sourceId": "cnblogs",
+      "sourceName": "博客园",
+      "sourceType": "community",
+      "title": "Vibe Coding 实战经验总结：五条开发线的交叉复盘 - 寻找无名的特质",
+      "author": "寻找无名的特质",
+      "originalUrl": "https://www.cnblogs.com/zhenl/p/24143070",
+      "summary": "在Vibe coding开发时，开发者不逐行写代码，而是通过自然语言与 AI 编码代理对话，由代理完成编码、调试、测试、部署的绝大部分工作，开发者专注于需求表达、关键决策、验收反馈。它的前提是代理具备工具能力（文件读写、命令执行、网络访问、后台任务），而不只是聊天。2026年，本人开发软件的方式已经",
+      "publishedAt": "2027-01-02T03:32:00.000Z",
+      "fetchedAt": "2027-01-02T05:58:48.909Z",
+      "updatedAt": "2027-01-02T05:58:48.909Z",
+      "category": "dev-practice",
+      "practiceCategories": [
+        "ai-coding",
+        "deployment"
+      ],
+      "discussionTopics": [],
+      "tags": [
+        "AI 编程实战",
+        "产品部署",
+        "实战",
+        "复盘"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": null,
+      "replies": null,
+      "views": null,
+      "relevanceScore": 32,
+      "popularityScore": null
+    },
+    {
+      "id": "juejin_pin_7725672893115875362",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+      "author": "科技热点",
+      "originalUrl": "https://juejin.cn/pin/7725672893115875362",
+      "summary": "#每日快讯# Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用 由热门 React 框架 Expo 背后的团队打造的 Exact 是一个基于 Rust 的“智能体原生”框架，支持用一套源码构建面向 iOS、Android、Linux、Web、macOS 等多平台的应用。 Exact 的核心架构在所有平台上共用一套常驻场景。它使用一种基于缩…",
+      "publishedAt": "2027-01-02T03:00:36.000Z",
+      "fetchedAt": "2027-01-02T05:58:28.654Z",
+      "updatedAt": "2027-01-02T05:58:28.654Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "web-dev",
+        "app-dev",
+        "ai-agent",
+        "backend",
+        "react"
+      ],
+      "discussionTopics": [],
+      "tags": [
+        "网站开发",
+        "App 开发",
+        "沸点",
+        "大模型生态圈"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": 0,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 38,
+      "popularityScore": 0
+    },
+    {
+      "id": "v2ex_1269372",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "AI 卜心阁易经排盘 MCP：六爻排盘交给程序，AI 六爻解卦才稳",
+      "author": "kenvinqu",
+      "originalUrl": "https://www.v2ex.com/t/1269372",
+      "summary": "之前直接让大模型做六爻排盘，世应六亲经常排错，六爻解卦再流畅也没用。后来把 AI 六爻排盘拆成确定性程序，AI 只负责六爻解卦阐释。达摩一掌经按农历四宫落星看性格，对性格测试特别准。流派很多，我选最贴近古籍的版本做成一掌经排盘，含大运小运。河洛理数源自陈抟一脉，直接用八卦卦辞、爻辞分析人，学起来简单。河洛理数排盘程序算好命卦元堂，AI 白话阐释。本地 MCP，MIT 开源 github.com/buxinge 。在线…",
+      "publishedAt": "2027-01-02T02:47:40.000Z",
+      "fetchedAt": "2027-01-02T05:58:33.110Z",
+      "updatedAt": "2027-01-02T05:58:33.110Z",
+      "category": "llm-models",
+      "practiceCategories": [
+        "mcp",
+        "open-source"
+      ],
+      "discussionTopics": [],
+      "tags": [
+        "MCP",
+        "开源项目",
+        "分享",
+        "分享创造"
+      ],
+      "tools": [],
+      "models": [
+        "other-models"
+      ],
+      "likes": null,
+      "replies": 1,
+      "views": null,
+      "relevanceScore": 51,
+      "popularityScore": 22
+    },
+    {
+      "id": "v2ex_1269364",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "做了个开源小工具 SideLingo：每天都在跟 AI 编程助手说话，不如顺便学门外语",
+      "author": "BuLvDaRen",
+      "originalUrl": "https://www.v2ex.com/t/1269364",
+      "summary": "平时每天都在用 Claude Code、Codex 这些 AI 编程工具，发完 prompt 总要等个十几秒甚至几分钟。后来想，反正每天都在打字跟 AI 说话，不如顺便把这些句子拿来练外语，于是用 Rust + Tauri 做了个开源桌面小工具 **SideLingo**。 **怎么用：** 接入你正在用的 AI 编程工具后，你每次发 prompt，SideLingo 会在屏幕侧边弹出一个小卡片，把你刚发的话翻译成你…",
+      "publishedAt": "2027-01-02T01:19:58.000Z",
+      "fetchedAt": "2027-01-02T05:58:33.110Z",
+      "updatedAt": "2027-01-02T05:58:33.110Z",
+      "category": "ai-tools",
+      "practiceCategories": [
+        "ai-coding",
+        "open-source",
+        "backend"
+      ],
+      "discussionTopics": [],
+      "tags": [
+        "Claude Code",
+        "Codex",
+        "Claude",
+        "AI 编程实战",
+        "开源项目",
+        "分享"
+      ],
+      "tools": [
+        "claude-code",
+        "codex"
+      ],
+      "models": [
+        "claude"
+      ],
+      "likes": null,
+      "replies": 1,
+      "views": null,
+      "relevanceScore": 94,
+      "popularityScore": 22
+    },
+    {
+      "id": "v2ex_1269360",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX",
+      "sourceType": "community",
+      "title": "开源项目：写本地多 AI Agent 编排的桌面应用时，顺手造了个轮子解决缓存查询",
+      "author": "shibiaono1",
+      "originalUrl": "https://www.v2ex.com/t/1269360",
+      "summary": "最近在用 Go 写一个 AI Agent 桌面应用，期间也看了不少 Orca、Paseo、T3 Code 的源码。 Paseo 用了 TanStack Query 获取 Provider 信息、Git 分支列表，Orca 的移动端也用了 TanStack Query 管理 Git 工作区状态，T3 Code 之前也用过，后来换成了 Effect Atom。 在 Orca 里面还翻到一段[获取模型列表的代码](http…",
+      "publishedAt": "2027-01-02T00:26:25.000Z",
+      "fetchedAt": "2027-01-02T05:58:33.110Z",
+      "updatedAt": "2027-01-02T05:58:33.110Z",
+      "category": "ai-agent",
+      "practiceCategories": [
+        "ai-agent",
+        "open-source",
+        "backend"
+      ],
+      "discussionTopics": [
+        "pitfalls"
+      ],
+      "tags": [
+        "AI Agent",
+        "开源项目",
+        "解决",
+        "程序员"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": null,
+      "replies": 0,
+      "views": null,
+      "relevanceScore": 28,
+      "popularityScore": 0
+    },
     {
       "id": "v2ex_1269359",
       "sourceId": "v2ex",
@@ -11,10 +617,10 @@
       "title": "agy 又重置了，时间紧任务重",
       "author": "yuyinws",
       "originalUrl": "https://www.v2ex.com/t/1269359",
-      "summary": "agy 重置并不会影响自然重置的时间，因此大部分人应该在明天就会自然重置，所以只有一天的时间来蹬了😂 时间紧任务重 https://imgur.com/a/e2FXWEo 追踪最新的 agy 和 Gemini 动态: https://agytracker.com",
+      "summary": "agy 重置并不会影响自然重置的时间，因此大部分人应该在明天就会自然重置，所以只有一天的时间来蹬了😂 时间紧任务重 ![1000023434](https://pub.mini-tools.uk/30-day/6b4e8f1b-5ba2-44e6-af68-686967860bed.png) 追踪最新的 agy 和 Gemini 动态: https://agytracker.com",
       "publishedAt": "2027-01-01T23:30:42.000Z",
       "fetchedAt": "2027-01-01T23:31:59.662Z",
-      "updatedAt": "2027-01-01T23:31:59.662Z",
+      "updatedAt": "2027-01-02T05:58:33.110Z",
       "category": "ai-tools",
       "practiceCategories": [],
       "discussionTopics": [],
@@ -30,10 +636,10 @@
         "gemini"
       ],
       "likes": null,
-      "replies": 0,
+      "replies": 17,
       "views": null,
       "relevanceScore": 45,
-      "popularityScore": 0
+      "popularityScore": 58
     },
     {
       "id": "juejin_pin_7725434303539036200",
@@ -78,7 +684,7 @@
       "summary": "Anthropic 加强的网络安全护栏常在智能体测试或描述漏洞利用时触发，导致自研代码审计被降级甚至封会话。作者用 750+ 子智能体扫 20 万行代码，把「复现漏洞」拆到独立子智能体。",
       "publishedAt": "2027-01-01T22:34:37.000Z",
       "fetchedAt": "2027-01-01T23:31:55.712Z",
-      "updatedAt": "2027-01-01T23:31:55.712Z",
+      "updatedAt": "2027-01-02T05:58:28.654Z",
       "category": "llm-models",
       "practiceCategories": [
         "ai-agent"
@@ -96,10 +702,10 @@
         "other-models"
       ],
       "likes": 0,
-      "replies": 0,
-      "views": 19,
+      "replies": 2,
+      "views": 63,
       "relevanceScore": 91,
-      "popularityScore": 14
+      "popularityScore": 39
     },
     {
       "id": "v2ex_1269354",
@@ -112,7 +718,7 @@
       "summary": "之前在 V 站分享过基于开源项目 DeepSeek Harness 折腾桌面端和 0.55MB C++17 在线安装器的经历。元旦期间顺手把近期生产环境里跑出来的 **13,200+ 次真实多轮编程调用日志（累计输入超过 35 亿 Token）** 拉出来复盘了一遍，也汇报下最近的迭代和踩坑，欢迎各位 V 友体验拍砖。 ### 一、真实账单复盘：为什么多轮写代码比直觉中省得多？ 很多人担心 AI Agent 每轮带几…",
       "publishedAt": "2027-01-01T18:59:48.000Z",
       "fetchedAt": "2027-01-01T23:31:59.662Z",
-      "updatedAt": "2027-01-01T23:31:59.662Z",
+      "updatedAt": "2027-01-02T05:58:33.110Z",
       "category": "llm-models",
       "practiceCategories": [
         "ai-agent",
@@ -152,7 +758,7 @@
       "summary": "12 月 15 号我整理过一次我们后台的账号存活数据，发出来的时候数字挺好看。到 1 月 2 号又过了 18 天，掉了多少也该说一声。 先说身份：我是 OnMini 的，做远程 Mac 租用，也有 Claude 账号相关的业务，下面是我们自己客户的数据，有利益关系，大家自己判断。 和上次同一个算法（只算还在用的和被封的，到期正常结束的不算）： - 账号配独享 Mac 用的：61 个，还在用 47 个，77.0%（上次…",
       "publishedAt": "2027-01-01T18:26:26.000Z",
       "fetchedAt": "2027-01-01T23:31:59.662Z",
-      "updatedAt": "2027-01-01T23:31:59.662Z",
+      "updatedAt": "2027-01-02T05:58:33.110Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [],
@@ -165,10 +771,10 @@
         "claude"
       ],
       "likes": null,
-      "replies": 0,
+      "replies": 1,
       "views": null,
       "relevanceScore": 32,
-      "popularityScore": 0
+      "popularityScore": 22
     },
     {
       "id": "v2ex_1269344",
@@ -242,6 +848,42 @@
       "views": null,
       "relevanceScore": 37,
       "popularityScore": 0
+    },
+    {
+      "id": "juejin_7725440102508347419",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "本地沙盒实测 87 款 AI Agent 命令行工具：6 组 o200k_base 输出压缩基准与开源 CLI 征集",
+      "author": "PerrinYong",
+      "originalUrl": "https://juejin.cn/post/7725440102508347419",
+      "summary": "基于本地隔离沙盒实测 87 款 AI Agent 命令行工具，公开 6 组 o200k_base 输出压缩基准与 5 类无人值守暗坑，并面向国内开源 CLI 开发者发起公开征集。",
+      "publishedAt": "2027-01-01T15:21:41.000Z",
+      "fetchedAt": "2027-01-02T05:58:28.654Z",
+      "updatedAt": "2027-01-02T05:58:28.654Z",
+      "category": "ai-agent",
+      "practiceCategories": [
+        "ai-agent",
+        "open-source"
+      ],
+      "discussionTopics": [
+        "pitfalls"
+      ],
+      "tags": [
+        "AI Agent",
+        "开源项目",
+        "实测",
+        "GitHub",
+        "人工智能",
+        "开源"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": 0,
+      "replies": 0,
+      "views": 43,
+      "relevanceScore": 46,
+      "popularityScore": 22
     },
     {
       "id": "v2ex_1269340",
@@ -324,7 +966,7 @@
       "summary": "",
       "publishedAt": "2027-01-01T15:00:00.000Z",
       "fetchedAt": "2027-01-01T17:20:06.181Z",
-      "updatedAt": "2027-01-01T23:32:10.284Z",
+      "updatedAt": "2027-01-02T05:58:43.803Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [],
@@ -335,9 +977,9 @@
       "models": [
         "other-models"
       ],
-      "likes": 21,
-      "replies": 9,
-      "views": 732,
+      "likes": 23,
+      "replies": 10,
+      "views": 745,
       "relevanceScore": 32,
       "popularityScore": 64
     },
@@ -352,7 +994,7 @@
       "summary": "",
       "publishedAt": "2027-01-01T15:00:00.000Z",
       "fetchedAt": "2027-01-01T17:20:06.181Z",
-      "updatedAt": "2027-01-01T23:32:10.284Z",
+      "updatedAt": "2027-01-02T05:58:43.803Z",
       "category": "llm-models",
       "practiceCategories": [
         "backend"
@@ -366,11 +1008,11 @@
       "models": [
         "other-models"
       ],
-      "likes": 8,
-      "replies": 8,
-      "views": 97,
+      "likes": 15,
+      "replies": 14,
+      "views": 293,
       "relevanceScore": 32,
-      "popularityScore": 53
+      "popularityScore": 61
     },
     {
       "id": "csdn_172428687",
@@ -435,7 +1077,7 @@
       "replies": 5,
       "views": null,
       "relevanceScore": 49,
-      "popularityScore": 42
+      "popularityScore": 41
     },
     {
       "id": "v2ex_1269337",
@@ -554,7 +1196,7 @@
       "summary": "百度文心智能体平台12月31日0点停运，不是文心大模型关停。本文彻底讲透Token与显存成本、开发者不赚钱的经济学原因，拆穿千帆旧模块二次搬家陷阱，并给出最后一天备份提现、迁移选型以及防锁定代码方案。",
       "publishedAt": "2027-01-01T14:06:09.000Z",
       "fetchedAt": "2027-01-01T17:19:35.834Z",
-      "updatedAt": "2027-01-01T23:31:55.712Z",
+      "updatedAt": "2027-01-02T05:58:28.654Z",
       "category": "llm-models",
       "practiceCategories": [
         "ai-agent",
@@ -576,10 +1218,10 @@
         "other-models"
       ],
       "likes": 0,
-      "replies": 0,
-      "views": 47,
+      "replies": 1,
+      "views": 90,
       "relevanceScore": 59,
-      "popularityScore": 23
+      "popularityScore": 36
     },
     {
       "id": "v2ex_1269325",
@@ -632,7 +1274,7 @@
       "summary": "在《2025年总结》里我写过，那一年每天都在AI各种新技术的冲击中度过，充满焦虑和无奈，一晃2026年也过完了，2027年的第一天也依旧像2026年第一天一样。",
       "publishedAt": "2027-01-01T13:43:46.000Z",
       "fetchedAt": "2027-01-01T17:19:35.834Z",
-      "updatedAt": "2027-01-01T23:31:55.712Z",
+      "updatedAt": "2027-01-02T05:58:28.654Z",
       "category": "dev-practice",
       "practiceCategories": [
         "ai-coding"
@@ -646,9 +1288,9 @@
       "models": [],
       "likes": 1,
       "replies": 0,
-      "views": 64,
+      "views": 88,
       "relevanceScore": 27,
-      "popularityScore": 31
+      "popularityScore": 34
     },
     {
       "id": "cnblogs_7bf3d268e0751b",
@@ -661,7 +1303,7 @@
       "summary": "检索增强生成（RAG）的做法，是先从外部资料里找出与问题相关的内容，再把它们连同问题一起交给模型生成回答。 这篇按实际执行顺序介绍 RAG 的七个步骤：选择与清洗数据源、文档分块、文档向量化、写入向量库、查询向量化、检索上下文、基于证据生成与评估。 每步都配核心代码和真实输出，示例语料用两份虚构院校",
       "publishedAt": "2027-01-01T13:14:00.000Z",
       "fetchedAt": "2027-01-01T17:20:12.686Z",
-      "updatedAt": "2027-01-01T23:32:14.313Z",
+      "updatedAt": "2027-01-02T05:58:48.909Z",
       "category": "ai-agent",
       "practiceCategories": [
         "rag"
@@ -738,7 +1380,7 @@
       "replies": 0,
       "views": 46,
       "relevanceScore": 63,
-      "popularityScore": 23
+      "popularityScore": 22
     },
     {
       "id": "juejin_pin_7725440102507855899",
@@ -824,7 +1466,7 @@
       "summary": "第四个浏览器引擎出了 Windows 版：不 fork Chromium/Gecko/WebKit，JS 引擎被 Claude Code 两周翻成 2.5 万行 Rust，0 回归，附 3 步上手。",
       "publishedAt": "2027-01-01T12:44:16.000Z",
       "fetchedAt": "2027-01-01T17:19:35.834Z",
-      "updatedAt": "2027-01-01T23:31:55.712Z",
+      "updatedAt": "2027-01-02T05:58:28.654Z",
       "category": "ai-tools",
       "practiceCategories": [
         "ai-coding",
@@ -850,9 +1492,9 @@
       ],
       "likes": 0,
       "replies": 0,
-      "views": 65,
+      "views": 99,
       "relevanceScore": 85,
-      "popularityScore": 27
+      "popularityScore": 32
     },
     {
       "id": "juejin_pin_7725386304264355866",
@@ -891,7 +1533,7 @@
       "replies": 1,
       "views": null,
       "relevanceScore": 100,
-      "popularityScore": 29
+      "popularityScore": 28
     },
     {
       "id": "v2ex_1269314",
@@ -1001,7 +1643,44 @@
       "replies": 1,
       "views": null,
       "relevanceScore": 36,
-      "popularityScore": 24
+      "popularityScore": 23
+    },
+    {
+      "id": "juejin_7725458363483602971",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "CDP 自动化：编辑器按钮点了没反应的四个静默失败",
+      "author": "Agent世界",
+      "originalUrl": "https://juejin.cn/post/7725458363483602971",
+      "summary": "点「确定并发布」没有请求、没有报错、面板也不关，四次排查的真因各不相同。本文按顺序记录四类静默失败的判定方法与回读校验：标签是否真落库、摘要字数、按钮是否在视口内、目标标签页是否在前台。",
+      "publishedAt": "2027-01-01T12:12:16.000Z",
+      "fetchedAt": "2027-01-02T05:58:28.654Z",
+      "updatedAt": "2027-01-02T05:58:28.654Z",
+      "category": "dev-practice",
+      "practiceCategories": [
+        "automation",
+        "backend",
+        "python"
+      ],
+      "discussionTopics": [
+        "pitfalls",
+        "updates"
+      ],
+      "tags": [
+        "AI 自动化",
+        "后端开发",
+        "报错",
+        "Python",
+        "自动化运维"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": 0,
+      "replies": 0,
+      "views": 30,
+      "relevanceScore": 34,
+      "popularityScore": 18
     },
     {
       "id": "juejin_7725400936487354403",
@@ -1032,7 +1711,7 @@
       "replies": 1,
       "views": 53,
       "relevanceScore": 27,
-      "popularityScore": 33
+      "popularityScore": 32
     },
     {
       "id": "v2ex_1269309",
@@ -1098,6 +1777,76 @@
       "popularityScore": 23
     },
     {
+      "id": "juejin_7725400936487305251",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "Codex 架构解析：Instruction 与 AGENTS.md 的完整链路",
+      "author": "HarmonSir",
+      "originalUrl": "https://juejin.cn/post/7725400936487305251",
+      "summary": "Codex 为什么一启动就知道你的项目规矩？答案不在系统提示词里，而在 AGENTS.md。这篇从源码走完指令从文件到模型请求的全程，说清 instruction 与 AGENTS 的真实边界。",
+      "publishedAt": "2027-01-01T11:47:21.000Z",
+      "fetchedAt": "2027-01-02T05:58:28.654Z",
+      "updatedAt": "2027-01-02T05:58:28.654Z",
+      "category": "ai-tools",
+      "practiceCategories": [
+        "ai-coding",
+        "ai-agent"
+      ],
+      "discussionTopics": [],
+      "tags": [
+        "Codex",
+        "AI 编程实战",
+        "AI Agent",
+        "Agent",
+        "设计模式",
+        "架构"
+      ],
+      "tools": [
+        "codex"
+      ],
+      "models": [],
+      "likes": 1,
+      "replies": 1,
+      "views": 44,
+      "relevanceScore": 49,
+      "popularityScore": 34
+    },
+    {
+      "id": "juejin_7725440102507544603",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "sourceType": "community",
+      "title": "M3 第一次真跑：F1 0.38、拒答 10/10，以及一个把 45% 判成「编造」的 judge",
+      "author": "小阿巴551",
+      "originalUrl": "https://juejin.cn/post/7725440102507544603",
+      "summary": "用免费API跑通M3生成评测：F1 0.3847、拒答10/10。judge原来看不到资料，编造率误报0.45；带资料新口径降到0.05，另计超出标准答案率0.575。F1低主因是回答太长。",
+      "publishedAt": "2027-01-01T11:47:20.000Z",
+      "fetchedAt": "2027-01-02T05:58:28.654Z",
+      "updatedAt": "2027-01-02T05:58:28.654Z",
+      "category": "dev-practice",
+      "practiceCategories": [
+        "python"
+      ],
+      "discussionTopics": [
+        "tool-comparison",
+        "pricing-quota"
+      ],
+      "tags": [
+        "Python",
+        "评测",
+        "免费",
+        "人工智能"
+      ],
+      "tools": [],
+      "models": [],
+      "likes": 1,
+      "replies": 0,
+      "views": 34,
+      "relevanceScore": 32,
+      "popularityScore": 25
+    },
+    {
       "id": "cnblogs_d63939bc78ff29",
       "sourceId": "cnblogs",
       "sourceName": "博客园",
@@ -1108,7 +1857,7 @@
       "summary": "检索增强生成（RAG）是大模型在企业级应用中最常用的技术之一。它能以较低的成本让大模型适应专业领域，通过引入外部数据抑制模型幻觉。 RAG 的核心思想并不复杂——在向大模型提问之前，先用检索技术把与问题相关的资料找出来，连同问题一起交给模型，让模型基于证据进行分析、判断和回答。因此，检索内容的质量直",
       "publishedAt": "2027-01-01T11:31:00.000Z",
       "fetchedAt": "2027-01-01T17:20:12.686Z",
-      "updatedAt": "2027-01-01T23:32:14.313Z",
+      "updatedAt": "2027-01-02T05:58:48.909Z",
       "category": "llm-models",
       "practiceCategories": [
         "rag"
@@ -1168,7 +1917,7 @@
       "replies": 1,
       "views": 79,
       "relevanceScore": 91,
-      "popularityScore": 38
+      "popularityScore": 37
     },
     {
       "id": "v2ex_1269262",
@@ -1181,7 +1930,7 @@
       "summary": "感谢各位 V 友一直以来的支持！ 新年到来之际，为回馈社区，特意准备了一波元旦限时福利： 🎁 元旦专属福利 免费体验 Claude Opus 5.6 回帖送 $100 Claude Code 额度 限时活动，领取后 3 天内用完 参与方式 访问：https://freemodel.dev 活动时间：2027 年 1 月 1 日起，限时 3 天。 新的一年，祝各位 V 友新年快乐，代码无 Bug，Token 永远够用…",
       "publishedAt": "2027-01-01T07:16:52.000Z",
       "fetchedAt": "2027-01-01T17:19:40.842Z",
-      "updatedAt": "2027-01-01T23:31:59.662Z",
+      "updatedAt": "2027-01-02T05:58:33.110Z",
       "category": "ai-tools",
       "practiceCategories": [
         "ai-coding"
@@ -1206,10 +1955,10 @@
         "claude"
       ],
       "likes": null,
-      "replies": 140,
+      "replies": 172,
       "views": null,
       "relevanceScore": 75,
-      "popularityScore": 86
+      "popularityScore": 87
     },
     {
       "id": "juejin_pin_7725337126460948515",
@@ -1414,7 +2163,7 @@
       "replies": 0,
       "views": 7,
       "relevanceScore": 30,
-      "popularityScore": 7
+      "popularityScore": 6
     },
     {
       "id": "v2ex_1269235",
@@ -1583,7 +2332,7 @@
       "replies": 9,
       "views": null,
       "relevanceScore": 50,
-      "popularityScore": 49
+      "popularityScore": 48
     },
     {
       "id": "v2ex_1269230",
@@ -1615,7 +2364,7 @@
       "replies": 16,
       "views": null,
       "relevanceScore": 45,
-      "popularityScore": 56
+      "popularityScore": 55
     },
     {
       "id": "juejin_pin_7725336615183482915",
@@ -1741,7 +2490,7 @@
       "summary": "一、一个故事：为什么同一个 AI，换一种问法，回答质量就完全不同？ 假设你是一家公司的 Java 开发工程师。 某天，产品经理找到你，希望开发一个 AI 助手，用来帮助客服人员处理客户咨询。 你接入了一个大语言模型，并进行了第一次测试。 你输入： 帮我回复客户的退款问题。 AI 很快生成了一段回复：",
       "publishedAt": "2027-01-01T03:26:00.000Z",
       "fetchedAt": "2027-01-01T06:43:02.220Z",
-      "updatedAt": "2027-01-01T23:32:14.313Z",
+      "updatedAt": "2027-01-02T05:58:48.909Z",
       "category": "ai-agent",
       "practiceCategories": [
         "ai-agent",
@@ -1879,7 +2628,7 @@
       "summary": "大家好，我是技术派。 目前网上有一股不好的风气，一部分人觉得用Claude就高人一等，这明显是不对的。 使用什么大模型，取决于自己的使用场景，还有个原因是很多人也没有梯子，比如价格也是个需要考量的因素，等等。 这节通过对比分析一下这几种大模型，来看看各种大模型都该怎么选。 举个例子。 假设周五下午五",
       "publishedAt": "2027-01-01T03:10:00.000Z",
       "fetchedAt": "2027-01-01T06:43:02.220Z",
-      "updatedAt": "2027-01-01T23:32:14.313Z",
+      "updatedAt": "2027-01-02T05:58:48.909Z",
       "category": "llm-models",
       "practiceCategories": [],
       "discussionTopics": [
@@ -1937,7 +2686,7 @@
       "replies": 29,
       "views": null,
       "relevanceScore": 28,
-      "popularityScore": 64
+      "popularityScore": 63
     },
     {
       "id": "juejin_7725342908623110198",
@@ -2034,7 +2783,7 @@
       "replies": 16,
       "views": null,
       "relevanceScore": 41,
-      "popularityScore": 56
+      "popularityScore": 55
     },
     {
       "id": "juejin_7725351532723535887",
@@ -2064,7 +2813,7 @@
       "replies": 0,
       "views": 27,
       "relevanceScore": 32,
-      "popularityScore": 17
+      "popularityScore": 16
     }
   ]
 }
